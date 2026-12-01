@@ -1,0 +1,19 @@
+{
+  "correlation_with_risk": {
+    "ambient_temp": 0.5755070571853053,
+    "humidity": 0.5501691488505625,
+    "load": 0.5032670202443572,
+    "pump_speed": -0.2572832958205674,
+    "coolant_flow": -0.26243030248569466,
+    "motor_temp": 0.6732654306307261,
+    "vibration": 0.5289582652933914,
+    "bearing_wear": 0.23391260053779858,
+    "pressure": -0.2543249057330996
+  },
+  "baseline_risk": 0.008281311888961803,
+  "intervention_effect_pct": {
+    "humidity -10 %": 0.0,
+    "load -10 %": -92.69645400353853,
+    "pump_speed +10 %": -80.67912447148234
+  }
+}

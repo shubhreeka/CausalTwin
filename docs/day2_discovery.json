@@ -1,0 +1,154 @@
+{
+  "Correlation baseline (|r| > 0.3)": {
+    "precision": 0.47368421052631576,
+    "recall": 0.9,
+    "f1": 0.6206896551724138,
+    "n_found": 19,
+    "n_true": 10,
+    "correct": 9,
+    "orientation_accuracy": 0.9,
+    "false_links": [
+      "ambient_temp - failure_risk",
+      "ambient_temp - load",
+      "ambient_temp - vibration",
+      "coolant_flow - pressure",
+      "failure_risk - humidity",
+      "failure_risk - load",
+      "humidity - load",
+      "humidity - motor_temp",
+      "humidity - vibration",
+      "motor_temp - vibration"
+    ],
+    "missed_links": [
+      "coolant_flow - motor_temp"
+    ],
+    "wrongly_linked_to_humidity": [
+      "failure_risk",
+      "load",
+      "motor_temp",
+      "vibration"
+    ]
+  },
+  "PCMCI+ causal discovery": {
+    "precision": 0.7692307692307693,
+    "recall": 1.0,
+    "f1": 0.8695652173913044,
+    "n_found": 13,
+    "n_true": 10,
+    "correct": 10,
+    "orientation_accuracy": 0.9090909090909091,
+    "false_links": [
+      "ambient_temp - bearing_wear",
+      "ambient_temp - load",
+      "bearing_wear - load"
+    ],
+    "missed_links": [],
+    "wrongly_linked_to_humidity": []
+  },
+  "pcmci_links": [
+    {
+      "cause": "ambient_temp",
+      "effect": "humidity",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.3169464357932017,
+      "p_value": 3.5331502466463877e-101
+    },
+    {
+      "cause": "ambient_temp",
+      "effect": "load",
+      "lag": 0,
+      "directed": false,
+      "strength": 0.04773624067801466,
+      "p_value": 0.0017133821006413109
+    },
+    {
+      "cause": "ambient_temp",
+      "effect": "motor_temp",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.22746674050670232,
+      "p_value": 1.0919486786972551e-51
+    },
+    {
+      "cause": "ambient_temp",
+      "effect": "bearing_wear",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.04073552364135171,
+      "p_value": 0.0074739052839039415
+    },
+    {
+      "cause": "load",
+      "effect": "motor_temp",
+      "lag": 1,
+      "directed": true,
+      "strength": 0.4785295896154479,
+      "p_value": 1.3523955320578716e-245
+    },
+    {
+      "cause": "load",
+      "effect": "vibration",
+      "lag": 1,
+      "directed": true,
+      "strength": 0.2103910699325414,
+      "p_value": 2.4960852420220645e-44
+    },
+    {
+      "cause": "pump_speed",
+      "effect": "coolant_flow",
+      "lag": 1,
+      "directed": true,
+      "strength": 0.4729223129472203,
+      "p_value": 2.6418197565907606e-239
+    },
+    {
+      "cause": "pump_speed",
+      "effect": "pressure",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.6436857346405024,
+      "p_value": 0.0
+    },
+    {
+      "cause": "coolant_flow",
+      "effect": "motor_temp",
+      "lag": 1,
+      "directed": true,
+      "strength": -0.22206291865166067,
+      "p_value": 2.762789236481451e-49
+    },
+    {
+      "cause": "motor_temp",
+      "effect": "failure_risk",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.36895965605622794,
+      "p_value": 5.2619617833658445e-139
+    },
+    {
+      "cause": "vibration",
+      "effect": "failure_risk",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.5289088388735064,
+      "p_value": 3.386678997186783e-309
+    },
+    {
+      "cause": "bearing_wear",
+      "effect": "load",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.041101685094176235,
+      "p_value": 0.006941305089171353
+    },
+    {
+      "cause": "bearing_wear",
+      "effect": "vibration",
+      "lag": 1,
+      "directed": true,
+      "strength": 0.09875305128179407,
+      "p_value": 8.141874123391634e-11
+    }
+  ]
+}
