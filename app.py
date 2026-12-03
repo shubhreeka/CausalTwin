@@ -4,13 +4,15 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from causaltwin.discovery import discover_correlation, discover_pcmci, is_probability, score
+from causaltwin.discovery import discover_correlation, discover_pcmci, is_probability, link_stability, score
+from causaltwin.dynamic import detect_changes, rolling_effects
 from causaltwin.model import CausalModel, correlation_what_if, ml_what_if
 from causaltwin.recommend import explain, recommend
 from causaltwin.systems import SYSTEMS
 
 GREEN, RED, GREY = "#2d8a5f", "#d0453f", "#8a8f99"
 UPLOAD = "Upload your own data (CSV)"
+N_RUNS = 12   # re-runs for link confidence (the README figure uses 30; fewer keeps the hosted app quick)
 
 st.set_page_config(page_title="CausalTwin", page_icon="🔗", layout="wide")
 
@@ -26,6 +28,25 @@ def learn_graph(df: pd.DataFrame, alpha: float, tau_max: int, outcome: str):
     return discover_pcmci(df, tau_max=tau_max, alpha=alpha, outcome=outcome)
 
 
+@st.cache_data(show_spinner=False)
+def simulate_with_change(system_key: str, n_steps: int, seed: int, at: int):
+    return SYSTEMS[system_key].simulate_with_change(n_steps, seed, at)
+
+
+@st.cache_data(show_spinner=False)
+def stability(df: pd.DataFrame, alpha: float, tau_max: int, outcome: str, n_runs: int):
+    return link_stability(df, n_runs=n_runs, hide_fraction=0.2, tau_max=tau_max, alpha=alpha, outcome=outcome)
+
+
+@st.cache_data(show_spinner=False)
+def monitor(df: pd.DataFrame, ref_rows: int, window: int, step: int, alpha: float, tau_max: int, outcome: str,
+            levers: tuple):
+    reference = discover_pcmci(df.iloc[:ref_rows], tau_max=tau_max, alpha=alpha, outcome=outcome)
+    what_if = {f"{v} {sign}10 %": {v: ("scale", 1 + float(sign + "0.1"))} for v in levers for sign in "+-"}
+    return reference, rolling_effects(df, reference, window=window, step=step, tau_max=tau_max, outcome=outcome,
+                                      what_if=what_if)
+
+
 @st.cache_resource(show_spinner=False)
 def fit_model(_df, key, _links, tau_max, outcome):
     return CausalModel(_df, _links, tau_max=tau_max, outcome=outcome)
@@ -35,8 +56,9 @@ def pretty(v: str) -> str:
     return v.replace("_", " ").capitalize()
 
 
-def graph_dot(links, labels, outcome, truth=None):
-    """Graphviz picture of the causal map. Green = matches the true graph, red dashed = false link."""
+def graph_dot(links, labels, outcome, truth=None, confidence=None):
+    """Graphviz picture of the causal map. Green = matches the true graph, red dashed = false link.
+    confidence: {frozenset(pair): share of re-runs that found the link}; links under 80 % are drawn dotted."""
     true_pairs = {frozenset((c, e)) for c, e, _ in truth} if truth else None
     lines = ['digraph G { rankdir=TB; bgcolor="transparent"; node [shape=box, style="rounded,filled", '
              'fontname="Helvetica", fontsize=11, color="#55595f", fillcolor="#eef0f3"]; '
@@ -53,6 +75,11 @@ def graph_dot(links, labels, outcome, truth=None):
         ok = true_pairs is None or frozenset((a, b)) in true_pairs
         color, style = (GREEN, "solid") if ok else (RED, "dashed")
         lag = f"{e['lag']} step{'s' if e['lag'] > 1 else ''} later" if e["lag"] else "same step"
+        if confidence is not None:
+            c = confidence.get(frozenset((a, b)), 0.0)
+            lag += f", seen in {c:.0%} of re-runs"
+            if c < 0.8:
+                style = "dotted"
         arrow = "normal" if e.get("directed", True) else "none"
         lines.append(f'"{a}" -> "{b}" [color="{color}", style={style}, label="{e["strength"]:+.2f}, {lag}", '
                      f'arrowhead={arrow}, penwidth={1 + 4 * min(abs(e["strength"]), 0.6):.1f}];')
@@ -72,11 +99,21 @@ if choice != UPLOAD:
     amount = st.sidebar.slider(f"History length ({sys_.unit_label})", max(sys_.default_units // 3, 5),
                                sys_.default_units * 2, sys_.default_units)
     seed = int(st.sidebar.number_input("Simulation seed", 0, 999, 0))
-    df, events = simulate_system(choice, amount * sys_.steps_per_unit, seed)
+    n_steps = amount * sys_.steps_per_unit
+    change_at = None
+    if sys_.simulate_with_change is not None and st.sidebar.toggle(sys_.change_label.split(" (")[0],
+                                                                   help=sys_.change_label):
+        at_unit = st.sidebar.slider(f"…starting at ({sys_.unit_label})", 1, amount - 1, int(amount * 2 / 3))
+        change_at = at_unit * sys_.steps_per_unit
+    if change_at is None:
+        df, events = simulate_system(choice, n_steps, seed)
+    else:
+        df, events = simulate_with_change(choice, n_steps, seed, change_at)
     outcome, labels, units = sys_.outcome, sys_.labels, sys_.units
     outcome_label, step_label = sys_.outcome_label, sys_.step_label
     lever_desc, truth, default_plot = sys_.levers, sys_.true_graph(), sys_.default_plot
-    data_key = (choice, amount, seed)
+    data_key = (choice, amount, seed, change_at)
+    unit_rows, unit_label = sys_.steps_per_unit, sys_.unit_label
 else:
     st.sidebar.caption("One row per time step, one numeric column per sensor or setting. "
                        "Tip: download a demo dataset from the Data tab of a simulated system to try this.")
@@ -98,6 +135,7 @@ else:
     outcome_label, step_label = pretty(outcome), "step"
     default_plot = [outcome] + lever_cols[:3]
     data_key = (file.name, file.size)
+    change_at, unit_rows, unit_label = None, max(len(df) // 30, 10), "blocks of rows"
 
 with st.sidebar.expander("Discovery settings"):
     alpha = st.select_slider("Significance level α", [0.001, 0.005, 0.01, 0.05], 0.01)
@@ -111,8 +149,8 @@ fmt = (lambda x: f"{100 * x:.2f} %") if prob else (lambda x: f"{x:.3g}")
 xaxis = df["timestamp"] if "timestamp" in df else pd.Series(np.arange(len(df)))
 
 st.title(f"CausalTwin: why does {outcome_label.lower()} rise, and what is the smallest fix?")
-tab_data, tab_graph, tab_whatif, tab_rec = st.tabs(
-    ["1 · Data", "2 · Causal map", "3 · What-if simulator", "4 · Smallest fix"])
+tab_data, tab_graph, tab_whatif, tab_rec, tab_change = st.tabs(
+    ["1 · Data", "2 · Causal map", "3 · What-if simulator", "4 · Smallest fix", "5 · Change monitor"])
 
 # ---------------- 1. data ----------------
 with tab_data:
@@ -149,10 +187,29 @@ with tab_graph:
     left, right = st.columns([3, 2])
     with left:
         st.subheader("Cause-and-effect map learned from the data")
-        st.graphviz_chart(graph_dot(links, labels, outcome, truth), use_container_width=True)
+        check = st.toggle(f"Measure how much to trust each link ({N_RUNS} re-runs, about a minute)",
+                          help="Re-learns the map 30 times, each time hiding a random 20 % of the days, and "
+                               "counts how often each link comes back.")
+        conf, stab = None, None
+        if check:
+            with st.spinner(f"Re-learning the map {N_RUNS} times…"):
+                stab = stability(df, alpha, tau_max, outcome, N_RUNS)
+            conf = {frozenset((e["cause"], e["effect"])): e["confidence"] for e in stab["links"]}
+        st.graphviz_chart(graph_dot(links, labels, outcome, truth, conf), use_container_width=True)
         st.caption("Arrow = 'causes'. Label = strength and delay. Thicker = stronger."
                    + (" Green = confirmed by the simulator's hidden true graph, red dashed = false link."
-                      if truth else ""))
+                      if truth else "")
+                   + (" Dotted = found in fewer than 80 % of re-runs: treat with caution." if conf else ""))
+        if change_at is not None:
+            st.warning("This history contains a change in the physics part-way through. A single map for the "
+                       "whole history mixes two different machines and can miss links: see *5 · Change monitor*.")
+        if stab:
+            weak = [(f"{labels.get(e['cause'], e['cause'])} → {labels.get(e['effect'], e['effect'])}", e["confidence"])
+                    for e in stab["links"] if e["cause"] != e["effect"] and e["confidence"] < 0.8]
+            if weak:
+                st.warning("Low-confidence links: " + ", ".join(f"{n} ({c:.0%})" for n, c in weak))
+            else:
+                st.success("Every link came back in at least 80 % of the re-runs.")
     with right:
         if truth:
             st.subheader("How good is it?")
@@ -165,7 +222,9 @@ with tab_graph:
                 index=["Links found", "False links", "Real links found", "F1 score"]), use_container_width=True)
         st.info("**How it works.** For every pair of variables, PCMCI+ asks: *are they still related after "
                 "accounting for everything else?* If two variables move together only because a third one "
-                "drives both, the link vanishes once the third is known, and it is removed.")
+                "drives both, the link vanishes once the third is known, and it is removed. The time of day "
+                "(from the timestamp) is included as context, because shift schedules and the sun drive many "
+                "sensors at once.")
         with st.expander("Learned equations"):
             for d in model.describe():
                 terms = ", ".join(f"{labels.get(t['cause'], t['cause'])} ({t['coef']:+.3f}, lag {t['lag']})"
@@ -245,3 +304,62 @@ with tab_rec:
                     st.write(explain(o, units, outcome_label, step_label, as_percent=prob))
             for v, why in rec["rejected"].items():
                 st.warning(f"**{labels[v]}** rejected as a lever: {why}.")
+
+# ---------------- 5. change monitor ----------------
+with tab_change:
+    st.subheader("Has the system changed? Re-measuring every link over time")
+    st.caption("The map is learned once on a reference period. Then each link's effect size is re-measured on a "
+               "sliding window. A leak, a worn part or a new policy shows up as a link that weakens or "
+               "strengthens, and the recommended levers change with it.")
+    total_units = len(df) // unit_rows
+    if total_units < 6:
+        st.info("Not enough history for the change monitor (at least 6 periods are needed).")
+    else:
+        c = st.columns(2)
+        default_ref = max(3, min(total_units - 3, (change_at // unit_rows - 1) if change_at else total_units // 2))
+        ref_units = c[0].slider(f"Reference period: first … {unit_label}", 3, total_units - 2, default_ref)
+        win_units = c[1].slider(f"Window ({unit_label})", 1, max(1, min(7, total_units // 3)),
+                                min(3, max(1, total_units // 6)))
+        with st.spinner("Re-measuring every link on each window…"):
+            reference, table = monitor(df, ref_units * unit_rows, win_units * unit_rows, max(unit_rows // 2, 1),
+                                       alpha, tau_max, outcome, tuple(lever_desc))
+        lever_cols = [f"{v} {sign}10 %" for v in lever_desc for sign in "+-"]
+        changes = detect_changes(table.drop(columns=lever_cols), min_change=0.3, relative=True)
+        in_ref = table["window_end"] <= ref_units * unit_rows
+        # show each lever moved 10 % in the direction that helped during the reference period
+        helpful = {v: (f"{v} +10 %" if table.loc[in_ref, f"{v} +10 %"].mean() < table.loc[in_ref, f"{v} -10 %"].mean()
+                       else f"{v} -10 %") for v in lever_desc}
+        mid = (table.index + table["window_end"]) / 2 / unit_rows
+        if changes:
+            for ch in changes:
+                end = (ch["change_window"] + win_units * unit_rows) / unit_rows
+                a, b = ch["link"].split(" → ")
+                st.error(f"**{labels.get(a, a)} → {labels.get(b, b)}** changed by {ch['relative_change']:+.0%} "
+                         f"(effect {ch['before']:+.3f} → {ch['after']:+.3f}), first seen in the window ending at "
+                         f"{end:.1f} {unit_label}.")
+        else:
+            st.success("No link changed by 30 % or more: the system behaves like the reference period.")
+        links_to_show = [ch["link"] for ch in changes] or [col for col in table.columns
+                                                            if " → " in col][:4]
+        fig = go.Figure()
+        for col in links_to_show:
+            a, b = col.split(" → ")
+            fig.add_trace(go.Scatter(x=mid, y=table[col], name=f"{labels.get(a, a)} → {labels.get(b, b)}"))
+        if change_at is not None:
+            fig.add_vline(x=change_at / unit_rows, line_dash="dash", annotation_text="simulated change")
+        fig.update_layout(height=280, margin=dict(l=0, r=0, t=30, b=0), legend=dict(orientation="h"),
+                          title="Effect size of each changed link", xaxis_title=unit_label)
+        st.plotly_chart(fig, use_container_width=True)
+        if lever_cols:
+            fig = go.Figure()
+            for v, col in helpful.items():
+                fig.add_trace(go.Scatter(x=mid, y=-table[col], name=f"{labels.get(v, v)} {col[-5:].replace('-', '−')}"))
+            if change_at is not None:
+                fig.add_vline(x=change_at / unit_rows, line_dash="dash")
+            fig.update_layout(height=280, margin=dict(l=0, r=0, t=30, b=0), legend=dict(orientation="h"),
+                              title=f"How much each lever (moved 10 % the helpful way) would cut "
+                                    f"{outcome_label.lower()} (%)",
+                              xaxis_title=unit_label)
+            st.plotly_chart(fig, use_container_width=True)
+            st.caption("Direction chosen from the reference period. A line that drops towards 0 is a lever that "
+                       "has stopped working; a line near 0 throughout has no causal path to the outcome.")

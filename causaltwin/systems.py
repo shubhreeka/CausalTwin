@@ -3,7 +3,7 @@ data source changes. Adding a new system = adding one entry here (or uploading a
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Callable
+from typing import Callable, Optional
 
 from causaltwin import simulator as machine
 from causaltwin import vr_simulator as vr
@@ -25,6 +25,9 @@ class System:
     units: dict
     labels: dict
     default_plot: list
+    # optional: a change in the physics part-way through, to demo the change monitor
+    simulate_with_change: Optional[Callable] = None   # (n_steps, seed, at_step) -> (data, events)
+    change_label: str = ""
 
 
 SYSTEMS = {
@@ -39,7 +42,10 @@ SYSTEMS = {
         labels={"ambient_temp": "Ambient temp", "humidity": "Humidity", "load": "Load", "pump_speed": "Pump speed",
                 "coolant_flow": "Coolant flow", "motor_temp": "Motor temp", "vibration": "Vibration",
                 "bearing_wear": "Bearing wear", "pressure": "Pressure", "failure_risk": "Failure risk"},
-        default_plot=["motor_temp", "humidity", "pump_speed", "failure_risk"]),
+        default_plot=["motor_temp", "humidity", "pump_speed", "failure_risk"],
+        simulate_with_change=lambda n, seed, at: machine.simulate(n, seed=seed,
+                                                                  scenario=machine.Scenario(leak_at=at)),
+        change_label="Coolant leak (the pump moves far less coolant)"),
     "VR comfort (simulated)": System(
         name="VR comfort", outcome=vr.OUTCOME, outcome_label="Sickness risk",
         description="Headset telemetry from VR sessions, one row per minute. Goal: reduce cybersickness. "

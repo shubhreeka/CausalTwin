@@ -54,22 +54,66 @@ CausalTwin is given only the sensor table, never the true graph. It learns the c
 B *after* accounting for every other variable that could (conditional-independence testing with partial
 correlation, lags up to 20 minutes, α = 0.01). A correlation map is the baseline.
 
+Two pieces of background knowledge are added (Day 4):
+- **Time of day as context.** Load follows the shift schedule and ambient temperature follows the sun, so both
+  move with the hour. "Time of day" is a common cause, and it is observed, in the timestamp. It is given to
+  PCMCI+ as context (sin/cos of the hour), so the shared rhythm is explained away instead of becoming false links.
+- **The outcome is a sink.** Failure risk does not cause sensor readings. The sensor graph is learned first, and
+  the direct causes of the outcome are found in a second stage. This matters because the outcome is an exact
+  formula of its causes: conditioning on it together with one cause "explains" the other completely and hides
+  all of that cause's own causes. That was found as an instability in the confidence check, below.
+
 ![Causal discovery vs correlation](docs/day2_discovery.png)
 
-| Scored against the hidden true graph | Correlation baseline | **PCMCI+** |
-|---|---|---|
-| Links found | 19 | 13 |
-| False links | 10 | **3** |
-| Real links recovered (recall) | 9 / 10 | **10 / 10** |
-| Precision | 0.47 | **0.77** |
-| F1 | 0.62 | **0.87** |
-| Wrongly ties humidity to failure | yes | **no** |
-| Finds the cooling lever (coolant → motor) | **missed** (r = −0.26) | found |
+| Scored against the hidden true graph | Correlation baseline | PCMCI+ (Day 2) | **PCMCI+ with context (Day 4)** |
+|---|---|---|---|
+| Links found | 19 | 13 | **10** |
+| False links | 10 | 3 | **0** |
+| Real links recovered (recall) | 9 / 10 | 10 / 10 | **10 / 10** |
+| Precision | 0.47 | 0.77 | **1.00** |
+| F1 | 0.62 | 0.87 | **1.00** |
+| Wrongly ties humidity to failure | yes | no | **no** |
+| Finds the cooling lever (coolant → motor) | **missed** (r = −0.26) | found | **found** |
 
 Correlation both invents false causes (humidity) and *misses a real lever*: the effect of coolant flow is
-masked by the other heat sources. The three weak false links PCMCI+ keeps (strength ≈ 0.04) come from the
-shared daily rhythm of load and ambient temperature, a hidden "time of day" variable; Day 4's confidence
-layer is designed to flag such low-stability links.
+masked by the other heat sources. The three false links of the Day-2 version (load – ambient temperature and two
+via bearing wear) all came from the shared daily rhythm; with time of day as context they disappear.
+
+## How much to trust each link
+
+A causal map is only useful if you know which arrows to rely on. CausalTwin re-learns the map 30 times, each
+time **hiding a random 20 % of the days**, and counts how often each link comes back. Whole days are hidden so
+the time order inside every remaining day stays intact.
+
+![Link confidence](docs/day4_confidence.png)
+
+- Factory motor: all 10 real links come back in **100 %** of re-runs; the most frequent false link appears in 20 %.
+- VR comfort: all 11 real links at **100 %**; the twin's one false link (field of view → render load) at **30 %**,
+  so the confidence check flags exactly the link that is wrong.
+
+Confidence measures *stability*, not truth: a link created by an unmeasured common cause can be perfectly
+stable. That is why the time-of-day context comes first: in an earlier test without it (Tigramite's block
+bootstrap), the false load – ambient link came back in 73–93 % of resamples.
+
+## When the machine changes: the dynamic causal map
+
+A map learned last month can be wrong today. In a 45-day simulation a **coolant leak on day 30** makes the pump
+move far less coolant (the true pump → flow gain drops from 0.25 to 0.09 L/min per %). CausalTwin learns the map
+on the healthy first 29 days, then re-measures every link's effect size on a sliding 3-day window.
+
+![Regime change](docs/day4_regime_change.png)
+
+| | Before the leak | After the leak |
+|---|---|---|
+| Pump → coolant flow effect (CausalTwin) | 0.251 | **0.076** (−70 %) |
+| Other links | stable | stable (no other link moved ≥ 30 %) |
+| "Pump +20 %": CausalTwin / truth | −50.7 % / −50.6 % | **−19.7 % / −19.8 %** |
+| "Load −10 %": CausalTwin / truth | −59.8 % / −61.8 % | −57.4 % / −56.8 % |
+| Smallest fix to halve risk | load −7.5 % (or pump +19.7 %) | load −8.2 %; **no pump-only fix within ±30 %** |
+
+The change is flagged in the first window that ends after the leak (day 30.5), and only the pump → coolant
+link is flagged. A single map learned on all 45 days mixes the two machines and misses the pump → coolant link
+completely (F1 0.86), which is why the monitor keeps a healthy reference map and tracks effect sizes over time.
 
 ## What-if simulator and smallest fix
 
@@ -130,6 +174,7 @@ yet it is the strongest lever.
 | Dataset | File | Rows | Source |
 |---|---|---|---|
 | Factory motor | `data/machine_30days.csv` (+ `events_30days.csv`) | 4,320 (30 days, 10-min steps) | `causaltwin/simulator.py` |
+| Factory motor with coolant leak on day 30 | `data/machine_leak_45days.csv` (+ `events_leak_45days.csv`) | 6,480 (45 days) | `causaltwin/simulator.py` |
 | VR sessions | `data/vr_sessions.csv` (+ `vr_events.csv`) | 4,000 (66 h, 1-min steps) | `causaltwin/vr_simulator.py` |
 
 Both are generated by the included simulators (structural causal models with a known true graph), as the
@@ -146,7 +191,7 @@ scores are not available, which is why the demos use simulators.)
 - [x] **Day 1:** digital twin with known causal structure, event log, intervention (`do`) engine, correlation-trap experiment, tests
 - [x] **Day 2:** causal discovery (PCMCI+) vs correlation baseline, scored against the true graph
 - [x] **Day 3:** causal model, what-if simulator, minimal-intervention recommender, first dashboard
-- [ ] **Day 4:** confidence (bootstrap stability), dynamic graph under a regime change, explanations
+- [x] **Day 4:** time-of-day context and two-stage discovery (F1 1.00), link confidence, dynamic graph under a coolant leak, change monitor in the dashboard
 - [ ] **Day 5:** interactive dashboard and live deployment
 - [ ] **Day 6:** documentation and demo video
 
@@ -154,7 +199,8 @@ scores are not available, which is why the demos use simulators.)
 
 ```
 causaltwin/simulator.py      digital twin (SCM), interventions, ground-truth graph
-causaltwin/discovery.py      PCMCI+ causal discovery, correlation baseline, scoring
+causaltwin/discovery.py      PCMCI+ causal discovery (time-of-day context, two stages), link confidence, correlation baseline, scoring
+causaltwin/dynamic.py        sliding-window effect sizes and change detection (dynamic causal map)
 causaltwin/model.py          causal model fitted on the learned graph, counterfactual what-if engine
 causaltwin/recommend.py      smallest-intervention search and plain-English explanations
 causaltwin/vr_simulator.py   second system: VR comfort twin (cybersickness)
@@ -164,6 +210,7 @@ scripts/01_correlation_trap.py   Day-1 experiment (figure + JSON in docs/)
 scripts/02_discovery.py      Day-2 experiment (figure + JSON in docs/)
 scripts/03_what_if.py        Day-3 experiment (figure + JSON in docs/)
 scripts/04_vr_twin.py        VR comfort twin experiment (data, figure + JSON)
+scripts/05_confidence_and_change.py   Day-4 experiment: link confidence and the coolant-leak monitor
 tests/                       automated checks (python -m pytest)
 data/                        generated sensor and event data
 ```
@@ -178,6 +225,7 @@ python scripts/01_correlation_trap.py
 python scripts/02_discovery.py
 python scripts/03_what_if.py
 python scripts/04_vr_twin.py
+python scripts/05_confidence_and_change.py   # about 2 minutes
 python -m pytest
 streamlit run app.py              # opens the dashboard in the browser
 ```

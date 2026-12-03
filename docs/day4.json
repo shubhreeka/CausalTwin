@@ -1,0 +1,278 @@
+{
+  "context_ablation": {
+    "without time-of-day context": {
+      "f1": 0.8695652173913044,
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "n_found": 13,
+      "false_links": [
+        "ambient_temp - bearing_wear",
+        "ambient_temp - load",
+        "bearing_wear - load"
+      ],
+      "missed_links": []
+    },
+    "with time-of-day context": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "n_found": 10,
+      "false_links": [],
+      "missed_links": []
+    }
+  },
+  "confidence": {
+    "Factory motor": [
+      {
+        "link": "ambient_temp → humidity",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "ambient_temp → motor_temp",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "load → motor_temp",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "load → vibration",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "pump_speed → coolant_flow",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "pump_speed → pressure",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "coolant_flow → motor_temp",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "bearing_wear → vibration",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "motor_temp → failure_risk",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "vibration → failure_risk",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "motor_temp – vibration",
+        "confidence": 0.2,
+        "true": false,
+        "in_final_graph": false
+      },
+      {
+        "link": "ambient_temp – failure_risk",
+        "confidence": 0.033,
+        "true": false,
+        "in_final_graph": false
+      },
+      {
+        "link": "failure_risk – humidity",
+        "confidence": 0.033,
+        "true": false,
+        "in_final_graph": false
+      }
+    ],
+    "VR comfort": [
+      {
+        "link": "scene_motion → render_load",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "scene_motion → vection",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "graphics_quality → render_load",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "render_load → frame_rate",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "render_load → headset_temp",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "frame_rate → latency",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "latency → discomfort",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "locomotion_speed → vection",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "field_of_view → vection",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "vection → discomfort",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "discomfort → sickness_risk",
+        "confidence": 1.0,
+        "true": true,
+        "in_final_graph": true
+      },
+      {
+        "link": "field_of_view → render_load",
+        "confidence": 0.3,
+        "true": false,
+        "in_final_graph": true
+      }
+    ]
+  },
+  "leak": {
+    "leak_day": 30,
+    "days": 45,
+    "window_days": 3,
+    "reference_f1": 1.0,
+    "single_map_f1": 0.8571428571428572,
+    "single_map_missed": [
+      "coolant_flow - pump_speed"
+    ],
+    "changes": [
+      {
+        "link": "pump_speed → coolant_flow",
+        "change_window": 3960,
+        "before": 0.2509913372261799,
+        "after": 0.0757785628336219,
+        "jump": -0.175212774392558,
+        "relative_change": -0.698082955088867
+      }
+    ],
+    "what_if_truth": {
+      "pump +20 %": {
+        "healthy": -50.63136777580179,
+        "leak": -19.84506122113955
+      },
+      "load −10 %": {
+        "healthy": -61.790344956966024,
+        "leak": -56.807318973831556
+      }
+    },
+    "what_if_causaltwin": {
+      "pump +20 %": {
+        "healthy": -50.72485220193244,
+        "leak": -19.650897443427393
+      },
+      "load −10 %": {
+        "healthy": -59.83140611967334,
+        "leak": -57.43815221251315
+      }
+    },
+    "recommendations": {
+      "before leak": {
+        "options": [
+          {
+            "changes_pct": {
+              "load": -7.5
+            },
+            "predicted_pct": -50.302085693346314,
+            "true_pct": -51.33474320938753,
+            "text": "Recommendation: lower load by 7.5 %. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.43 °C, vibration -0.19 mm/s. Failure risk falls from 0.77 % to 0.38 % per 10-minute step (-50 %)."
+          },
+          {
+            "changes_pct": {
+              "pump_speed": 2.0,
+              "load": -6.8
+            },
+            "predicted_pct": -50.58134903337405,
+            "true_pct": -51.5841095277514,
+            "text": "Recommendation: raise pump speed by 2.0 % and lower load by 6.8 %. It works through pump_speed → coolant_flow → motor_temp → failure_risk. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.59 °C, coolant flow +0.69 L/min, vibration -0.17 mm/s, pressure +0.06 bar. Failure risk falls from 0.77 % to 0.38 % per 10-minute step (-51 %)."
+          },
+          {
+            "changes_pct": {
+              "pump_speed": 19.7
+            },
+            "predicted_pct": -50.050255669591785,
+            "true_pct": -50.136649205458006,
+            "text": "Recommendation: raise pump speed by 19.7 %. It works through pump_speed → coolant_flow → motor_temp → failure_risk. Expected side effects: coolant flow +6.78 L/min, motor temp -3.73 °C, pressure +0.54 bar. Failure risk falls from 0.77 % to 0.39 % per 10-minute step (-50 %)."
+          }
+        ],
+        "rejected": {
+          "humidity": "no causal path to failure risk"
+        }
+      },
+      "after leak": {
+        "options": [
+          {
+            "changes_pct": {
+              "load": -8.2
+            },
+            "predicted_pct": -50.41385703537021,
+            "true_pct": -49.39459264167171,
+            "text": "Recommendation: lower load by 8.2 %. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.71 °C, vibration -0.21 mm/s. Failure risk falls from 4.72 % to 2.34 % per 10-minute step (-50 %)."
+          },
+          {
+            "changes_pct": {
+              "pump_speed": 2.0,
+              "load": -8.0
+            },
+            "predicted_pct": -50.841239189508464,
+            "true_pct": -49.77418152588494,
+            "text": "Recommendation: raise pump speed by 2.0 % and lower load by 8.0 %. It works through pump_speed → coolant_flow → motor_temp → failure_risk. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.79 °C, coolant flow +0.28 L/min, vibration -0.20 mm/s, pressure +0.06 bar. Failure risk falls from 4.72 % to 2.32 % per 10-minute step (-51 %)."
+          }
+        ],
+        "rejected": {
+          "humidity": "no causal path to failure risk"
+        }
+      }
+    }
+  }
+}

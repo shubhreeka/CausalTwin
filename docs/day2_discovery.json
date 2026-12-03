@@ -30,18 +30,14 @@
     ]
   },
   "PCMCI+ causal discovery": {
-    "precision": 0.7692307692307693,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1": 0.8695652173913044,
-    "n_found": 13,
+    "f1": 1.0,
+    "n_found": 10,
     "n_true": 10,
     "correct": 10,
     "orientation_accuracy": 0.9090909090909091,
-    "false_links": [
-      "ambient_temp - bearing_wear",
-      "ambient_temp - load",
-      "bearing_wear - load"
-    ],
+    "false_links": [],
     "missed_links": [],
     "wrongly_linked_to_humidity": []
   },
@@ -51,48 +47,32 @@
       "effect": "humidity",
       "lag": 0,
       "directed": true,
-      "strength": 0.3169464357932017,
-      "p_value": 3.5331502466463877e-101
-    },
-    {
-      "cause": "ambient_temp",
-      "effect": "load",
-      "lag": 0,
-      "directed": false,
-      "strength": 0.04773624067801466,
-      "p_value": 0.0017133821006413109
+      "strength": 0.30077220929973947,
+      "p_value": 7.638754296724782e-91
     },
     {
       "cause": "ambient_temp",
       "effect": "motor_temp",
       "lag": 0,
       "directed": true,
-      "strength": 0.22746674050670232,
-      "p_value": 1.0919486786972551e-51
-    },
-    {
-      "cause": "ambient_temp",
-      "effect": "bearing_wear",
-      "lag": 0,
-      "directed": true,
-      "strength": 0.04073552364135171,
-      "p_value": 0.0074739052839039415
+      "strength": 0.21841090759562473,
+      "p_value": 1.0706397344615291e-47
     },
     {
       "cause": "load",
       "effect": "motor_temp",
       "lag": 1,
       "directed": true,
-      "strength": 0.4785295896154479,
-      "p_value": 1.3523955320578716e-245
+      "strength": 0.5470150172117552,
+      "p_value": 0.0
     },
     {
       "cause": "load",
       "effect": "vibration",
       "lag": 1,
       "directed": true,
-      "strength": 0.2103910699325414,
-      "p_value": 2.4960852420220645e-44
+      "strength": 0.21414260221174816,
+      "p_value": 7.072994623627011e-46
     },
     {
       "cause": "pump_speed",
@@ -115,40 +95,32 @@
       "effect": "motor_temp",
       "lag": 1,
       "directed": true,
-      "strength": -0.22206291865166067,
-      "p_value": 2.762789236481451e-49
-    },
-    {
-      "cause": "motor_temp",
-      "effect": "failure_risk",
-      "lag": 0,
-      "directed": true,
-      "strength": 0.36895965605622794,
-      "p_value": 5.2619617833658445e-139
-    },
-    {
-      "cause": "vibration",
-      "effect": "failure_risk",
-      "lag": 0,
-      "directed": true,
-      "strength": 0.5289088388735064,
-      "p_value": 3.386678997186783e-309
-    },
-    {
-      "cause": "bearing_wear",
-      "effect": "load",
-      "lag": 0,
-      "directed": true,
-      "strength": 0.041101685094176235,
-      "p_value": 0.006941305089171353
+      "strength": -0.23516635081091694,
+      "p_value": 3.191637666622943e-55
     },
     {
       "cause": "bearing_wear",
       "effect": "vibration",
       "lag": 1,
       "directed": true,
-      "strength": 0.09875305128179407,
-      "p_value": 8.141874123391634e-11
+      "strength": 0.10005326107378926,
+      "p_value": 4.5814631698789844e-11
+    },
+    {
+      "cause": "motor_temp",
+      "effect": "failure_risk",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.5268439336271268,
+      "p_value": 1.9349078259751383e-306
+    },
+    {
+      "cause": "vibration",
+      "effect": "failure_risk",
+      "lag": 0,
+      "directed": true,
+      "strength": 0.6268424678627657,
+      "p_value": 0.0
     }
   ]
 }

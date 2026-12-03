@@ -1,0 +1,1782 @@
+timestamp,step,event,detail
+2026-11-02 13:40:00,226,alarm_high_temp,motor 92.2 C
+2026-11-02 13:50:00,227,alarm_high_temp,motor 92.1 C
+2026-11-02 15:10:00,235,alarm_high_temp,motor 92.1 C
+2026-11-02 15:20:00,236,alarm_high_temp,motor 92.6 C
+2026-11-02 15:30:00,237,alarm_high_temp,motor 92.1 C
+2026-11-02 15:40:00,238,alarm_high_temp,motor 93.6 C
+2026-11-02 15:50:00,239,alarm_high_temp,motor 93.1 C
+2026-11-02 16:00:00,240,alarm_high_temp,motor 92.7 C
+2026-11-03 12:40:00,364,alarm_high_temp,motor 92.4 C
+2026-11-03 12:50:00,365,alarm_high_temp,motor 93.5 C
+2026-11-03 13:00:00,366,alarm_high_temp,motor 92.3 C
+2026-11-03 13:50:00,371,alarm_high_temp,motor 94.0 C
+2026-11-03 14:00:00,372,alarm_high_temp,motor 93.2 C
+2026-11-03 14:10:00,373,alarm_high_temp,motor 94.0 C
+2026-11-03 14:20:00,374,alarm_high_temp,motor 95.4 C
+2026-11-03 14:30:00,375,alarm_high_temp,motor 95.8 C
+2026-11-03 14:40:00,376,alarm_high_temp,motor 97.4 C
+2026-11-03 14:50:00,377,alarm_high_temp,motor 97.6 C
+2026-11-03 15:00:00,378,alarm_high_temp,motor 98.8 C
+2026-11-03 15:00:00,378,failure,unplanned stop
+2026-11-03 15:10:00,379,alarm_high_temp,motor 98.5 C
+2026-11-03 15:20:00,380,alarm_high_temp,motor 97.7 C
+2026-11-03 15:20:00,380,failure,unplanned stop
+2026-11-03 15:30:00,381,alarm_high_temp,motor 97.5 C
+2026-11-03 15:40:00,382,alarm_high_temp,motor 98.9 C
+2026-11-03 15:50:00,383,alarm_high_temp,motor 98.2 C
+2026-11-03 15:50:00,383,failure,unplanned stop
+2026-11-03 16:00:00,384,alarm_high_temp,motor 97.5 C
+2026-11-03 16:10:00,385,alarm_high_temp,motor 97.8 C
+2026-11-03 16:20:00,386,alarm_high_temp,motor 97.8 C
+2026-11-03 16:30:00,387,alarm_high_temp,motor 97.3 C
+2026-11-03 16:40:00,388,alarm_high_temp,motor 94.6 C
+2026-11-03 16:50:00,389,alarm_high_temp,motor 96.1 C
+2026-11-03 17:00:00,390,alarm_high_temp,motor 95.2 C
+2026-11-03 17:10:00,391,alarm_high_temp,motor 92.9 C
+2026-11-03 17:20:00,392,alarm_high_temp,motor 93.9 C
+2026-11-03 17:30:00,393,alarm_high_temp,motor 93.8 C
+2026-11-03 17:40:00,394,alarm_high_temp,motor 93.9 C
+2026-11-03 17:50:00,395,alarm_high_temp,motor 94.2 C
+2026-11-03 18:00:00,396,alarm_high_temp,motor 94.3 C
+2026-11-03 18:10:00,397,alarm_high_temp,motor 92.2 C
+2026-11-03 18:20:00,398,alarm_high_temp,motor 93.3 C
+2026-11-03 18:30:00,399,alarm_high_temp,motor 92.1 C
+2026-11-03 18:40:00,400,alarm_high_temp,motor 92.3 C
+2026-11-04 09:40:00,490,failure,unplanned stop
+2026-11-04 13:50:00,515,alarm_high_temp,motor 93.7 C
+2026-11-04 14:00:00,516,alarm_high_temp,motor 93.9 C
+2026-11-04 14:10:00,517,alarm_high_temp,motor 94.5 C
+2026-11-04 14:20:00,518,alarm_high_temp,motor 95.1 C
+2026-11-04 14:30:00,519,alarm_high_temp,motor 94.1 C
+2026-11-04 14:40:00,520,alarm_high_temp,motor 94.5 C
+2026-11-04 14:50:00,521,alarm_high_temp,motor 95.3 C
+2026-11-04 15:00:00,522,alarm_high_temp,motor 94.5 C
+2026-11-04 15:00:00,522,failure,unplanned stop
+2026-11-04 15:10:00,523,alarm_high_temp,motor 96.6 C
+2026-11-04 15:20:00,524,alarm_high_temp,motor 97.0 C
+2026-11-04 15:30:00,525,alarm_high_temp,motor 97.9 C
+2026-11-04 15:40:00,526,alarm_high_temp,motor 97.2 C
+2026-11-04 15:50:00,527,alarm_high_temp,motor 96.1 C
+2026-11-04 16:00:00,528,alarm_high_temp,motor 94.6 C
+2026-11-04 16:10:00,529,alarm_high_temp,motor 93.6 C
+2026-11-04 16:20:00,530,alarm_high_temp,motor 93.0 C
+2026-11-04 16:30:00,531,alarm_high_temp,motor 92.1 C
+2026-11-05 13:00:00,654,alarm_high_temp,motor 92.3 C
+2026-11-05 13:10:00,655,alarm_high_temp,motor 92.0 C
+2026-11-05 13:20:00,656,alarm_high_temp,motor 93.1 C
+2026-11-05 13:40:00,658,alarm_high_temp,motor 92.5 C
+2026-11-05 13:50:00,659,alarm_high_temp,motor 93.0 C
+2026-11-05 14:00:00,660,alarm_high_temp,motor 93.8 C
+2026-11-05 14:10:00,661,alarm_high_temp,motor 95.7 C
+2026-11-05 14:20:00,662,alarm_high_temp,motor 94.4 C
+2026-11-05 14:30:00,663,alarm_high_temp,motor 94.2 C
+2026-11-05 14:40:00,664,alarm_high_temp,motor 93.5 C
+2026-11-05 14:50:00,665,alarm_high_temp,motor 93.5 C
+2026-11-05 15:00:00,666,alarm_high_temp,motor 92.5 C
+2026-11-05 15:10:00,667,alarm_high_temp,motor 93.5 C
+2026-11-05 15:20:00,668,alarm_high_temp,motor 93.4 C
+2026-11-05 15:30:00,669,alarm_high_temp,motor 94.9 C
+2026-11-05 15:40:00,670,alarm_high_temp,motor 93.1 C
+2026-11-05 15:50:00,671,alarm_high_temp,motor 93.4 C
+2026-11-05 16:00:00,672,alarm_high_temp,motor 94.0 C
+2026-11-05 16:10:00,673,alarm_high_temp,motor 94.2 C
+2026-11-05 16:20:00,674,alarm_high_temp,motor 92.4 C
+2026-11-06 11:20:00,788,alarm_high_temp,motor 92.4 C
+2026-11-06 11:30:00,789,alarm_high_temp,motor 92.4 C
+2026-11-06 11:40:00,790,alarm_high_temp,motor 94.0 C
+2026-11-06 11:50:00,791,alarm_high_temp,motor 94.3 C
+2026-11-06 12:00:00,792,alarm_high_temp,motor 93.0 C
+2026-11-06 12:10:00,793,alarm_high_temp,motor 92.1 C
+2026-11-06 12:20:00,794,alarm_high_temp,motor 92.5 C
+2026-11-06 13:50:00,803,alarm_high_temp,motor 92.5 C
+2026-11-06 14:00:00,804,alarm_high_temp,motor 93.6 C
+2026-11-06 14:10:00,805,alarm_high_temp,motor 92.8 C
+2026-11-06 14:20:00,806,alarm_high_temp,motor 92.5 C
+2026-11-06 14:30:00,807,alarm_high_temp,motor 92.8 C
+2026-11-06 14:50:00,809,alarm_high_temp,motor 92.5 C
+2026-11-06 15:00:00,810,alarm_high_temp,motor 92.1 C
+2026-11-06 15:10:00,811,alarm_high_temp,motor 92.7 C
+2026-11-06 15:20:00,812,alarm_high_temp,motor 94.4 C
+2026-11-06 15:30:00,813,alarm_high_temp,motor 94.7 C
+2026-11-06 15:40:00,814,alarm_high_temp,motor 95.0 C
+2026-11-06 15:50:00,815,alarm_high_temp,motor 94.6 C
+2026-11-06 16:00:00,816,alarm_high_temp,motor 94.2 C
+2026-11-06 16:00:00,816,failure,unplanned stop
+2026-11-06 16:10:00,817,failure,unplanned stop
+2026-11-06 16:20:00,818,alarm_high_temp,motor 92.1 C
+2026-11-06 16:30:00,819,alarm_high_temp,motor 92.2 C
+2026-11-07 08:20:00,914,failure,unplanned stop
+2026-11-08 00:00:00,1008,maintenance,scheduled bearing replacement
+2026-11-08 12:10:00,1081,alarm_high_temp,motor 92.4 C
+2026-11-08 12:20:00,1082,alarm_high_temp,motor 92.5 C
+2026-11-08 12:30:00,1083,alarm_high_temp,motor 93.1 C
+2026-11-08 12:40:00,1084,alarm_high_temp,motor 93.5 C
+2026-11-08 12:50:00,1085,alarm_high_temp,motor 93.7 C
+2026-11-08 13:00:00,1086,alarm_high_temp,motor 94.8 C
+2026-11-08 13:10:00,1087,alarm_high_temp,motor 95.0 C
+2026-11-08 13:20:00,1088,alarm_high_temp,motor 94.2 C
+2026-11-08 13:30:00,1089,alarm_high_temp,motor 94.1 C
+2026-11-08 13:40:00,1090,alarm_high_temp,motor 93.8 C
+2026-11-08 13:50:00,1091,alarm_high_temp,motor 94.1 C
+2026-11-08 14:00:00,1092,alarm_high_temp,motor 94.2 C
+2026-11-08 14:10:00,1093,alarm_high_temp,motor 92.9 C
+2026-11-08 15:10:00,1099,alarm_high_temp,motor 93.8 C
+2026-11-08 15:20:00,1100,alarm_high_temp,motor 93.7 C
+2026-11-08 15:30:00,1101,alarm_high_temp,motor 94.5 C
+2026-11-08 15:40:00,1102,alarm_high_temp,motor 93.6 C
+2026-11-08 15:50:00,1103,alarm_high_temp,motor 92.2 C
+2026-11-08 16:00:00,1104,alarm_high_temp,motor 93.4 C
+2026-11-10 12:10:00,1369,alarm_high_temp,motor 93.1 C
+2026-11-10 12:20:00,1370,alarm_high_temp,motor 92.9 C
+2026-11-10 12:30:00,1371,alarm_high_temp,motor 93.5 C
+2026-11-10 12:30:00,1371,failure,unplanned stop
+2026-11-10 12:40:00,1372,alarm_high_temp,motor 92.8 C
+2026-11-10 12:50:00,1373,alarm_high_temp,motor 93.3 C
+2026-11-10 13:00:00,1374,alarm_high_temp,motor 93.5 C
+2026-11-10 13:10:00,1375,alarm_high_temp,motor 92.1 C
+2026-11-10 14:30:00,1383,alarm_high_temp,motor 92.3 C
+2026-11-10 14:40:00,1384,alarm_high_temp,motor 92.6 C
+2026-11-10 15:00:00,1386,alarm_high_temp,motor 92.1 C
+2026-11-10 15:10:00,1387,alarm_high_temp,motor 92.1 C
+2026-11-10 15:20:00,1388,alarm_high_temp,motor 92.4 C
+2026-11-12 07:40:00,1630,failure,unplanned stop
+2026-11-12 11:40:00,1654,alarm_high_temp,motor 92.4 C
+2026-11-12 11:50:00,1655,alarm_high_temp,motor 92.9 C
+2026-11-12 12:00:00,1656,alarm_high_temp,motor 94.5 C
+2026-11-12 12:10:00,1657,alarm_high_temp,motor 94.8 C
+2026-11-12 12:20:00,1658,alarm_high_temp,motor 93.9 C
+2026-11-12 12:30:00,1659,alarm_high_temp,motor 94.2 C
+2026-11-12 12:40:00,1660,alarm_high_temp,motor 94.4 C
+2026-11-12 12:50:00,1661,alarm_high_temp,motor 93.4 C
+2026-11-12 13:00:00,1662,alarm_high_temp,motor 93.2 C
+2026-11-12 13:10:00,1663,alarm_high_temp,motor 94.2 C
+2026-11-12 13:20:00,1664,alarm_high_temp,motor 94.1 C
+2026-11-12 13:30:00,1665,alarm_high_temp,motor 94.3 C
+2026-11-12 13:40:00,1666,alarm_high_temp,motor 92.1 C
+2026-11-12 13:50:00,1667,alarm_high_temp,motor 92.6 C
+2026-11-12 14:00:00,1668,alarm_high_temp,motor 92.1 C
+2026-11-12 15:50:00,1679,alarm_high_temp,motor 93.0 C
+2026-11-12 16:00:00,1680,alarm_high_temp,motor 92.1 C
+2026-11-12 17:00:00,1686,failure,unplanned stop
+2026-11-13 12:30:00,1803,failure,unplanned stop
+2026-11-13 13:20:00,1808,alarm_high_temp,motor 92.6 C
+2026-11-13 13:30:00,1809,alarm_high_temp,motor 94.7 C
+2026-11-13 13:40:00,1810,alarm_high_temp,motor 95.9 C
+2026-11-13 13:50:00,1811,alarm_high_temp,motor 94.1 C
+2026-11-13 14:00:00,1812,alarm_high_temp,motor 93.0 C
+2026-11-13 14:10:00,1813,alarm_high_temp,motor 92.9 C
+2026-11-13 14:20:00,1814,alarm_high_temp,motor 93.6 C
+2026-11-13 14:30:00,1815,alarm_high_temp,motor 93.2 C
+2026-11-13 14:40:00,1816,alarm_high_temp,motor 94.3 C
+2026-11-13 14:50:00,1817,alarm_high_temp,motor 93.5 C
+2026-11-13 15:00:00,1818,alarm_high_temp,motor 92.4 C
+2026-11-13 15:00:00,1818,failure,unplanned stop
+2026-11-13 15:10:00,1819,alarm_high_temp,motor 93.0 C
+2026-11-13 15:20:00,1820,alarm_high_temp,motor 93.1 C
+2026-11-13 15:30:00,1821,alarm_high_temp,motor 93.7 C
+2026-11-13 15:40:00,1822,alarm_high_temp,motor 92.5 C
+2026-11-13 15:50:00,1823,alarm_high_temp,motor 92.6 C
+2026-11-13 16:00:00,1824,alarm_high_temp,motor 92.9 C
+2026-11-13 16:30:00,1827,alarm_high_temp,motor 92.1 C
+2026-11-14 12:00:00,1944,alarm_high_temp,motor 92.0 C
+2026-11-14 12:10:00,1945,alarm_high_temp,motor 93.2 C
+2026-11-14 12:20:00,1946,alarm_high_temp,motor 93.3 C
+2026-11-14 12:30:00,1947,alarm_high_temp,motor 93.4 C
+2026-11-14 12:40:00,1948,alarm_high_temp,motor 92.2 C
+2026-11-14 13:40:00,1954,alarm_high_temp,motor 92.4 C
+2026-11-14 14:10:00,1957,alarm_high_temp,motor 94.1 C
+2026-11-14 14:20:00,1958,alarm_high_temp,motor 94.2 C
+2026-11-14 14:30:00,1959,alarm_high_temp,motor 94.5 C
+2026-11-14 14:40:00,1960,alarm_high_temp,motor 94.4 C
+2026-11-14 14:40:00,1960,failure,unplanned stop
+2026-11-14 14:50:00,1961,alarm_high_temp,motor 93.8 C
+2026-11-14 15:00:00,1962,alarm_high_temp,motor 94.8 C
+2026-11-14 15:10:00,1963,alarm_high_temp,motor 94.1 C
+2026-11-14 15:10:00,1963,failure,unplanned stop
+2026-11-14 15:20:00,1964,alarm_high_temp,motor 93.0 C
+2026-11-14 15:30:00,1965,alarm_high_temp,motor 92.5 C
+2026-11-14 15:40:00,1966,alarm_high_temp,motor 93.3 C
+2026-11-14 15:50:00,1967,alarm_high_temp,motor 93.1 C
+2026-11-14 16:00:00,1968,alarm_high_temp,motor 92.8 C
+2026-11-14 19:00:00,1986,alarm_high_temp,motor 92.6 C
+2026-11-14 21:20:00,2000,failure,unplanned stop
+2026-11-15 00:00:00,2016,maintenance,scheduled bearing replacement
+2026-11-15 12:50:00,2093,alarm_high_temp,motor 92.0 C
+2026-11-16 10:30:00,2223,failure,unplanned stop
+2026-11-16 17:50:00,2267,failure,unplanned stop
+2026-11-18 14:30:00,2535,alarm_high_temp,motor 92.2 C
+2026-11-18 15:30:00,2541,alarm_high_temp,motor 92.2 C
+2026-11-18 15:40:00,2542,alarm_high_temp,motor 92.5 C
+2026-11-19 13:00:00,2670,alarm_high_temp,motor 92.1 C
+2026-11-19 13:10:00,2671,alarm_high_temp,motor 93.6 C
+2026-11-19 13:10:00,2671,failure,unplanned stop
+2026-11-19 13:20:00,2672,alarm_high_temp,motor 94.2 C
+2026-11-19 13:30:00,2673,alarm_high_temp,motor 92.3 C
+2026-11-19 13:40:00,2674,alarm_high_temp,motor 92.6 C
+2026-11-20 13:20:00,2816,alarm_high_temp,motor 92.4 C
+2026-11-21 12:50:00,2957,alarm_high_temp,motor 92.0 C
+2026-11-21 13:00:00,2958,alarm_high_temp,motor 92.3 C
+2026-11-21 13:10:00,2959,alarm_high_temp,motor 93.4 C
+2026-11-21 13:20:00,2960,alarm_high_temp,motor 94.6 C
+2026-11-21 13:30:00,2961,alarm_high_temp,motor 94.6 C
+2026-11-21 13:40:00,2962,alarm_high_temp,motor 94.6 C
+2026-11-21 13:50:00,2963,alarm_high_temp,motor 94.2 C
+2026-11-21 14:00:00,2964,alarm_high_temp,motor 94.5 C
+2026-11-21 14:10:00,2965,alarm_high_temp,motor 95.4 C
+2026-11-21 14:20:00,2966,alarm_high_temp,motor 95.3 C
+2026-11-21 14:30:00,2967,alarm_high_temp,motor 94.4 C
+2026-11-21 14:40:00,2968,alarm_high_temp,motor 95.0 C
+2026-11-21 14:50:00,2969,alarm_high_temp,motor 94.5 C
+2026-11-21 15:00:00,2970,alarm_high_temp,motor 94.3 C
+2026-11-21 15:10:00,2971,alarm_high_temp,motor 94.3 C
+2026-11-21 15:20:00,2972,alarm_high_temp,motor 95.2 C
+2026-11-21 15:30:00,2973,alarm_high_temp,motor 94.1 C
+2026-11-21 15:40:00,2974,alarm_high_temp,motor 93.0 C
+2026-11-21 15:50:00,2975,alarm_high_temp,motor 94.1 C
+2026-11-21 16:00:00,2976,alarm_high_temp,motor 93.1 C
+2026-11-21 16:10:00,2977,alarm_high_temp,motor 92.6 C
+2026-11-22 00:00:00,3024,maintenance,scheduled bearing replacement
+2026-11-25 14:50:00,3545,alarm_high_temp,motor 92.1 C
+2026-11-25 15:20:00,3548,alarm_high_temp,motor 92.8 C
+2026-11-25 15:30:00,3549,alarm_high_temp,motor 92.6 C
+2026-11-25 15:40:00,3550,alarm_high_temp,motor 92.6 C
+2026-11-25 15:50:00,3551,alarm_high_temp,motor 92.3 C
+2026-11-26 12:40:00,3676,alarm_high_temp,motor 92.4 C
+2026-11-27 12:40:00,3820,failure,unplanned stop
+2026-11-28 07:40:00,3934,failure,unplanned stop
+2026-11-28 11:30:00,3957,failure,unplanned stop
+2026-11-28 12:50:00,3965,alarm_high_temp,motor 92.4 C
+2026-11-28 13:00:00,3966,alarm_high_temp,motor 92.0 C
+2026-11-28 13:10:00,3967,alarm_high_temp,motor 92.8 C
+2026-11-28 13:20:00,3968,alarm_high_temp,motor 92.9 C
+2026-11-28 13:30:00,3969,alarm_high_temp,motor 92.2 C
+2026-11-28 13:40:00,3970,alarm_high_temp,motor 92.5 C
+2026-11-28 13:50:00,3971,alarm_high_temp,motor 94.0 C
+2026-11-28 14:00:00,3972,alarm_high_temp,motor 93.5 C
+2026-11-28 14:10:00,3973,alarm_high_temp,motor 93.4 C
+2026-11-28 14:20:00,3974,alarm_high_temp,motor 93.6 C
+2026-11-28 14:30:00,3975,alarm_high_temp,motor 93.6 C
+2026-11-28 14:40:00,3976,alarm_high_temp,motor 93.6 C
+2026-11-28 14:40:00,3976,failure,unplanned stop
+2026-11-28 14:50:00,3977,alarm_high_temp,motor 92.6 C
+2026-11-28 15:00:00,3978,alarm_high_temp,motor 93.4 C
+2026-11-28 15:10:00,3979,alarm_high_temp,motor 94.0 C
+2026-11-28 15:20:00,3980,alarm_high_temp,motor 94.7 C
+2026-11-28 15:30:00,3981,alarm_high_temp,motor 95.7 C
+2026-11-28 15:40:00,3982,alarm_high_temp,motor 94.5 C
+2026-11-28 15:50:00,3983,alarm_high_temp,motor 94.6 C
+2026-11-28 16:00:00,3984,alarm_high_temp,motor 93.7 C
+2026-11-28 16:10:00,3985,alarm_high_temp,motor 92.6 C
+2026-11-28 16:50:00,3989,failure,unplanned stop
+2026-11-28 17:40:00,3994,failure,unplanned stop
+2026-11-29 00:00:00,4032,maintenance,scheduled bearing replacement
+2026-11-29 11:00:00,4098,alarm_high_temp,motor 92.2 C
+2026-11-29 11:10:00,4099,alarm_high_temp,motor 93.2 C
+2026-11-29 11:20:00,4100,alarm_high_temp,motor 94.6 C
+2026-11-29 11:30:00,4101,alarm_high_temp,motor 94.6 C
+2026-11-29 11:40:00,4102,alarm_high_temp,motor 93.9 C
+2026-11-29 11:50:00,4103,alarm_high_temp,motor 92.9 C
+2026-11-29 12:10:00,4105,alarm_high_temp,motor 92.8 C
+2026-11-29 12:20:00,4106,alarm_high_temp,motor 94.0 C
+2026-11-29 12:40:00,4108,alarm_high_temp,motor 93.0 C
+2026-11-29 12:40:00,4108,failure,unplanned stop
+2026-11-29 12:50:00,4109,alarm_high_temp,motor 95.1 C
+2026-11-29 13:00:00,4110,alarm_high_temp,motor 94.3 C
+2026-11-29 13:10:00,4111,alarm_high_temp,motor 95.5 C
+2026-11-29 13:20:00,4112,alarm_high_temp,motor 95.2 C
+2026-11-29 13:30:00,4113,alarm_high_temp,motor 94.2 C
+2026-11-29 13:40:00,4114,alarm_high_temp,motor 94.4 C
+2026-11-29 13:50:00,4115,alarm_high_temp,motor 94.5 C
+2026-11-29 14:00:00,4116,alarm_high_temp,motor 96.1 C
+2026-11-29 14:10:00,4117,alarm_high_temp,motor 95.2 C
+2026-11-29 14:20:00,4118,alarm_high_temp,motor 95.7 C
+2026-11-29 14:30:00,4119,alarm_high_temp,motor 96.0 C
+2026-11-29 14:40:00,4120,alarm_high_temp,motor 96.7 C
+2026-11-29 14:50:00,4121,alarm_high_temp,motor 95.6 C
+2026-11-29 15:00:00,4122,alarm_high_temp,motor 97.3 C
+2026-11-29 15:10:00,4123,alarm_high_temp,motor 97.2 C
+2026-11-29 15:20:00,4124,alarm_high_temp,motor 96.8 C
+2026-11-29 15:30:00,4125,alarm_high_temp,motor 94.8 C
+2026-11-29 15:40:00,4126,alarm_high_temp,motor 92.8 C
+2026-11-29 15:50:00,4127,alarm_high_temp,motor 92.8 C
+2026-11-29 16:00:00,4128,alarm_high_temp,motor 93.3 C
+2026-11-30 09:40:00,4234,failure,unplanned stop
+2026-11-30 11:40:00,4246,alarm_high_temp,motor 92.7 C
+2026-11-30 11:50:00,4247,alarm_high_temp,motor 93.6 C
+2026-11-30 12:00:00,4248,alarm_high_temp,motor 93.1 C
+2026-11-30 12:10:00,4249,alarm_high_temp,motor 93.1 C
+2026-11-30 12:20:00,4250,alarm_high_temp,motor 92.4 C
+2026-11-30 12:30:00,4251,alarm_high_temp,motor 92.1 C
+2026-11-30 12:40:00,4252,alarm_high_temp,motor 92.4 C
+2026-11-30 12:50:00,4253,alarm_high_temp,motor 92.7 C
+2026-11-30 13:00:00,4254,failure,unplanned stop
+2026-11-30 15:10:00,4267,alarm_high_temp,motor 92.3 C
+2026-11-30 15:30:00,4269,alarm_high_temp,motor 92.1 C
+2026-11-30 15:40:00,4270,alarm_high_temp,motor 92.1 C
+2026-11-30 16:00:00,4272,alarm_high_temp,motor 92.9 C
+2026-11-30 16:10:00,4273,alarm_high_temp,motor 92.0 C
+2026-12-01 00:00:00,4320,coolant_leak,coolant loss reduces pump effectiveness
+2026-12-01 07:00:00,4362,alarm_high_temp,motor 92.4 C
+2026-12-01 07:10:00,4363,alarm_high_temp,motor 94.1 C
+2026-12-01 07:20:00,4364,alarm_high_temp,motor 96.3 C
+2026-12-01 07:30:00,4365,alarm_high_temp,motor 97.5 C
+2026-12-01 07:40:00,4366,alarm_high_temp,motor 96.3 C
+2026-12-01 07:50:00,4367,alarm_high_temp,motor 96.4 C
+2026-12-01 08:00:00,4368,alarm_high_temp,motor 96.7 C
+2026-12-01 08:10:00,4369,alarm_high_temp,motor 97.8 C
+2026-12-01 08:20:00,4370,alarm_high_temp,motor 99.0 C
+2026-12-01 08:30:00,4371,alarm_high_temp,motor 99.3 C
+2026-12-01 08:40:00,4372,alarm_high_temp,motor 98.5 C
+2026-12-01 08:50:00,4373,alarm_high_temp,motor 98.1 C
+2026-12-01 09:00:00,4374,alarm_high_temp,motor 99.9 C
+2026-12-01 09:10:00,4375,alarm_high_temp,motor 100.5 C
+2026-12-01 09:10:00,4375,failure,unplanned stop
+2026-12-01 09:20:00,4376,alarm_high_temp,motor 100.2 C
+2026-12-01 09:30:00,4377,alarm_high_temp,motor 99.8 C
+2026-12-01 09:40:00,4378,alarm_high_temp,motor 101.4 C
+2026-12-01 09:50:00,4379,alarm_high_temp,motor 101.1 C
+2026-12-01 10:00:00,4380,alarm_high_temp,motor 101.6 C
+2026-12-01 10:10:00,4381,alarm_high_temp,motor 102.1 C
+2026-12-01 10:20:00,4382,alarm_high_temp,motor 100.8 C
+2026-12-01 10:30:00,4383,alarm_high_temp,motor 100.5 C
+2026-12-01 10:40:00,4384,alarm_high_temp,motor 100.4 C
+2026-12-01 10:50:00,4385,alarm_high_temp,motor 101.6 C
+2026-12-01 10:50:00,4385,failure,unplanned stop
+2026-12-01 11:00:00,4386,alarm_high_temp,motor 101.7 C
+2026-12-01 11:10:00,4387,alarm_high_temp,motor 101.5 C
+2026-12-01 11:20:00,4388,alarm_high_temp,motor 101.2 C
+2026-12-01 11:30:00,4389,alarm_high_temp,motor 100.4 C
+2026-12-01 11:40:00,4390,alarm_high_temp,motor 101.7 C
+2026-12-01 11:50:00,4391,alarm_high_temp,motor 102.3 C
+2026-12-01 12:00:00,4392,alarm_high_temp,motor 104.1 C
+2026-12-01 12:10:00,4393,alarm_high_temp,motor 106.2 C
+2026-12-01 12:20:00,4394,alarm_high_temp,motor 105.7 C
+2026-12-01 12:30:00,4395,alarm_high_temp,motor 106.5 C
+2026-12-01 12:40:00,4396,alarm_high_temp,motor 107.3 C
+2026-12-01 12:40:00,4396,failure,unplanned stop
+2026-12-01 12:50:00,4397,alarm_high_temp,motor 104.8 C
+2026-12-01 13:00:00,4398,alarm_high_temp,motor 104.0 C
+2026-12-01 13:00:00,4398,failure,unplanned stop
+2026-12-01 13:10:00,4399,alarm_high_temp,motor 105.5 C
+2026-12-01 13:10:00,4399,failure,unplanned stop
+2026-12-01 13:20:00,4400,alarm_high_temp,motor 104.2 C
+2026-12-01 13:30:00,4401,alarm_high_temp,motor 104.3 C
+2026-12-01 13:40:00,4402,alarm_high_temp,motor 106.0 C
+2026-12-01 13:40:00,4402,failure,unplanned stop
+2026-12-01 13:50:00,4403,alarm_high_temp,motor 106.6 C
+2026-12-01 13:50:00,4403,failure,unplanned stop
+2026-12-01 14:00:00,4404,alarm_high_temp,motor 107.9 C
+2026-12-01 14:00:00,4404,failure,unplanned stop
+2026-12-01 14:10:00,4405,alarm_high_temp,motor 108.9 C
+2026-12-01 14:10:00,4405,failure,unplanned stop
+2026-12-01 14:20:00,4406,alarm_high_temp,motor 110.6 C
+2026-12-01 14:20:00,4406,failure,unplanned stop
+2026-12-01 14:30:00,4407,alarm_high_temp,motor 109.1 C
+2026-12-01 14:40:00,4408,alarm_high_temp,motor 108.5 C
+2026-12-01 14:50:00,4409,alarm_high_temp,motor 107.0 C
+2026-12-01 15:00:00,4410,alarm_high_temp,motor 107.2 C
+2026-12-01 15:00:00,4410,failure,unplanned stop
+2026-12-01 15:10:00,4411,alarm_high_temp,motor 106.6 C
+2026-12-01 15:10:00,4411,failure,unplanned stop
+2026-12-01 15:20:00,4412,alarm_high_temp,motor 108.7 C
+2026-12-01 15:20:00,4412,failure,unplanned stop
+2026-12-01 15:30:00,4413,alarm_high_temp,motor 108.4 C
+2026-12-01 15:40:00,4414,alarm_high_temp,motor 108.4 C
+2026-12-01 15:50:00,4415,alarm_high_temp,motor 107.4 C
+2026-12-01 16:00:00,4416,alarm_high_temp,motor 106.1 C
+2026-12-01 16:10:00,4417,alarm_high_temp,motor 105.2 C
+2026-12-01 16:10:00,4417,failure,unplanned stop
+2026-12-01 16:20:00,4418,alarm_high_temp,motor 105.0 C
+2026-12-01 16:20:00,4418,failure,unplanned stop
+2026-12-01 16:30:00,4419,alarm_high_temp,motor 104.3 C
+2026-12-01 16:40:00,4420,alarm_high_temp,motor 103.8 C
+2026-12-01 16:50:00,4421,alarm_high_temp,motor 102.5 C
+2026-12-01 17:00:00,4422,alarm_high_temp,motor 100.9 C
+2026-12-01 17:10:00,4423,alarm_high_temp,motor 99.6 C
+2026-12-01 17:20:00,4424,alarm_high_temp,motor 98.9 C
+2026-12-01 17:20:00,4424,failure,unplanned stop
+2026-12-01 17:30:00,4425,alarm_high_temp,motor 97.9 C
+2026-12-01 17:40:00,4426,alarm_high_temp,motor 95.9 C
+2026-12-01 17:50:00,4427,alarm_high_temp,motor 96.4 C
+2026-12-01 18:00:00,4428,alarm_high_temp,motor 98.5 C
+2026-12-01 18:10:00,4429,alarm_high_temp,motor 99.1 C
+2026-12-01 18:20:00,4430,alarm_high_temp,motor 98.3 C
+2026-12-01 18:30:00,4431,alarm_high_temp,motor 98.6 C
+2026-12-01 18:40:00,4432,alarm_high_temp,motor 98.5 C
+2026-12-01 18:50:00,4433,alarm_high_temp,motor 98.9 C
+2026-12-01 18:50:00,4433,failure,unplanned stop
+2026-12-01 19:00:00,4434,alarm_high_temp,motor 97.9 C
+2026-12-01 19:10:00,4435,alarm_high_temp,motor 97.5 C
+2026-12-01 19:20:00,4436,alarm_high_temp,motor 98.9 C
+2026-12-01 19:20:00,4436,failure,unplanned stop
+2026-12-01 19:30:00,4437,alarm_high_temp,motor 96.1 C
+2026-12-01 19:40:00,4438,alarm_high_temp,motor 97.0 C
+2026-12-01 19:50:00,4439,alarm_high_temp,motor 95.8 C
+2026-12-01 20:00:00,4440,alarm_high_temp,motor 94.4 C
+2026-12-01 20:10:00,4441,alarm_high_temp,motor 95.3 C
+2026-12-01 20:20:00,4442,alarm_high_temp,motor 95.9 C
+2026-12-01 20:30:00,4443,alarm_high_temp,motor 95.9 C
+2026-12-01 20:40:00,4444,alarm_high_temp,motor 97.2 C
+2026-12-01 20:50:00,4445,alarm_high_temp,motor 97.4 C
+2026-12-01 21:00:00,4446,alarm_high_temp,motor 96.6 C
+2026-12-01 21:10:00,4447,alarm_high_temp,motor 96.8 C
+2026-12-01 21:20:00,4448,alarm_high_temp,motor 96.8 C
+2026-12-01 21:30:00,4449,alarm_high_temp,motor 95.5 C
+2026-12-01 21:40:00,4450,alarm_high_temp,motor 95.6 C
+2026-12-01 21:50:00,4451,alarm_high_temp,motor 94.8 C
+2026-12-01 22:00:00,4452,alarm_high_temp,motor 96.0 C
+2026-12-01 22:10:00,4453,alarm_high_temp,motor 95.8 C
+2026-12-01 22:20:00,4454,alarm_high_temp,motor 93.6 C
+2026-12-01 22:40:00,4456,alarm_high_temp,motor 92.4 C
+2026-12-01 23:00:00,4458,alarm_high_temp,motor 92.2 C
+2026-12-01 23:10:00,4459,alarm_high_temp,motor 92.8 C
+2026-12-01 23:20:00,4460,alarm_high_temp,motor 92.5 C
+2026-12-01 23:30:00,4461,alarm_high_temp,motor 92.6 C
+2026-12-01 23:40:00,4462,alarm_high_temp,motor 92.1 C
+2026-12-02 00:00:00,4464,alarm_high_temp,motor 93.0 C
+2026-12-02 07:00:00,4506,alarm_high_temp,motor 93.8 C
+2026-12-02 07:10:00,4507,alarm_high_temp,motor 95.2 C
+2026-12-02 07:20:00,4508,alarm_high_temp,motor 97.3 C
+2026-12-02 07:30:00,4509,alarm_high_temp,motor 97.4 C
+2026-12-02 07:30:00,4509,failure,unplanned stop
+2026-12-02 07:40:00,4510,alarm_high_temp,motor 98.6 C
+2026-12-02 07:50:00,4511,alarm_high_temp,motor 98.0 C
+2026-12-02 08:00:00,4512,alarm_high_temp,motor 96.9 C
+2026-12-02 08:10:00,4513,alarm_high_temp,motor 97.2 C
+2026-12-02 08:20:00,4514,alarm_high_temp,motor 97.1 C
+2026-12-02 08:30:00,4515,alarm_high_temp,motor 96.6 C
+2026-12-02 08:30:00,4515,failure,unplanned stop
+2026-12-02 08:40:00,4516,alarm_high_temp,motor 96.6 C
+2026-12-02 08:50:00,4517,alarm_high_temp,motor 98.1 C
+2026-12-02 09:00:00,4518,alarm_high_temp,motor 98.6 C
+2026-12-02 09:10:00,4519,alarm_high_temp,motor 99.0 C
+2026-12-02 09:20:00,4520,alarm_high_temp,motor 98.8 C
+2026-12-02 09:30:00,4521,alarm_high_temp,motor 98.8 C
+2026-12-02 09:40:00,4522,alarm_high_temp,motor 99.2 C
+2026-12-02 09:40:00,4522,failure,unplanned stop
+2026-12-02 09:50:00,4523,alarm_high_temp,motor 100.2 C
+2026-12-02 10:00:00,4524,alarm_high_temp,motor 99.6 C
+2026-12-02 10:10:00,4525,alarm_high_temp,motor 101.5 C
+2026-12-02 10:20:00,4526,alarm_high_temp,motor 103.2 C
+2026-12-02 10:30:00,4527,alarm_high_temp,motor 104.0 C
+2026-12-02 10:40:00,4528,alarm_high_temp,motor 103.8 C
+2026-12-02 10:50:00,4529,alarm_high_temp,motor 103.3 C
+2026-12-02 11:00:00,4530,alarm_high_temp,motor 102.6 C
+2026-12-02 11:10:00,4531,alarm_high_temp,motor 102.4 C
+2026-12-02 11:20:00,4532,alarm_high_temp,motor 103.4 C
+2026-12-02 11:30:00,4533,alarm_high_temp,motor 103.4 C
+2026-12-02 11:30:00,4533,failure,unplanned stop
+2026-12-02 11:40:00,4534,alarm_high_temp,motor 103.7 C
+2026-12-02 11:50:00,4535,alarm_high_temp,motor 103.2 C
+2026-12-02 12:00:00,4536,alarm_high_temp,motor 102.3 C
+2026-12-02 12:10:00,4537,alarm_high_temp,motor 105.3 C
+2026-12-02 12:20:00,4538,alarm_high_temp,motor 104.6 C
+2026-12-02 12:30:00,4539,alarm_high_temp,motor 103.1 C
+2026-12-02 12:40:00,4540,alarm_high_temp,motor 103.5 C
+2026-12-02 12:50:00,4541,alarm_high_temp,motor 104.9 C
+2026-12-02 12:50:00,4541,failure,unplanned stop
+2026-12-02 13:00:00,4542,alarm_high_temp,motor 105.2 C
+2026-12-02 13:00:00,4542,failure,unplanned stop
+2026-12-02 13:10:00,4543,alarm_high_temp,motor 105.7 C
+2026-12-02 13:20:00,4544,alarm_high_temp,motor 106.4 C
+2026-12-02 13:30:00,4545,alarm_high_temp,motor 105.8 C
+2026-12-02 13:30:00,4545,failure,unplanned stop
+2026-12-02 13:40:00,4546,alarm_high_temp,motor 105.9 C
+2026-12-02 13:50:00,4547,alarm_high_temp,motor 105.5 C
+2026-12-02 13:50:00,4547,failure,unplanned stop
+2026-12-02 14:00:00,4548,alarm_high_temp,motor 105.9 C
+2026-12-02 14:00:00,4548,failure,unplanned stop
+2026-12-02 14:10:00,4549,alarm_high_temp,motor 105.0 C
+2026-12-02 14:20:00,4550,alarm_high_temp,motor 105.0 C
+2026-12-02 14:30:00,4551,alarm_high_temp,motor 106.6 C
+2026-12-02 14:30:00,4551,failure,unplanned stop
+2026-12-02 14:40:00,4552,alarm_high_temp,motor 107.0 C
+2026-12-02 14:40:00,4552,failure,unplanned stop
+2026-12-02 14:50:00,4553,alarm_high_temp,motor 106.2 C
+2026-12-02 15:00:00,4554,alarm_high_temp,motor 105.9 C
+2026-12-02 15:00:00,4554,failure,unplanned stop
+2026-12-02 15:10:00,4555,alarm_high_temp,motor 104.5 C
+2026-12-02 15:20:00,4556,alarm_high_temp,motor 103.9 C
+2026-12-02 15:20:00,4556,failure,unplanned stop
+2026-12-02 15:30:00,4557,alarm_high_temp,motor 104.7 C
+2026-12-02 15:30:00,4557,failure,unplanned stop
+2026-12-02 15:40:00,4558,alarm_high_temp,motor 103.8 C
+2026-12-02 15:50:00,4559,alarm_high_temp,motor 103.9 C
+2026-12-02 15:50:00,4559,failure,unplanned stop
+2026-12-02 16:00:00,4560,alarm_high_temp,motor 104.8 C
+2026-12-02 16:00:00,4560,failure,unplanned stop
+2026-12-02 16:10:00,4561,alarm_high_temp,motor 105.1 C
+2026-12-02 16:20:00,4562,alarm_high_temp,motor 104.8 C
+2026-12-02 16:30:00,4563,alarm_high_temp,motor 101.0 C
+2026-12-02 16:40:00,4564,alarm_high_temp,motor 99.7 C
+2026-12-02 16:50:00,4565,alarm_high_temp,motor 99.4 C
+2026-12-02 17:00:00,4566,alarm_high_temp,motor 98.4 C
+2026-12-02 17:10:00,4567,alarm_high_temp,motor 96.2 C
+2026-12-02 17:20:00,4568,alarm_high_temp,motor 96.5 C
+2026-12-02 17:30:00,4569,alarm_high_temp,motor 95.4 C
+2026-12-02 17:40:00,4570,alarm_high_temp,motor 94.9 C
+2026-12-02 17:50:00,4571,alarm_high_temp,motor 94.2 C
+2026-12-02 18:00:00,4572,alarm_high_temp,motor 94.0 C
+2026-12-02 18:10:00,4573,alarm_high_temp,motor 93.1 C
+2026-12-02 18:20:00,4574,alarm_high_temp,motor 93.6 C
+2026-12-02 18:30:00,4575,alarm_high_temp,motor 93.2 C
+2026-12-02 18:40:00,4576,alarm_high_temp,motor 93.5 C
+2026-12-02 18:50:00,4577,alarm_high_temp,motor 92.2 C
+2026-12-02 19:00:00,4578,alarm_high_temp,motor 92.9 C
+2026-12-02 19:10:00,4579,alarm_high_temp,motor 94.4 C
+2026-12-02 19:20:00,4580,alarm_high_temp,motor 95.6 C
+2026-12-02 19:30:00,4581,alarm_high_temp,motor 96.2 C
+2026-12-02 19:40:00,4582,alarm_high_temp,motor 97.4 C
+2026-12-02 19:50:00,4583,alarm_high_temp,motor 97.9 C
+2026-12-02 20:00:00,4584,alarm_high_temp,motor 96.9 C
+2026-12-02 20:10:00,4585,alarm_high_temp,motor 95.3 C
+2026-12-02 20:20:00,4586,alarm_high_temp,motor 95.7 C
+2026-12-02 20:30:00,4587,alarm_high_temp,motor 97.7 C
+2026-12-02 20:40:00,4588,alarm_high_temp,motor 96.4 C
+2026-12-02 20:50:00,4589,alarm_high_temp,motor 95.6 C
+2026-12-02 21:00:00,4590,alarm_high_temp,motor 94.3 C
+2026-12-02 21:10:00,4591,alarm_high_temp,motor 93.6 C
+2026-12-02 21:20:00,4592,alarm_high_temp,motor 93.4 C
+2026-12-02 21:30:00,4593,alarm_high_temp,motor 93.4 C
+2026-12-02 21:40:00,4594,alarm_high_temp,motor 92.8 C
+2026-12-03 07:10:00,4651,alarm_high_temp,motor 92.7 C
+2026-12-03 07:20:00,4652,alarm_high_temp,motor 93.8 C
+2026-12-03 07:30:00,4653,alarm_high_temp,motor 94.3 C
+2026-12-03 07:40:00,4654,alarm_high_temp,motor 93.8 C
+2026-12-03 07:50:00,4655,alarm_high_temp,motor 94.6 C
+2026-12-03 08:00:00,4656,alarm_high_temp,motor 95.9 C
+2026-12-03 08:10:00,4657,alarm_high_temp,motor 96.3 C
+2026-12-03 08:20:00,4658,alarm_high_temp,motor 97.5 C
+2026-12-03 08:30:00,4659,alarm_high_temp,motor 96.3 C
+2026-12-03 08:40:00,4660,alarm_high_temp,motor 96.3 C
+2026-12-03 08:50:00,4661,alarm_high_temp,motor 95.9 C
+2026-12-03 09:00:00,4662,alarm_high_temp,motor 95.4 C
+2026-12-03 09:10:00,4663,alarm_high_temp,motor 94.5 C
+2026-12-03 09:20:00,4664,alarm_high_temp,motor 96.4 C
+2026-12-03 09:30:00,4665,alarm_high_temp,motor 96.7 C
+2026-12-03 09:30:00,4665,failure,unplanned stop
+2026-12-03 09:40:00,4666,alarm_high_temp,motor 96.4 C
+2026-12-03 09:50:00,4667,alarm_high_temp,motor 96.6 C
+2026-12-03 10:00:00,4668,alarm_high_temp,motor 96.1 C
+2026-12-03 10:10:00,4669,alarm_high_temp,motor 96.2 C
+2026-12-03 10:20:00,4670,alarm_high_temp,motor 97.0 C
+2026-12-03 10:30:00,4671,alarm_high_temp,motor 96.4 C
+2026-12-03 10:30:00,4671,failure,unplanned stop
+2026-12-03 10:40:00,4672,alarm_high_temp,motor 97.5 C
+2026-12-03 10:40:00,4672,failure,unplanned stop
+2026-12-03 10:50:00,4673,alarm_high_temp,motor 97.0 C
+2026-12-03 11:00:00,4674,alarm_high_temp,motor 98.0 C
+2026-12-03 11:10:00,4675,alarm_high_temp,motor 96.6 C
+2026-12-03 11:20:00,4676,alarm_high_temp,motor 97.1 C
+2026-12-03 11:30:00,4677,alarm_high_temp,motor 97.8 C
+2026-12-03 11:40:00,4678,alarm_high_temp,motor 98.8 C
+2026-12-03 11:50:00,4679,alarm_high_temp,motor 97.6 C
+2026-12-03 12:00:00,4680,alarm_high_temp,motor 98.5 C
+2026-12-03 12:10:00,4681,alarm_high_temp,motor 98.7 C
+2026-12-03 12:20:00,4682,alarm_high_temp,motor 100.1 C
+2026-12-03 12:30:00,4683,alarm_high_temp,motor 100.8 C
+2026-12-03 12:40:00,4684,alarm_high_temp,motor 100.6 C
+2026-12-03 12:50:00,4685,alarm_high_temp,motor 99.9 C
+2026-12-03 12:50:00,4685,failure,unplanned stop
+2026-12-03 13:00:00,4686,alarm_high_temp,motor 99.1 C
+2026-12-03 13:00:00,4686,failure,unplanned stop
+2026-12-03 13:10:00,4687,alarm_high_temp,motor 98.7 C
+2026-12-03 13:20:00,4688,alarm_high_temp,motor 99.0 C
+2026-12-03 13:30:00,4689,alarm_high_temp,motor 99.2 C
+2026-12-03 13:30:00,4689,failure,unplanned stop
+2026-12-03 13:40:00,4690,alarm_high_temp,motor 100.3 C
+2026-12-03 13:40:00,4690,failure,unplanned stop
+2026-12-03 13:50:00,4691,alarm_high_temp,motor 101.1 C
+2026-12-03 14:00:00,4692,alarm_high_temp,motor 101.1 C
+2026-12-03 14:00:00,4692,failure,unplanned stop
+2026-12-03 14:10:00,4693,alarm_high_temp,motor 102.1 C
+2026-12-03 14:20:00,4694,alarm_high_temp,motor 103.7 C
+2026-12-03 14:20:00,4694,failure,unplanned stop
+2026-12-03 14:30:00,4695,alarm_high_temp,motor 104.5 C
+2026-12-03 14:30:00,4695,failure,unplanned stop
+2026-12-03 14:40:00,4696,alarm_high_temp,motor 104.2 C
+2026-12-03 14:40:00,4696,failure,unplanned stop
+2026-12-03 14:50:00,4697,alarm_high_temp,motor 104.4 C
+2026-12-03 15:00:00,4698,alarm_high_temp,motor 105.0 C
+2026-12-03 15:00:00,4698,failure,unplanned stop
+2026-12-03 15:10:00,4699,alarm_high_temp,motor 104.9 C
+2026-12-03 15:20:00,4700,alarm_high_temp,motor 104.7 C
+2026-12-03 15:20:00,4700,failure,unplanned stop
+2026-12-03 15:30:00,4701,alarm_high_temp,motor 104.7 C
+2026-12-03 15:40:00,4702,alarm_high_temp,motor 105.1 C
+2026-12-03 15:50:00,4703,alarm_high_temp,motor 105.6 C
+2026-12-03 16:00:00,4704,alarm_high_temp,motor 105.2 C
+2026-12-03 16:00:00,4704,failure,unplanned stop
+2026-12-03 16:10:00,4705,alarm_high_temp,motor 105.1 C
+2026-12-03 16:20:00,4706,alarm_high_temp,motor 103.7 C
+2026-12-03 16:30:00,4707,alarm_high_temp,motor 102.9 C
+2026-12-03 16:40:00,4708,alarm_high_temp,motor 101.0 C
+2026-12-03 16:40:00,4708,failure,unplanned stop
+2026-12-03 16:50:00,4709,alarm_high_temp,motor 100.3 C
+2026-12-03 17:00:00,4710,alarm_high_temp,motor 101.3 C
+2026-12-03 17:10:00,4711,alarm_high_temp,motor 100.4 C
+2026-12-03 17:20:00,4712,alarm_high_temp,motor 99.9 C
+2026-12-03 17:20:00,4712,failure,unplanned stop
+2026-12-03 17:30:00,4713,alarm_high_temp,motor 98.5 C
+2026-12-03 17:30:00,4713,failure,unplanned stop
+2026-12-03 17:40:00,4714,alarm_high_temp,motor 97.8 C
+2026-12-03 17:50:00,4715,alarm_high_temp,motor 97.2 C
+2026-12-03 18:00:00,4716,alarm_high_temp,motor 98.0 C
+2026-12-03 18:10:00,4717,alarm_high_temp,motor 98.4 C
+2026-12-03 18:20:00,4718,alarm_high_temp,motor 98.2 C
+2026-12-03 18:30:00,4719,alarm_high_temp,motor 95.7 C
+2026-12-03 18:40:00,4720,alarm_high_temp,motor 94.7 C
+2026-12-03 18:50:00,4721,alarm_high_temp,motor 95.0 C
+2026-12-03 19:00:00,4722,alarm_high_temp,motor 93.6 C
+2026-12-03 19:10:00,4723,alarm_high_temp,motor 93.5 C
+2026-12-03 19:20:00,4724,alarm_high_temp,motor 93.5 C
+2026-12-03 19:30:00,4725,alarm_high_temp,motor 92.6 C
+2026-12-03 19:40:00,4726,alarm_high_temp,motor 92.5 C
+2026-12-03 19:50:00,4727,alarm_high_temp,motor 94.0 C
+2026-12-03 20:00:00,4728,alarm_high_temp,motor 94.4 C
+2026-12-03 20:10:00,4729,alarm_high_temp,motor 94.0 C
+2026-12-03 20:20:00,4730,alarm_high_temp,motor 93.4 C
+2026-12-03 20:30:00,4731,alarm_high_temp,motor 93.7 C
+2026-12-03 20:40:00,4732,alarm_high_temp,motor 92.5 C
+2026-12-03 20:50:00,4733,alarm_high_temp,motor 92.9 C
+2026-12-03 21:40:00,4738,alarm_high_temp,motor 92.5 C
+2026-12-03 21:50:00,4739,alarm_high_temp,motor 92.0 C
+2026-12-04 07:20:00,4796,failure,unplanned stop
+2026-12-04 07:30:00,4797,alarm_high_temp,motor 92.2 C
+2026-12-04 07:40:00,4798,alarm_high_temp,motor 92.8 C
+2026-12-04 07:50:00,4799,alarm_high_temp,motor 94.3 C
+2026-12-04 08:00:00,4800,alarm_high_temp,motor 95.4 C
+2026-12-04 08:10:00,4801,alarm_high_temp,motor 95.7 C
+2026-12-04 08:20:00,4802,alarm_high_temp,motor 94.4 C
+2026-12-04 08:30:00,4803,alarm_high_temp,motor 94.2 C
+2026-12-04 08:30:00,4803,failure,unplanned stop
+2026-12-04 08:40:00,4804,alarm_high_temp,motor 95.6 C
+2026-12-04 08:50:00,4805,alarm_high_temp,motor 97.0 C
+2026-12-04 09:00:00,4806,alarm_high_temp,motor 97.2 C
+2026-12-04 09:00:00,4806,failure,unplanned stop
+2026-12-04 09:10:00,4807,alarm_high_temp,motor 96.0 C
+2026-12-04 09:20:00,4808,alarm_high_temp,motor 95.6 C
+2026-12-04 09:30:00,4809,alarm_high_temp,motor 95.9 C
+2026-12-04 09:40:00,4810,alarm_high_temp,motor 96.3 C
+2026-12-04 09:50:00,4811,alarm_high_temp,motor 96.7 C
+2026-12-04 10:00:00,4812,alarm_high_temp,motor 97.8 C
+2026-12-04 10:10:00,4813,alarm_high_temp,motor 98.9 C
+2026-12-04 10:20:00,4814,alarm_high_temp,motor 98.2 C
+2026-12-04 10:30:00,4815,alarm_high_temp,motor 97.4 C
+2026-12-04 10:40:00,4816,alarm_high_temp,motor 98.0 C
+2026-12-04 10:50:00,4817,alarm_high_temp,motor 97.7 C
+2026-12-04 11:00:00,4818,alarm_high_temp,motor 97.9 C
+2026-12-04 11:00:00,4818,failure,unplanned stop
+2026-12-04 11:10:00,4819,alarm_high_temp,motor 98.2 C
+2026-12-04 11:20:00,4820,alarm_high_temp,motor 98.7 C
+2026-12-04 11:30:00,4821,alarm_high_temp,motor 99.7 C
+2026-12-04 11:30:00,4821,failure,unplanned stop
+2026-12-04 11:40:00,4822,alarm_high_temp,motor 99.1 C
+2026-12-04 11:50:00,4823,alarm_high_temp,motor 99.1 C
+2026-12-04 12:00:00,4824,alarm_high_temp,motor 99.9 C
+2026-12-04 12:10:00,4825,alarm_high_temp,motor 100.1 C
+2026-12-04 12:10:00,4825,failure,unplanned stop
+2026-12-04 12:20:00,4826,alarm_high_temp,motor 100.1 C
+2026-12-04 12:30:00,4827,alarm_high_temp,motor 100.8 C
+2026-12-04 12:40:00,4828,alarm_high_temp,motor 102.6 C
+2026-12-04 12:50:00,4829,alarm_high_temp,motor 103.1 C
+2026-12-04 13:00:00,4830,alarm_high_temp,motor 102.7 C
+2026-12-04 13:10:00,4831,alarm_high_temp,motor 102.6 C
+2026-12-04 13:10:00,4831,failure,unplanned stop
+2026-12-04 13:20:00,4832,alarm_high_temp,motor 102.9 C
+2026-12-04 13:30:00,4833,alarm_high_temp,motor 101.2 C
+2026-12-04 13:40:00,4834,alarm_high_temp,motor 101.6 C
+2026-12-04 13:50:00,4835,alarm_high_temp,motor 102.6 C
+2026-12-04 13:50:00,4835,failure,unplanned stop
+2026-12-04 14:00:00,4836,alarm_high_temp,motor 103.9 C
+2026-12-04 14:00:00,4836,failure,unplanned stop
+2026-12-04 14:10:00,4837,alarm_high_temp,motor 104.7 C
+2026-12-04 14:20:00,4838,alarm_high_temp,motor 103.4 C
+2026-12-04 14:20:00,4838,failure,unplanned stop
+2026-12-04 14:30:00,4839,alarm_high_temp,motor 102.1 C
+2026-12-04 14:30:00,4839,failure,unplanned stop
+2026-12-04 14:40:00,4840,alarm_high_temp,motor 103.3 C
+2026-12-04 14:50:00,4841,alarm_high_temp,motor 102.3 C
+2026-12-04 15:00:00,4842,alarm_high_temp,motor 101.1 C
+2026-12-04 15:00:00,4842,failure,unplanned stop
+2026-12-04 15:10:00,4843,alarm_high_temp,motor 100.6 C
+2026-12-04 15:20:00,4844,alarm_high_temp,motor 101.3 C
+2026-12-04 15:20:00,4844,failure,unplanned stop
+2026-12-04 15:30:00,4845,alarm_high_temp,motor 102.7 C
+2026-12-04 15:40:00,4846,alarm_high_temp,motor 102.1 C
+2026-12-04 15:50:00,4847,alarm_high_temp,motor 102.1 C
+2026-12-04 15:50:00,4847,failure,unplanned stop
+2026-12-04 16:00:00,4848,alarm_high_temp,motor 101.3 C
+2026-12-04 16:10:00,4849,alarm_high_temp,motor 101.3 C
+2026-12-04 16:20:00,4850,alarm_high_temp,motor 99.1 C
+2026-12-04 16:30:00,4851,alarm_high_temp,motor 98.5 C
+2026-12-04 16:40:00,4852,alarm_high_temp,motor 96.1 C
+2026-12-04 16:50:00,4853,alarm_high_temp,motor 93.3 C
+2026-12-04 17:00:00,4854,alarm_high_temp,motor 93.4 C
+2026-12-04 17:10:00,4855,alarm_high_temp,motor 92.7 C
+2026-12-04 17:30:00,4857,alarm_high_temp,motor 92.1 C
+2026-12-04 17:40:00,4858,alarm_high_temp,motor 92.8 C
+2026-12-04 17:50:00,4859,alarm_high_temp,motor 94.2 C
+2026-12-04 18:00:00,4860,alarm_high_temp,motor 94.9 C
+2026-12-04 18:10:00,4861,alarm_high_temp,motor 93.2 C
+2026-12-04 18:30:00,4863,alarm_high_temp,motor 92.1 C
+2026-12-04 18:50:00,4865,alarm_high_temp,motor 93.3 C
+2026-12-04 19:00:00,4866,alarm_high_temp,motor 95.8 C
+2026-12-04 19:10:00,4867,alarm_high_temp,motor 94.9 C
+2026-12-04 19:20:00,4868,alarm_high_temp,motor 93.3 C
+2026-12-04 19:30:00,4869,alarm_high_temp,motor 92.8 C
+2026-12-04 19:40:00,4870,alarm_high_temp,motor 92.5 C
+2026-12-05 07:40:00,4942,alarm_high_temp,motor 92.3 C
+2026-12-05 07:50:00,4943,alarm_high_temp,motor 93.1 C
+2026-12-05 07:50:00,4943,failure,unplanned stop
+2026-12-05 08:00:00,4944,alarm_high_temp,motor 92.6 C
+2026-12-05 08:10:00,4945,alarm_high_temp,motor 92.6 C
+2026-12-05 08:20:00,4946,alarm_high_temp,motor 94.4 C
+2026-12-05 08:20:00,4946,failure,unplanned stop
+2026-12-05 08:30:00,4947,alarm_high_temp,motor 94.8 C
+2026-12-05 08:30:00,4947,failure,unplanned stop
+2026-12-05 08:40:00,4948,alarm_high_temp,motor 94.2 C
+2026-12-05 08:50:00,4949,alarm_high_temp,motor 94.9 C
+2026-12-05 09:00:00,4950,alarm_high_temp,motor 96.4 C
+2026-12-05 09:10:00,4951,alarm_high_temp,motor 95.7 C
+2026-12-05 09:20:00,4952,alarm_high_temp,motor 94.3 C
+2026-12-05 09:30:00,4953,alarm_high_temp,motor 94.7 C
+2026-12-05 09:40:00,4954,alarm_high_temp,motor 95.5 C
+2026-12-05 09:40:00,4954,failure,unplanned stop
+2026-12-05 09:50:00,4955,alarm_high_temp,motor 95.4 C
+2026-12-05 09:50:00,4955,failure,unplanned stop
+2026-12-05 10:00:00,4956,alarm_high_temp,motor 93.4 C
+2026-12-05 10:10:00,4957,alarm_high_temp,motor 93.3 C
+2026-12-05 10:20:00,4958,alarm_high_temp,motor 92.6 C
+2026-12-05 10:30:00,4959,alarm_high_temp,motor 92.1 C
+2026-12-05 10:40:00,4960,alarm_high_temp,motor 94.6 C
+2026-12-05 10:50:00,4961,alarm_high_temp,motor 94.8 C
+2026-12-05 11:00:00,4962,alarm_high_temp,motor 95.2 C
+2026-12-05 11:00:00,4962,failure,unplanned stop
+2026-12-05 11:10:00,4963,alarm_high_temp,motor 95.4 C
+2026-12-05 11:20:00,4964,alarm_high_temp,motor 95.2 C
+2026-12-05 11:30:00,4965,alarm_high_temp,motor 94.8 C
+2026-12-05 11:40:00,4966,alarm_high_temp,motor 95.3 C
+2026-12-05 11:50:00,4967,alarm_high_temp,motor 94.3 C
+2026-12-05 12:00:00,4968,alarm_high_temp,motor 95.4 C
+2026-12-05 12:10:00,4969,alarm_high_temp,motor 93.9 C
+2026-12-05 12:20:00,4970,alarm_high_temp,motor 95.5 C
+2026-12-05 12:20:00,4970,failure,unplanned stop
+2026-12-05 12:30:00,4971,alarm_high_temp,motor 96.0 C
+2026-12-05 12:40:00,4972,alarm_high_temp,motor 97.0 C
+2026-12-05 12:50:00,4973,alarm_high_temp,motor 97.6 C
+2026-12-05 13:00:00,4974,alarm_high_temp,motor 99.3 C
+2026-12-05 13:10:00,4975,alarm_high_temp,motor 100.5 C
+2026-12-05 13:20:00,4976,alarm_high_temp,motor 100.0 C
+2026-12-05 13:30:00,4977,alarm_high_temp,motor 98.8 C
+2026-12-05 13:40:00,4978,alarm_high_temp,motor 100.4 C
+2026-12-05 13:50:00,4979,alarm_high_temp,motor 100.9 C
+2026-12-05 13:50:00,4979,failure,unplanned stop
+2026-12-05 14:00:00,4980,alarm_high_temp,motor 100.9 C
+2026-12-05 14:10:00,4981,alarm_high_temp,motor 101.3 C
+2026-12-05 14:20:00,4982,alarm_high_temp,motor 101.8 C
+2026-12-05 14:30:00,4983,alarm_high_temp,motor 101.1 C
+2026-12-05 14:30:00,4983,failure,unplanned stop
+2026-12-05 14:40:00,4984,alarm_high_temp,motor 99.8 C
+2026-12-05 14:50:00,4985,alarm_high_temp,motor 99.8 C
+2026-12-05 14:50:00,4985,failure,unplanned stop
+2026-12-05 15:00:00,4986,alarm_high_temp,motor 99.5 C
+2026-12-05 15:10:00,4987,alarm_high_temp,motor 100.0 C
+2026-12-05 15:10:00,4987,failure,unplanned stop
+2026-12-05 15:20:00,4988,alarm_high_temp,motor 100.6 C
+2026-12-05 15:30:00,4989,alarm_high_temp,motor 100.5 C
+2026-12-05 15:40:00,4990,alarm_high_temp,motor 101.4 C
+2026-12-05 15:50:00,4991,alarm_high_temp,motor 100.3 C
+2026-12-05 16:00:00,4992,alarm_high_temp,motor 101.8 C
+2026-12-05 16:00:00,4992,failure,unplanned stop
+2026-12-05 16:10:00,4993,alarm_high_temp,motor 100.4 C
+2026-12-05 16:20:00,4994,alarm_high_temp,motor 99.8 C
+2026-12-05 16:20:00,4994,failure,unplanned stop
+2026-12-05 16:30:00,4995,alarm_high_temp,motor 99.6 C
+2026-12-05 16:40:00,4996,alarm_high_temp,motor 98.2 C
+2026-12-05 16:40:00,4996,failure,unplanned stop
+2026-12-05 16:50:00,4997,alarm_high_temp,motor 97.1 C
+2026-12-05 17:00:00,4998,alarm_high_temp,motor 96.7 C
+2026-12-05 17:10:00,4999,alarm_high_temp,motor 96.3 C
+2026-12-05 17:20:00,5000,alarm_high_temp,motor 93.5 C
+2026-12-05 17:30:00,5001,alarm_high_temp,motor 93.0 C
+2026-12-05 17:40:00,5002,alarm_high_temp,motor 92.4 C
+2026-12-05 17:50:00,5003,alarm_high_temp,motor 92.7 C
+2026-12-06 00:00:00,5040,maintenance,scheduled bearing replacement
+2026-12-06 07:30:00,5085,alarm_high_temp,motor 93.2 C
+2026-12-06 07:40:00,5086,alarm_high_temp,motor 92.4 C
+2026-12-06 07:50:00,5087,alarm_high_temp,motor 93.2 C
+2026-12-06 08:00:00,5088,alarm_high_temp,motor 92.5 C
+2026-12-06 08:10:00,5089,alarm_high_temp,motor 94.7 C
+2026-12-06 08:20:00,5090,alarm_high_temp,motor 94.0 C
+2026-12-06 08:30:00,5091,alarm_high_temp,motor 93.0 C
+2026-12-06 08:40:00,5092,alarm_high_temp,motor 93.3 C
+2026-12-06 09:10:00,5095,alarm_high_temp,motor 93.7 C
+2026-12-06 09:20:00,5096,alarm_high_temp,motor 95.0 C
+2026-12-06 09:30:00,5097,alarm_high_temp,motor 94.2 C
+2026-12-06 09:40:00,5098,alarm_high_temp,motor 95.2 C
+2026-12-06 09:50:00,5099,alarm_high_temp,motor 95.6 C
+2026-12-06 10:00:00,5100,alarm_high_temp,motor 95.2 C
+2026-12-06 10:10:00,5101,alarm_high_temp,motor 94.9 C
+2026-12-06 10:20:00,5102,alarm_high_temp,motor 95.2 C
+2026-12-06 10:30:00,5103,alarm_high_temp,motor 96.2 C
+2026-12-06 10:40:00,5104,alarm_high_temp,motor 96.3 C
+2026-12-06 10:50:00,5105,alarm_high_temp,motor 96.9 C
+2026-12-06 11:00:00,5106,alarm_high_temp,motor 98.5 C
+2026-12-06 11:10:00,5107,alarm_high_temp,motor 98.4 C
+2026-12-06 11:20:00,5108,alarm_high_temp,motor 96.6 C
+2026-12-06 11:30:00,5109,alarm_high_temp,motor 97.9 C
+2026-12-06 11:40:00,5110,alarm_high_temp,motor 96.8 C
+2026-12-06 11:50:00,5111,alarm_high_temp,motor 95.4 C
+2026-12-06 12:00:00,5112,alarm_high_temp,motor 96.2 C
+2026-12-06 12:10:00,5113,alarm_high_temp,motor 97.9 C
+2026-12-06 12:20:00,5114,alarm_high_temp,motor 97.6 C
+2026-12-06 12:30:00,5115,alarm_high_temp,motor 99.1 C
+2026-12-06 12:40:00,5116,alarm_high_temp,motor 100.1 C
+2026-12-06 12:50:00,5117,alarm_high_temp,motor 100.1 C
+2026-12-06 12:50:00,5117,failure,unplanned stop
+2026-12-06 13:00:00,5118,alarm_high_temp,motor 100.1 C
+2026-12-06 13:10:00,5119,alarm_high_temp,motor 100.3 C
+2026-12-06 13:20:00,5120,alarm_high_temp,motor 100.5 C
+2026-12-06 13:30:00,5121,alarm_high_temp,motor 99.4 C
+2026-12-06 13:40:00,5122,alarm_high_temp,motor 99.7 C
+2026-12-06 13:50:00,5123,alarm_high_temp,motor 100.4 C
+2026-12-06 14:00:00,5124,alarm_high_temp,motor 100.7 C
+2026-12-06 14:10:00,5125,alarm_high_temp,motor 101.0 C
+2026-12-06 14:20:00,5126,alarm_high_temp,motor 99.3 C
+2026-12-06 14:30:00,5127,alarm_high_temp,motor 100.9 C
+2026-12-06 14:40:00,5128,alarm_high_temp,motor 102.1 C
+2026-12-06 14:50:00,5129,alarm_high_temp,motor 102.3 C
+2026-12-06 15:00:00,5130,alarm_high_temp,motor 101.7 C
+2026-12-06 15:10:00,5131,alarm_high_temp,motor 101.9 C
+2026-12-06 15:20:00,5132,alarm_high_temp,motor 102.3 C
+2026-12-06 15:30:00,5133,alarm_high_temp,motor 101.0 C
+2026-12-06 15:40:00,5134,alarm_high_temp,motor 99.5 C
+2026-12-06 15:50:00,5135,alarm_high_temp,motor 99.0 C
+2026-12-06 16:00:00,5136,alarm_high_temp,motor 98.3 C
+2026-12-06 16:00:00,5136,failure,unplanned stop
+2026-12-06 16:10:00,5137,alarm_high_temp,motor 99.2 C
+2026-12-06 16:20:00,5138,alarm_high_temp,motor 97.6 C
+2026-12-06 16:30:00,5139,alarm_high_temp,motor 95.5 C
+2026-12-06 16:40:00,5140,alarm_high_temp,motor 96.1 C
+2026-12-06 16:50:00,5141,alarm_high_temp,motor 94.8 C
+2026-12-06 17:00:00,5142,alarm_high_temp,motor 95.0 C
+2026-12-06 17:10:00,5143,alarm_high_temp,motor 94.9 C
+2026-12-06 17:20:00,5144,alarm_high_temp,motor 96.0 C
+2026-12-06 17:30:00,5145,alarm_high_temp,motor 96.2 C
+2026-12-06 17:40:00,5146,alarm_high_temp,motor 95.7 C
+2026-12-06 17:50:00,5147,alarm_high_temp,motor 96.9 C
+2026-12-06 18:00:00,5148,alarm_high_temp,motor 96.8 C
+2026-12-06 18:10:00,5149,alarm_high_temp,motor 96.4 C
+2026-12-06 18:20:00,5150,alarm_high_temp,motor 96.0 C
+2026-12-06 18:30:00,5151,alarm_high_temp,motor 96.5 C
+2026-12-06 18:40:00,5152,alarm_high_temp,motor 95.1 C
+2026-12-06 18:50:00,5153,alarm_high_temp,motor 94.2 C
+2026-12-06 19:00:00,5154,alarm_high_temp,motor 93.2 C
+2026-12-06 19:10:00,5155,alarm_high_temp,motor 93.6 C
+2026-12-06 19:10:00,5155,failure,unplanned stop
+2026-12-06 19:20:00,5156,alarm_high_temp,motor 94.0 C
+2026-12-06 19:30:00,5157,alarm_high_temp,motor 95.3 C
+2026-12-06 19:40:00,5158,alarm_high_temp,motor 95.5 C
+2026-12-06 19:50:00,5159,alarm_high_temp,motor 95.9 C
+2026-12-06 20:00:00,5160,alarm_high_temp,motor 96.3 C
+2026-12-06 20:10:00,5161,alarm_high_temp,motor 96.2 C
+2026-12-06 20:20:00,5162,alarm_high_temp,motor 95.2 C
+2026-12-06 20:30:00,5163,alarm_high_temp,motor 95.9 C
+2026-12-06 20:40:00,5164,alarm_high_temp,motor 94.1 C
+2026-12-06 20:50:00,5165,alarm_high_temp,motor 92.8 C
+2026-12-06 21:00:00,5166,alarm_high_temp,motor 92.9 C
+2026-12-06 21:10:00,5167,alarm_high_temp,motor 92.5 C
+2026-12-06 21:20:00,5168,alarm_high_temp,motor 92.1 C
+2026-12-06 21:30:00,5169,alarm_high_temp,motor 92.2 C
+2026-12-06 23:40:00,5182,alarm_high_temp,motor 92.1 C
+2026-12-06 23:50:00,5183,alarm_high_temp,motor 92.4 C
+2026-12-07 07:00:00,5226,alarm_high_temp,motor 92.9 C
+2026-12-07 07:10:00,5227,alarm_high_temp,motor 93.9 C
+2026-12-07 07:20:00,5228,alarm_high_temp,motor 94.0 C
+2026-12-07 07:30:00,5229,alarm_high_temp,motor 95.6 C
+2026-12-07 07:40:00,5230,alarm_high_temp,motor 96.7 C
+2026-12-07 07:50:00,5231,alarm_high_temp,motor 95.2 C
+2026-12-07 08:00:00,5232,alarm_high_temp,motor 95.0 C
+2026-12-07 08:10:00,5233,alarm_high_temp,motor 95.7 C
+2026-12-07 08:20:00,5234,alarm_high_temp,motor 95.4 C
+2026-12-07 08:30:00,5235,alarm_high_temp,motor 95.0 C
+2026-12-07 08:40:00,5236,alarm_high_temp,motor 95.5 C
+2026-12-07 08:50:00,5237,alarm_high_temp,motor 95.7 C
+2026-12-07 09:00:00,5238,alarm_high_temp,motor 96.3 C
+2026-12-07 09:10:00,5239,alarm_high_temp,motor 96.1 C
+2026-12-07 09:20:00,5240,alarm_high_temp,motor 96.7 C
+2026-12-07 09:30:00,5241,alarm_high_temp,motor 97.8 C
+2026-12-07 09:40:00,5242,alarm_high_temp,motor 99.2 C
+2026-12-07 09:50:00,5243,alarm_high_temp,motor 99.3 C
+2026-12-07 10:00:00,5244,alarm_high_temp,motor 98.9 C
+2026-12-07 10:10:00,5245,alarm_high_temp,motor 98.7 C
+2026-12-07 10:20:00,5246,alarm_high_temp,motor 98.4 C
+2026-12-07 10:30:00,5247,alarm_high_temp,motor 99.3 C
+2026-12-07 10:40:00,5248,alarm_high_temp,motor 99.7 C
+2026-12-07 10:50:00,5249,alarm_high_temp,motor 100.9 C
+2026-12-07 11:00:00,5250,alarm_high_temp,motor 100.6 C
+2026-12-07 11:10:00,5251,alarm_high_temp,motor 101.9 C
+2026-12-07 11:20:00,5252,alarm_high_temp,motor 102.8 C
+2026-12-07 11:30:00,5253,alarm_high_temp,motor 102.7 C
+2026-12-07 11:30:00,5253,failure,unplanned stop
+2026-12-07 11:40:00,5254,alarm_high_temp,motor 101.7 C
+2026-12-07 11:40:00,5254,failure,unplanned stop
+2026-12-07 11:50:00,5255,alarm_high_temp,motor 102.1 C
+2026-12-07 12:00:00,5256,alarm_high_temp,motor 101.7 C
+2026-12-07 12:10:00,5257,alarm_high_temp,motor 102.6 C
+2026-12-07 12:20:00,5258,alarm_high_temp,motor 102.1 C
+2026-12-07 12:30:00,5259,alarm_high_temp,motor 101.4 C
+2026-12-07 12:40:00,5260,alarm_high_temp,motor 101.4 C
+2026-12-07 12:50:00,5261,alarm_high_temp,motor 100.5 C
+2026-12-07 12:50:00,5261,failure,unplanned stop
+2026-12-07 13:00:00,5262,alarm_high_temp,motor 102.4 C
+2026-12-07 13:10:00,5263,alarm_high_temp,motor 102.7 C
+2026-12-07 13:20:00,5264,alarm_high_temp,motor 104.2 C
+2026-12-07 13:30:00,5265,alarm_high_temp,motor 103.9 C
+2026-12-07 13:40:00,5266,alarm_high_temp,motor 104.4 C
+2026-12-07 13:50:00,5267,alarm_high_temp,motor 104.7 C
+2026-12-07 14:00:00,5268,alarm_high_temp,motor 104.5 C
+2026-12-07 14:10:00,5269,alarm_high_temp,motor 104.5 C
+2026-12-07 14:20:00,5270,alarm_high_temp,motor 107.1 C
+2026-12-07 14:30:00,5271,alarm_high_temp,motor 106.6 C
+2026-12-07 14:40:00,5272,alarm_high_temp,motor 106.3 C
+2026-12-07 14:50:00,5273,alarm_high_temp,motor 105.9 C
+2026-12-07 15:00:00,5274,alarm_high_temp,motor 105.6 C
+2026-12-07 15:10:00,5275,alarm_high_temp,motor 105.2 C
+2026-12-07 15:20:00,5276,alarm_high_temp,motor 105.7 C
+2026-12-07 15:30:00,5277,alarm_high_temp,motor 104.5 C
+2026-12-07 15:40:00,5278,alarm_high_temp,motor 105.7 C
+2026-12-07 15:50:00,5279,alarm_high_temp,motor 104.2 C
+2026-12-07 16:00:00,5280,alarm_high_temp,motor 105.5 C
+2026-12-07 16:10:00,5281,alarm_high_temp,motor 103.9 C
+2026-12-07 16:10:00,5281,failure,unplanned stop
+2026-12-07 16:20:00,5282,alarm_high_temp,motor 102.9 C
+2026-12-07 16:30:00,5283,alarm_high_temp,motor 102.5 C
+2026-12-07 16:30:00,5283,failure,unplanned stop
+2026-12-07 16:40:00,5284,alarm_high_temp,motor 101.3 C
+2026-12-07 16:50:00,5285,alarm_high_temp,motor 100.2 C
+2026-12-07 17:00:00,5286,alarm_high_temp,motor 99.7 C
+2026-12-07 17:10:00,5287,alarm_high_temp,motor 99.8 C
+2026-12-07 17:20:00,5288,alarm_high_temp,motor 100.2 C
+2026-12-07 17:30:00,5289,alarm_high_temp,motor 99.8 C
+2026-12-07 17:40:00,5290,alarm_high_temp,motor 99.3 C
+2026-12-07 17:50:00,5291,alarm_high_temp,motor 98.4 C
+2026-12-07 18:00:00,5292,alarm_high_temp,motor 98.2 C
+2026-12-07 18:10:00,5293,alarm_high_temp,motor 96.6 C
+2026-12-07 18:20:00,5294,alarm_high_temp,motor 96.1 C
+2026-12-07 18:30:00,5295,alarm_high_temp,motor 96.1 C
+2026-12-07 18:40:00,5296,alarm_high_temp,motor 95.5 C
+2026-12-07 18:50:00,5297,alarm_high_temp,motor 95.0 C
+2026-12-07 19:00:00,5298,alarm_high_temp,motor 94.7 C
+2026-12-07 19:10:00,5299,alarm_high_temp,motor 95.7 C
+2026-12-07 19:20:00,5300,alarm_high_temp,motor 96.1 C
+2026-12-07 19:30:00,5301,alarm_high_temp,motor 97.0 C
+2026-12-07 19:40:00,5302,alarm_high_temp,motor 96.0 C
+2026-12-07 19:50:00,5303,alarm_high_temp,motor 96.1 C
+2026-12-07 20:00:00,5304,alarm_high_temp,motor 94.9 C
+2026-12-07 20:10:00,5305,alarm_high_temp,motor 93.9 C
+2026-12-07 20:20:00,5306,alarm_high_temp,motor 94.5 C
+2026-12-07 20:30:00,5307,alarm_high_temp,motor 96.5 C
+2026-12-07 20:40:00,5308,alarm_high_temp,motor 96.8 C
+2026-12-07 20:50:00,5309,alarm_high_temp,motor 97.5 C
+2026-12-07 21:00:00,5310,alarm_high_temp,motor 96.4 C
+2026-12-07 21:10:00,5311,alarm_high_temp,motor 96.6 C
+2026-12-07 21:20:00,5312,alarm_high_temp,motor 95.3 C
+2026-12-07 21:30:00,5313,alarm_high_temp,motor 94.2 C
+2026-12-07 21:40:00,5314,alarm_high_temp,motor 93.3 C
+2026-12-07 21:50:00,5315,alarm_high_temp,motor 93.7 C
+2026-12-07 22:00:00,5316,alarm_high_temp,motor 95.4 C
+2026-12-07 22:10:00,5317,alarm_high_temp,motor 94.0 C
+2026-12-07 22:20:00,5318,alarm_high_temp,motor 92.2 C
+2026-12-07 22:30:00,5319,alarm_high_temp,motor 92.7 C
+2026-12-07 22:40:00,5320,alarm_high_temp,motor 92.6 C
+2026-12-07 22:50:00,5321,alarm_high_temp,motor 92.5 C
+2026-12-08 07:20:00,5372,alarm_high_temp,motor 92.8 C
+2026-12-08 07:30:00,5373,alarm_high_temp,motor 94.6 C
+2026-12-08 07:40:00,5374,alarm_high_temp,motor 95.9 C
+2026-12-08 07:50:00,5375,alarm_high_temp,motor 96.0 C
+2026-12-08 08:00:00,5376,alarm_high_temp,motor 94.9 C
+2026-12-08 08:10:00,5377,alarm_high_temp,motor 95.1 C
+2026-12-08 08:20:00,5378,alarm_high_temp,motor 94.8 C
+2026-12-08 08:30:00,5379,alarm_high_temp,motor 94.4 C
+2026-12-08 08:40:00,5380,alarm_high_temp,motor 95.6 C
+2026-12-08 08:50:00,5381,alarm_high_temp,motor 95.3 C
+2026-12-08 09:00:00,5382,alarm_high_temp,motor 95.3 C
+2026-12-08 09:10:00,5383,alarm_high_temp,motor 95.8 C
+2026-12-08 09:20:00,5384,alarm_high_temp,motor 97.5 C
+2026-12-08 09:30:00,5385,alarm_high_temp,motor 98.4 C
+2026-12-08 09:40:00,5386,alarm_high_temp,motor 99.4 C
+2026-12-08 09:50:00,5387,alarm_high_temp,motor 98.2 C
+2026-12-08 10:00:00,5388,alarm_high_temp,motor 98.3 C
+2026-12-08 10:10:00,5389,alarm_high_temp,motor 99.6 C
+2026-12-08 10:20:00,5390,alarm_high_temp,motor 100.0 C
+2026-12-08 10:30:00,5391,alarm_high_temp,motor 100.7 C
+2026-12-08 10:30:00,5391,failure,unplanned stop
+2026-12-08 10:40:00,5392,alarm_high_temp,motor 100.7 C
+2026-12-08 10:40:00,5392,failure,unplanned stop
+2026-12-08 10:50:00,5393,alarm_high_temp,motor 101.6 C
+2026-12-08 11:00:00,5394,alarm_high_temp,motor 103.2 C
+2026-12-08 11:10:00,5395,alarm_high_temp,motor 102.9 C
+2026-12-08 11:20:00,5396,alarm_high_temp,motor 101.2 C
+2026-12-08 11:30:00,5397,alarm_high_temp,motor 100.5 C
+2026-12-08 11:40:00,5398,alarm_high_temp,motor 100.3 C
+2026-12-08 11:50:00,5399,alarm_high_temp,motor 99.5 C
+2026-12-08 12:00:00,5400,alarm_high_temp,motor 100.4 C
+2026-12-08 12:10:00,5401,alarm_high_temp,motor 101.0 C
+2026-12-08 12:20:00,5402,alarm_high_temp,motor 102.4 C
+2026-12-08 12:30:00,5403,alarm_high_temp,motor 102.0 C
+2026-12-08 12:40:00,5404,alarm_high_temp,motor 102.3 C
+2026-12-08 12:50:00,5405,alarm_high_temp,motor 102.9 C
+2026-12-08 13:00:00,5406,alarm_high_temp,motor 103.2 C
+2026-12-08 13:10:00,5407,alarm_high_temp,motor 104.2 C
+2026-12-08 13:20:00,5408,alarm_high_temp,motor 104.0 C
+2026-12-08 13:30:00,5409,alarm_high_temp,motor 104.6 C
+2026-12-08 13:30:00,5409,failure,unplanned stop
+2026-12-08 13:40:00,5410,alarm_high_temp,motor 104.4 C
+2026-12-08 13:50:00,5411,alarm_high_temp,motor 103.4 C
+2026-12-08 13:50:00,5411,failure,unplanned stop
+2026-12-08 14:00:00,5412,alarm_high_temp,motor 103.2 C
+2026-12-08 14:00:00,5412,failure,unplanned stop
+2026-12-08 14:10:00,5413,alarm_high_temp,motor 105.3 C
+2026-12-08 14:20:00,5414,alarm_high_temp,motor 106.1 C
+2026-12-08 14:30:00,5415,alarm_high_temp,motor 105.5 C
+2026-12-08 14:30:00,5415,failure,unplanned stop
+2026-12-08 14:40:00,5416,alarm_high_temp,motor 105.4 C
+2026-12-08 14:40:00,5416,failure,unplanned stop
+2026-12-08 14:50:00,5417,alarm_high_temp,motor 104.9 C
+2026-12-08 15:00:00,5418,alarm_high_temp,motor 104.8 C
+2026-12-08 15:10:00,5419,alarm_high_temp,motor 104.9 C
+2026-12-08 15:20:00,5420,alarm_high_temp,motor 104.0 C
+2026-12-08 15:30:00,5421,alarm_high_temp,motor 103.9 C
+2026-12-08 15:40:00,5422,alarm_high_temp,motor 105.1 C
+2026-12-08 15:50:00,5423,alarm_high_temp,motor 105.5 C
+2026-12-08 16:00:00,5424,alarm_high_temp,motor 103.5 C
+2026-12-08 16:10:00,5425,alarm_high_temp,motor 102.5 C
+2026-12-08 16:10:00,5425,failure,unplanned stop
+2026-12-08 16:20:00,5426,alarm_high_temp,motor 101.8 C
+2026-12-08 16:30:00,5427,alarm_high_temp,motor 99.7 C
+2026-12-08 16:40:00,5428,alarm_high_temp,motor 98.9 C
+2026-12-08 16:50:00,5429,alarm_high_temp,motor 99.1 C
+2026-12-08 17:00:00,5430,alarm_high_temp,motor 99.0 C
+2026-12-08 17:10:00,5431,alarm_high_temp,motor 98.7 C
+2026-12-08 17:20:00,5432,alarm_high_temp,motor 98.6 C
+2026-12-08 17:30:00,5433,alarm_high_temp,motor 99.3 C
+2026-12-08 17:40:00,5434,alarm_high_temp,motor 97.7 C
+2026-12-08 17:50:00,5435,alarm_high_temp,motor 97.6 C
+2026-12-08 18:00:00,5436,alarm_high_temp,motor 95.7 C
+2026-12-08 18:10:00,5437,alarm_high_temp,motor 94.0 C
+2026-12-08 18:20:00,5438,alarm_high_temp,motor 95.3 C
+2026-12-08 18:30:00,5439,alarm_high_temp,motor 95.2 C
+2026-12-08 18:40:00,5440,alarm_high_temp,motor 94.7 C
+2026-12-08 18:50:00,5441,alarm_high_temp,motor 94.2 C
+2026-12-08 19:00:00,5442,alarm_high_temp,motor 95.0 C
+2026-12-08 19:10:00,5443,alarm_high_temp,motor 94.5 C
+2026-12-08 19:10:00,5443,failure,unplanned stop
+2026-12-08 19:20:00,5444,alarm_high_temp,motor 94.5 C
+2026-12-08 19:30:00,5445,alarm_high_temp,motor 93.4 C
+2026-12-08 19:30:00,5445,failure,unplanned stop
+2026-12-08 19:40:00,5446,alarm_high_temp,motor 93.8 C
+2026-12-08 19:50:00,5447,alarm_high_temp,motor 94.8 C
+2026-12-08 20:00:00,5448,alarm_high_temp,motor 96.0 C
+2026-12-08 20:00:00,5448,failure,unplanned stop
+2026-12-08 20:10:00,5449,alarm_high_temp,motor 95.7 C
+2026-12-08 20:20:00,5450,alarm_high_temp,motor 94.2 C
+2026-12-08 20:30:00,5451,alarm_high_temp,motor 94.5 C
+2026-12-08 20:40:00,5452,alarm_high_temp,motor 95.7 C
+2026-12-08 20:50:00,5453,alarm_high_temp,motor 97.5 C
+2026-12-08 21:00:00,5454,alarm_high_temp,motor 95.4 C
+2026-12-08 21:10:00,5455,alarm_high_temp,motor 95.0 C
+2026-12-08 21:20:00,5456,alarm_high_temp,motor 93.5 C
+2026-12-08 21:30:00,5457,alarm_high_temp,motor 92.2 C
+2026-12-08 22:00:00,5460,alarm_high_temp,motor 92.7 C
+2026-12-08 22:00:00,5460,failure,unplanned stop
+2026-12-08 22:10:00,5461,alarm_high_temp,motor 92.2 C
+2026-12-08 22:50:00,5465,failure,unplanned stop
+2026-12-09 06:40:00,5512,alarm_high_temp,motor 92.3 C
+2026-12-09 06:50:00,5513,alarm_high_temp,motor 94.6 C
+2026-12-09 07:00:00,5514,alarm_high_temp,motor 96.2 C
+2026-12-09 07:10:00,5515,alarm_high_temp,motor 96.6 C
+2026-12-09 07:20:00,5516,alarm_high_temp,motor 97.1 C
+2026-12-09 07:30:00,5517,alarm_high_temp,motor 99.1 C
+2026-12-09 07:40:00,5518,alarm_high_temp,motor 100.3 C
+2026-12-09 07:50:00,5519,alarm_high_temp,motor 102.1 C
+2026-12-09 08:00:00,5520,alarm_high_temp,motor 102.8 C
+2026-12-09 08:10:00,5521,alarm_high_temp,motor 102.4 C
+2026-12-09 08:10:00,5521,failure,unplanned stop
+2026-12-09 08:20:00,5522,alarm_high_temp,motor 101.6 C
+2026-12-09 08:30:00,5523,alarm_high_temp,motor 101.3 C
+2026-12-09 08:40:00,5524,alarm_high_temp,motor 101.9 C
+2026-12-09 08:50:00,5525,alarm_high_temp,motor 101.8 C
+2026-12-09 09:00:00,5526,alarm_high_temp,motor 102.4 C
+2026-12-09 09:00:00,5526,failure,unplanned stop
+2026-12-09 09:10:00,5527,alarm_high_temp,motor 102.4 C
+2026-12-09 09:20:00,5528,alarm_high_temp,motor 103.4 C
+2026-12-09 09:20:00,5528,failure,unplanned stop
+2026-12-09 09:30:00,5529,alarm_high_temp,motor 102.0 C
+2026-12-09 09:40:00,5530,alarm_high_temp,motor 102.2 C
+2026-12-09 09:50:00,5531,alarm_high_temp,motor 103.0 C
+2026-12-09 10:00:00,5532,alarm_high_temp,motor 103.2 C
+2026-12-09 10:10:00,5533,alarm_high_temp,motor 103.6 C
+2026-12-09 10:20:00,5534,alarm_high_temp,motor 103.1 C
+2026-12-09 10:30:00,5535,alarm_high_temp,motor 103.3 C
+2026-12-09 10:40:00,5536,alarm_high_temp,motor 103.2 C
+2026-12-09 10:50:00,5537,alarm_high_temp,motor 101.9 C
+2026-12-09 11:00:00,5538,alarm_high_temp,motor 102.7 C
+2026-12-09 11:00:00,5538,failure,unplanned stop
+2026-12-09 11:10:00,5539,alarm_high_temp,motor 103.6 C
+2026-12-09 11:10:00,5539,failure,unplanned stop
+2026-12-09 11:20:00,5540,alarm_high_temp,motor 104.9 C
+2026-12-09 11:30:00,5541,alarm_high_temp,motor 104.2 C
+2026-12-09 11:40:00,5542,alarm_high_temp,motor 105.9 C
+2026-12-09 11:50:00,5543,alarm_high_temp,motor 106.1 C
+2026-12-09 12:00:00,5544,alarm_high_temp,motor 105.7 C
+2026-12-09 12:00:00,5544,failure,unplanned stop
+2026-12-09 12:10:00,5545,alarm_high_temp,motor 105.8 C
+2026-12-09 12:20:00,5546,alarm_high_temp,motor 106.2 C
+2026-12-09 12:20:00,5546,failure,unplanned stop
+2026-12-09 12:30:00,5547,alarm_high_temp,motor 106.0 C
+2026-12-09 12:40:00,5548,alarm_high_temp,motor 106.6 C
+2026-12-09 12:40:00,5548,failure,unplanned stop
+2026-12-09 12:50:00,5549,alarm_high_temp,motor 108.0 C
+2026-12-09 12:50:00,5549,failure,unplanned stop
+2026-12-09 13:00:00,5550,alarm_high_temp,motor 107.7 C
+2026-12-09 13:00:00,5550,failure,unplanned stop
+2026-12-09 13:10:00,5551,alarm_high_temp,motor 106.4 C
+2026-12-09 13:10:00,5551,failure,unplanned stop
+2026-12-09 13:20:00,5552,alarm_high_temp,motor 106.4 C
+2026-12-09 13:20:00,5552,failure,unplanned stop
+2026-12-09 13:30:00,5553,alarm_high_temp,motor 107.1 C
+2026-12-09 13:30:00,5553,failure,unplanned stop
+2026-12-09 13:40:00,5554,alarm_high_temp,motor 108.2 C
+2026-12-09 13:40:00,5554,failure,unplanned stop
+2026-12-09 13:50:00,5555,alarm_high_temp,motor 106.9 C
+2026-12-09 14:00:00,5556,alarm_high_temp,motor 106.9 C
+2026-12-09 14:10:00,5557,alarm_high_temp,motor 106.9 C
+2026-12-09 14:20:00,5558,alarm_high_temp,motor 108.0 C
+2026-12-09 14:30:00,5559,alarm_high_temp,motor 107.0 C
+2026-12-09 14:30:00,5559,failure,unplanned stop
+2026-12-09 14:40:00,5560,alarm_high_temp,motor 106.5 C
+2026-12-09 14:40:00,5560,failure,unplanned stop
+2026-12-09 14:50:00,5561,alarm_high_temp,motor 106.8 C
+2026-12-09 14:50:00,5561,failure,unplanned stop
+2026-12-09 15:00:00,5562,alarm_high_temp,motor 108.6 C
+2026-12-09 15:10:00,5563,alarm_high_temp,motor 106.9 C
+2026-12-09 15:10:00,5563,failure,unplanned stop
+2026-12-09 15:20:00,5564,alarm_high_temp,motor 106.1 C
+2026-12-09 15:30:00,5565,alarm_high_temp,motor 105.8 C
+2026-12-09 15:30:00,5565,failure,unplanned stop
+2026-12-09 15:40:00,5566,alarm_high_temp,motor 106.6 C
+2026-12-09 15:50:00,5567,alarm_high_temp,motor 106.5 C
+2026-12-09 15:50:00,5567,failure,unplanned stop
+2026-12-09 16:00:00,5568,alarm_high_temp,motor 106.5 C
+2026-12-09 16:00:00,5568,failure,unplanned stop
+2026-12-09 16:10:00,5569,alarm_high_temp,motor 105.9 C
+2026-12-09 16:10:00,5569,failure,unplanned stop
+2026-12-09 16:20:00,5570,alarm_high_temp,motor 104.7 C
+2026-12-09 16:20:00,5570,failure,unplanned stop
+2026-12-09 16:30:00,5571,alarm_high_temp,motor 102.7 C
+2026-12-09 16:40:00,5572,alarm_high_temp,motor 101.3 C
+2026-12-09 16:40:00,5572,failure,unplanned stop
+2026-12-09 16:50:00,5573,alarm_high_temp,motor 101.8 C
+2026-12-09 17:00:00,5574,alarm_high_temp,motor 99.8 C
+2026-12-09 17:10:00,5575,alarm_high_temp,motor 99.1 C
+2026-12-09 17:20:00,5576,alarm_high_temp,motor 98.4 C
+2026-12-09 17:30:00,5577,alarm_high_temp,motor 97.0 C
+2026-12-09 17:40:00,5578,alarm_high_temp,motor 96.6 C
+2026-12-09 17:50:00,5579,alarm_high_temp,motor 97.6 C
+2026-12-09 18:00:00,5580,alarm_high_temp,motor 98.4 C
+2026-12-09 18:10:00,5581,alarm_high_temp,motor 97.9 C
+2026-12-09 18:20:00,5582,alarm_high_temp,motor 98.3 C
+2026-12-09 18:30:00,5583,alarm_high_temp,motor 96.6 C
+2026-12-09 18:40:00,5584,alarm_high_temp,motor 98.0 C
+2026-12-09 18:50:00,5585,alarm_high_temp,motor 99.0 C
+2026-12-09 19:00:00,5586,alarm_high_temp,motor 98.2 C
+2026-12-09 19:10:00,5587,alarm_high_temp,motor 98.2 C
+2026-12-09 19:20:00,5588,alarm_high_temp,motor 99.2 C
+2026-12-09 19:30:00,5589,alarm_high_temp,motor 99.4 C
+2026-12-09 19:40:00,5590,alarm_high_temp,motor 98.4 C
+2026-12-09 19:50:00,5591,alarm_high_temp,motor 97.4 C
+2026-12-09 20:00:00,5592,alarm_high_temp,motor 98.0 C
+2026-12-09 20:10:00,5593,alarm_high_temp,motor 99.5 C
+2026-12-09 20:20:00,5594,alarm_high_temp,motor 98.3 C
+2026-12-09 20:30:00,5595,alarm_high_temp,motor 97.5 C
+2026-12-09 20:40:00,5596,alarm_high_temp,motor 96.5 C
+2026-12-09 20:50:00,5597,alarm_high_temp,motor 96.9 C
+2026-12-09 21:00:00,5598,alarm_high_temp,motor 96.3 C
+2026-12-09 21:10:00,5599,alarm_high_temp,motor 95.2 C
+2026-12-09 21:20:00,5600,alarm_high_temp,motor 96.9 C
+2026-12-09 21:30:00,5601,alarm_high_temp,motor 96.4 C
+2026-12-09 21:40:00,5602,alarm_high_temp,motor 96.5 C
+2026-12-09 21:50:00,5603,alarm_high_temp,motor 97.0 C
+2026-12-09 22:00:00,5604,alarm_high_temp,motor 95.9 C
+2026-12-09 22:10:00,5605,alarm_high_temp,motor 95.7 C
+2026-12-09 22:20:00,5606,alarm_high_temp,motor 94.3 C
+2026-12-09 22:30:00,5607,alarm_high_temp,motor 94.0 C
+2026-12-09 22:40:00,5608,alarm_high_temp,motor 93.6 C
+2026-12-09 23:10:00,5611,alarm_high_temp,motor 93.4 C
+2026-12-09 23:20:00,5612,alarm_high_temp,motor 92.1 C
+2026-12-09 23:30:00,5613,alarm_high_temp,motor 92.0 C
+2026-12-10 06:40:00,5656,alarm_high_temp,motor 92.9 C
+2026-12-10 06:50:00,5657,alarm_high_temp,motor 92.7 C
+2026-12-10 07:00:00,5658,alarm_high_temp,motor 95.6 C
+2026-12-10 07:10:00,5659,alarm_high_temp,motor 95.7 C
+2026-12-10 07:20:00,5660,alarm_high_temp,motor 95.6 C
+2026-12-10 07:30:00,5661,alarm_high_temp,motor 97.1 C
+2026-12-10 07:40:00,5662,alarm_high_temp,motor 98.0 C
+2026-12-10 07:50:00,5663,alarm_high_temp,motor 97.2 C
+2026-12-10 08:00:00,5664,alarm_high_temp,motor 99.3 C
+2026-12-10 08:10:00,5665,alarm_high_temp,motor 99.4 C
+2026-12-10 08:20:00,5666,alarm_high_temp,motor 98.5 C
+2026-12-10 08:30:00,5667,alarm_high_temp,motor 99.1 C
+2026-12-10 08:40:00,5668,alarm_high_temp,motor 100.2 C
+2026-12-10 08:50:00,5669,alarm_high_temp,motor 101.4 C
+2026-12-10 08:50:00,5669,failure,unplanned stop
+2026-12-10 09:00:00,5670,alarm_high_temp,motor 100.9 C
+2026-12-10 09:10:00,5671,alarm_high_temp,motor 99.7 C
+2026-12-10 09:10:00,5671,failure,unplanned stop
+2026-12-10 09:20:00,5672,alarm_high_temp,motor 101.0 C
+2026-12-10 09:30:00,5673,alarm_high_temp,motor 101.3 C
+2026-12-10 09:40:00,5674,alarm_high_temp,motor 101.7 C
+2026-12-10 09:50:00,5675,alarm_high_temp,motor 100.8 C
+2026-12-10 09:50:00,5675,failure,unplanned stop
+2026-12-10 10:00:00,5676,alarm_high_temp,motor 102.8 C
+2026-12-10 10:10:00,5677,alarm_high_temp,motor 103.8 C
+2026-12-10 10:20:00,5678,alarm_high_temp,motor 104.3 C
+2026-12-10 10:30:00,5679,alarm_high_temp,motor 104.3 C
+2026-12-10 10:40:00,5680,alarm_high_temp,motor 103.4 C
+2026-12-10 10:40:00,5680,failure,unplanned stop
+2026-12-10 10:50:00,5681,alarm_high_temp,motor 101.7 C
+2026-12-10 11:00:00,5682,alarm_high_temp,motor 101.0 C
+2026-12-10 11:00:00,5682,failure,unplanned stop
+2026-12-10 11:10:00,5683,alarm_high_temp,motor 100.3 C
+2026-12-10 11:10:00,5683,failure,unplanned stop
+2026-12-10 11:20:00,5684,alarm_high_temp,motor 101.0 C
+2026-12-10 11:30:00,5685,alarm_high_temp,motor 101.9 C
+2026-12-10 11:40:00,5686,alarm_high_temp,motor 103.4 C
+2026-12-10 11:50:00,5687,alarm_high_temp,motor 102.7 C
+2026-12-10 11:50:00,5687,failure,unplanned stop
+2026-12-10 12:00:00,5688,alarm_high_temp,motor 104.2 C
+2026-12-10 12:00:00,5688,failure,unplanned stop
+2026-12-10 12:10:00,5689,alarm_high_temp,motor 105.1 C
+2026-12-10 12:20:00,5690,alarm_high_temp,motor 104.8 C
+2026-12-10 12:20:00,5690,failure,unplanned stop
+2026-12-10 12:30:00,5691,alarm_high_temp,motor 105.5 C
+2026-12-10 12:40:00,5692,alarm_high_temp,motor 104.9 C
+2026-12-10 12:50:00,5693,alarm_high_temp,motor 105.9 C
+2026-12-10 13:00:00,5694,alarm_high_temp,motor 104.1 C
+2026-12-10 13:10:00,5695,alarm_high_temp,motor 104.8 C
+2026-12-10 13:20:00,5696,alarm_high_temp,motor 105.8 C
+2026-12-10 13:30:00,5697,alarm_high_temp,motor 103.6 C
+2026-12-10 13:40:00,5698,alarm_high_temp,motor 104.3 C
+2026-12-10 13:50:00,5699,alarm_high_temp,motor 105.5 C
+2026-12-10 14:00:00,5700,alarm_high_temp,motor 105.7 C
+2026-12-10 14:10:00,5701,alarm_high_temp,motor 104.8 C
+2026-12-10 14:20:00,5702,alarm_high_temp,motor 104.4 C
+2026-12-10 14:30:00,5703,alarm_high_temp,motor 105.3 C
+2026-12-10 14:40:00,5704,alarm_high_temp,motor 107.1 C
+2026-12-10 14:50:00,5705,alarm_high_temp,motor 108.5 C
+2026-12-10 14:50:00,5705,failure,unplanned stop
+2026-12-10 15:00:00,5706,alarm_high_temp,motor 108.5 C
+2026-12-10 15:10:00,5707,alarm_high_temp,motor 108.5 C
+2026-12-10 15:20:00,5708,alarm_high_temp,motor 108.8 C
+2026-12-10 15:30:00,5709,alarm_high_temp,motor 108.6 C
+2026-12-10 15:30:00,5709,failure,unplanned stop
+2026-12-10 15:40:00,5710,alarm_high_temp,motor 108.1 C
+2026-12-10 15:40:00,5710,failure,unplanned stop
+2026-12-10 15:50:00,5711,alarm_high_temp,motor 107.8 C
+2026-12-10 16:00:00,5712,alarm_high_temp,motor 107.5 C
+2026-12-10 16:10:00,5713,alarm_high_temp,motor 107.0 C
+2026-12-10 16:20:00,5714,alarm_high_temp,motor 104.4 C
+2026-12-10 16:30:00,5715,alarm_high_temp,motor 104.4 C
+2026-12-10 16:40:00,5716,alarm_high_temp,motor 103.3 C
+2026-12-10 16:50:00,5717,alarm_high_temp,motor 101.4 C
+2026-12-10 17:00:00,5718,alarm_high_temp,motor 99.9 C
+2026-12-10 17:10:00,5719,alarm_high_temp,motor 98.7 C
+2026-12-10 17:20:00,5720,alarm_high_temp,motor 99.1 C
+2026-12-10 17:20:00,5720,failure,unplanned stop
+2026-12-10 17:30:00,5721,alarm_high_temp,motor 97.6 C
+2026-12-10 17:40:00,5722,alarm_high_temp,motor 96.2 C
+2026-12-10 17:50:00,5723,alarm_high_temp,motor 95.1 C
+2026-12-10 18:00:00,5724,alarm_high_temp,motor 96.7 C
+2026-12-10 18:10:00,5725,alarm_high_temp,motor 95.6 C
+2026-12-10 18:20:00,5726,alarm_high_temp,motor 95.4 C
+2026-12-10 18:30:00,5727,alarm_high_temp,motor 95.6 C
+2026-12-10 18:40:00,5728,alarm_high_temp,motor 96.9 C
+2026-12-10 18:50:00,5729,alarm_high_temp,motor 98.2 C
+2026-12-10 19:00:00,5730,alarm_high_temp,motor 98.3 C
+2026-12-10 19:10:00,5731,alarm_high_temp,motor 98.6 C
+2026-12-10 19:20:00,5732,alarm_high_temp,motor 97.4 C
+2026-12-10 19:30:00,5733,alarm_high_temp,motor 96.9 C
+2026-12-10 19:40:00,5734,alarm_high_temp,motor 95.9 C
+2026-12-10 19:50:00,5735,alarm_high_temp,motor 95.4 C
+2026-12-10 20:00:00,5736,alarm_high_temp,motor 95.7 C
+2026-12-10 20:10:00,5737,alarm_high_temp,motor 95.5 C
+2026-12-10 20:20:00,5738,alarm_high_temp,motor 95.0 C
+2026-12-10 20:30:00,5739,alarm_high_temp,motor 94.5 C
+2026-12-10 20:40:00,5740,alarm_high_temp,motor 95.8 C
+2026-12-10 20:50:00,5741,alarm_high_temp,motor 95.8 C
+2026-12-10 21:00:00,5742,alarm_high_temp,motor 96.3 C
+2026-12-10 21:00:00,5742,failure,unplanned stop
+2026-12-10 21:10:00,5743,alarm_high_temp,motor 94.9 C
+2026-12-10 21:20:00,5744,alarm_high_temp,motor 94.0 C
+2026-12-10 21:30:00,5745,alarm_high_temp,motor 95.4 C
+2026-12-10 21:40:00,5746,alarm_high_temp,motor 95.7 C
+2026-12-10 21:50:00,5747,alarm_high_temp,motor 95.6 C
+2026-12-10 22:00:00,5748,alarm_high_temp,motor 95.0 C
+2026-12-10 22:10:00,5749,alarm_high_temp,motor 95.5 C
+2026-12-10 22:20:00,5750,alarm_high_temp,motor 96.3 C
+2026-12-10 22:30:00,5751,alarm_high_temp,motor 95.3 C
+2026-12-10 22:40:00,5752,alarm_high_temp,motor 93.4 C
+2026-12-10 23:00:00,5754,alarm_high_temp,motor 92.8 C
+2026-12-10 23:10:00,5755,alarm_high_temp,motor 92.8 C
+2026-12-10 23:20:00,5756,alarm_high_temp,motor 92.7 C
+2026-12-10 23:30:00,5757,alarm_high_temp,motor 93.5 C
+2026-12-10 23:40:00,5758,alarm_high_temp,motor 92.2 C
+2026-12-10 23:50:00,5759,alarm_high_temp,motor 92.7 C
+2026-12-11 07:00:00,5802,alarm_high_temp,motor 92.8 C
+2026-12-11 07:10:00,5803,alarm_high_temp,motor 94.0 C
+2026-12-11 07:20:00,5804,alarm_high_temp,motor 95.9 C
+2026-12-11 07:30:00,5805,alarm_high_temp,motor 96.6 C
+2026-12-11 07:40:00,5806,alarm_high_temp,motor 94.9 C
+2026-12-11 07:50:00,5807,alarm_high_temp,motor 93.7 C
+2026-12-11 08:00:00,5808,alarm_high_temp,motor 94.3 C
+2026-12-11 08:10:00,5809,alarm_high_temp,motor 95.1 C
+2026-12-11 08:20:00,5810,alarm_high_temp,motor 95.5 C
+2026-12-11 08:30:00,5811,alarm_high_temp,motor 94.2 C
+2026-12-11 08:40:00,5812,alarm_high_temp,motor 95.7 C
+2026-12-11 08:50:00,5813,alarm_high_temp,motor 96.9 C
+2026-12-11 09:00:00,5814,alarm_high_temp,motor 95.3 C
+2026-12-11 09:10:00,5815,alarm_high_temp,motor 95.8 C
+2026-12-11 09:20:00,5816,alarm_high_temp,motor 95.9 C
+2026-12-11 09:30:00,5817,alarm_high_temp,motor 97.3 C
+2026-12-11 09:40:00,5818,alarm_high_temp,motor 98.7 C
+2026-12-11 09:50:00,5819,alarm_high_temp,motor 99.2 C
+2026-12-11 10:00:00,5820,alarm_high_temp,motor 100.8 C
+2026-12-11 10:10:00,5821,alarm_high_temp,motor 100.2 C
+2026-12-11 10:20:00,5822,alarm_high_temp,motor 99.2 C
+2026-12-11 10:30:00,5823,alarm_high_temp,motor 99.1 C
+2026-12-11 10:40:00,5824,alarm_high_temp,motor 99.1 C
+2026-12-11 10:50:00,5825,alarm_high_temp,motor 97.6 C
+2026-12-11 11:00:00,5826,alarm_high_temp,motor 98.6 C
+2026-12-11 11:10:00,5827,alarm_high_temp,motor 98.3 C
+2026-12-11 11:20:00,5828,alarm_high_temp,motor 98.9 C
+2026-12-11 11:30:00,5829,alarm_high_temp,motor 99.0 C
+2026-12-11 11:40:00,5830,alarm_high_temp,motor 100.5 C
+2026-12-11 11:40:00,5830,failure,unplanned stop
+2026-12-11 11:50:00,5831,alarm_high_temp,motor 101.0 C
+2026-12-11 12:00:00,5832,alarm_high_temp,motor 102.9 C
+2026-12-11 12:10:00,5833,alarm_high_temp,motor 102.3 C
+2026-12-11 12:20:00,5834,alarm_high_temp,motor 102.3 C
+2026-12-11 12:30:00,5835,alarm_high_temp,motor 102.3 C
+2026-12-11 12:40:00,5836,alarm_high_temp,motor 101.9 C
+2026-12-11 12:50:00,5837,alarm_high_temp,motor 102.8 C
+2026-12-11 13:00:00,5838,alarm_high_temp,motor 102.2 C
+2026-12-11 13:10:00,5839,alarm_high_temp,motor 102.5 C
+2026-12-11 13:10:00,5839,failure,unplanned stop
+2026-12-11 13:20:00,5840,alarm_high_temp,motor 102.5 C
+2026-12-11 13:30:00,5841,alarm_high_temp,motor 103.2 C
+2026-12-11 13:40:00,5842,alarm_high_temp,motor 103.5 C
+2026-12-11 13:50:00,5843,alarm_high_temp,motor 103.8 C
+2026-12-11 13:50:00,5843,failure,unplanned stop
+2026-12-11 14:00:00,5844,alarm_high_temp,motor 103.3 C
+2026-12-11 14:10:00,5845,alarm_high_temp,motor 103.2 C
+2026-12-11 14:20:00,5846,alarm_high_temp,motor 103.5 C
+2026-12-11 14:20:00,5846,failure,unplanned stop
+2026-12-11 14:30:00,5847,alarm_high_temp,motor 104.5 C
+2026-12-11 14:40:00,5848,alarm_high_temp,motor 105.4 C
+2026-12-11 14:50:00,5849,alarm_high_temp,motor 105.7 C
+2026-12-11 14:50:00,5849,failure,unplanned stop
+2026-12-11 15:00:00,5850,alarm_high_temp,motor 104.7 C
+2026-12-11 15:00:00,5850,failure,unplanned stop
+2026-12-11 15:10:00,5851,alarm_high_temp,motor 104.2 C
+2026-12-11 15:20:00,5852,alarm_high_temp,motor 104.5 C
+2026-12-11 15:30:00,5853,alarm_high_temp,motor 103.9 C
+2026-12-11 15:40:00,5854,alarm_high_temp,motor 102.3 C
+2026-12-11 15:50:00,5855,alarm_high_temp,motor 103.2 C
+2026-12-11 15:50:00,5855,failure,unplanned stop
+2026-12-11 16:00:00,5856,alarm_high_temp,motor 103.0 C
+2026-12-11 16:10:00,5857,alarm_high_temp,motor 103.2 C
+2026-12-11 16:20:00,5858,alarm_high_temp,motor 103.6 C
+2026-12-11 16:30:00,5859,alarm_high_temp,motor 102.2 C
+2026-12-11 16:30:00,5859,failure,unplanned stop
+2026-12-11 16:40:00,5860,alarm_high_temp,motor 100.6 C
+2026-12-11 16:40:00,5860,failure,unplanned stop
+2026-12-11 16:50:00,5861,alarm_high_temp,motor 101.0 C
+2026-12-11 17:00:00,5862,alarm_high_temp,motor 101.4 C
+2026-12-11 17:10:00,5863,alarm_high_temp,motor 100.5 C
+2026-12-11 17:20:00,5864,alarm_high_temp,motor 100.0 C
+2026-12-11 17:30:00,5865,alarm_high_temp,motor 98.6 C
+2026-12-11 17:40:00,5866,alarm_high_temp,motor 96.4 C
+2026-12-11 17:50:00,5867,alarm_high_temp,motor 96.3 C
+2026-12-11 18:00:00,5868,alarm_high_temp,motor 94.5 C
+2026-12-11 18:10:00,5869,alarm_high_temp,motor 95.5 C
+2026-12-11 18:20:00,5870,alarm_high_temp,motor 94.1 C
+2026-12-11 18:30:00,5871,alarm_high_temp,motor 94.7 C
+2026-12-11 18:40:00,5872,alarm_high_temp,motor 94.4 C
+2026-12-11 18:50:00,5873,alarm_high_temp,motor 94.9 C
+2026-12-11 19:00:00,5874,alarm_high_temp,motor 93.9 C
+2026-12-11 19:10:00,5875,alarm_high_temp,motor 93.3 C
+2026-12-11 19:20:00,5876,alarm_high_temp,motor 92.4 C
+2026-12-11 19:30:00,5877,alarm_high_temp,motor 93.0 C
+2026-12-11 19:50:00,5879,alarm_high_temp,motor 93.6 C
+2026-12-11 20:00:00,5880,alarm_high_temp,motor 94.1 C
+2026-12-11 20:10:00,5881,alarm_high_temp,motor 94.6 C
+2026-12-11 20:20:00,5882,alarm_high_temp,motor 95.1 C
+2026-12-11 20:30:00,5883,alarm_high_temp,motor 96.6 C
+2026-12-11 20:40:00,5884,alarm_high_temp,motor 96.5 C
+2026-12-11 20:50:00,5885,alarm_high_temp,motor 94.1 C
+2026-12-11 21:00:00,5886,alarm_high_temp,motor 94.4 C
+2026-12-11 21:10:00,5887,alarm_high_temp,motor 94.3 C
+2026-12-11 21:20:00,5888,alarm_high_temp,motor 95.4 C
+2026-12-11 21:30:00,5889,alarm_high_temp,motor 94.6 C
+2026-12-11 21:40:00,5890,alarm_high_temp,motor 94.1 C
+2026-12-11 21:50:00,5891,alarm_high_temp,motor 93.1 C
+2026-12-11 22:00:00,5892,alarm_high_temp,motor 92.7 C
+2026-12-11 22:00:00,5892,failure,unplanned stop
+2026-12-11 22:10:00,5893,alarm_high_temp,motor 92.5 C
+2026-12-11 22:20:00,5894,alarm_high_temp,motor 93.0 C
+2026-12-11 22:30:00,5895,alarm_high_temp,motor 93.2 C
+2026-12-11 22:40:00,5896,alarm_high_temp,motor 94.1 C
+2026-12-11 22:40:00,5896,failure,unplanned stop
+2026-12-11 22:50:00,5897,alarm_high_temp,motor 95.4 C
+2026-12-11 23:00:00,5898,alarm_high_temp,motor 95.7 C
+2026-12-11 23:10:00,5899,alarm_high_temp,motor 94.7 C
+2026-12-11 23:20:00,5900,alarm_high_temp,motor 94.3 C
+2026-12-12 07:20:00,5948,alarm_high_temp,motor 93.7 C
+2026-12-12 07:30:00,5949,alarm_high_temp,motor 93.3 C
+2026-12-12 07:40:00,5950,alarm_high_temp,motor 94.7 C
+2026-12-12 07:50:00,5951,alarm_high_temp,motor 94.6 C
+2026-12-12 08:00:00,5952,alarm_high_temp,motor 95.5 C
+2026-12-12 08:10:00,5953,alarm_high_temp,motor 96.4 C
+2026-12-12 08:20:00,5954,alarm_high_temp,motor 96.3 C
+2026-12-12 08:30:00,5955,alarm_high_temp,motor 96.0 C
+2026-12-12 08:40:00,5956,alarm_high_temp,motor 97.7 C
+2026-12-12 08:50:00,5957,alarm_high_temp,motor 98.0 C
+2026-12-12 09:00:00,5958,alarm_high_temp,motor 99.3 C
+2026-12-12 09:00:00,5958,failure,unplanned stop
+2026-12-12 09:10:00,5959,alarm_high_temp,motor 99.4 C
+2026-12-12 09:20:00,5960,alarm_high_temp,motor 99.8 C
+2026-12-12 09:30:00,5961,alarm_high_temp,motor 98.4 C
+2026-12-12 09:30:00,5961,failure,unplanned stop
+2026-12-12 09:40:00,5962,alarm_high_temp,motor 98.7 C
+2026-12-12 09:40:00,5962,failure,unplanned stop
+2026-12-12 09:50:00,5963,alarm_high_temp,motor 98.5 C
+2026-12-12 10:00:00,5964,alarm_high_temp,motor 96.4 C
+2026-12-12 10:00:00,5964,failure,unplanned stop
+2026-12-12 10:10:00,5965,alarm_high_temp,motor 96.1 C
+2026-12-12 10:20:00,5966,alarm_high_temp,motor 97.4 C
+2026-12-12 10:30:00,5967,alarm_high_temp,motor 97.4 C
+2026-12-12 10:40:00,5968,alarm_high_temp,motor 95.3 C
+2026-12-12 10:50:00,5969,alarm_high_temp,motor 96.2 C
+2026-12-12 11:00:00,5970,alarm_high_temp,motor 96.1 C
+2026-12-12 11:10:00,5971,alarm_high_temp,motor 97.1 C
+2026-12-12 11:20:00,5972,alarm_high_temp,motor 97.5 C
+2026-12-12 11:30:00,5973,alarm_high_temp,motor 97.6 C
+2026-12-12 11:40:00,5974,alarm_high_temp,motor 98.3 C
+2026-12-12 11:50:00,5975,alarm_high_temp,motor 97.9 C
+2026-12-12 12:00:00,5976,alarm_high_temp,motor 98.6 C
+2026-12-12 12:10:00,5977,alarm_high_temp,motor 99.8 C
+2026-12-12 12:20:00,5978,alarm_high_temp,motor 99.6 C
+2026-12-12 12:30:00,5979,alarm_high_temp,motor 98.2 C
+2026-12-12 12:30:00,5979,failure,unplanned stop
+2026-12-12 12:40:00,5980,alarm_high_temp,motor 98.0 C
+2026-12-12 12:50:00,5981,alarm_high_temp,motor 100.4 C
+2026-12-12 13:00:00,5982,alarm_high_temp,motor 101.1 C
+2026-12-12 13:10:00,5983,alarm_high_temp,motor 99.7 C
+2026-12-12 13:20:00,5984,alarm_high_temp,motor 98.9 C
+2026-12-12 13:30:00,5985,alarm_high_temp,motor 100.8 C
+2026-12-12 13:40:00,5986,alarm_high_temp,motor 100.3 C
+2026-12-12 13:50:00,5987,alarm_high_temp,motor 101.8 C
+2026-12-12 13:50:00,5987,failure,unplanned stop
+2026-12-12 14:00:00,5988,alarm_high_temp,motor 101.1 C
+2026-12-12 14:00:00,5988,failure,unplanned stop
+2026-12-12 14:10:00,5989,alarm_high_temp,motor 100.8 C
+2026-12-12 14:10:00,5989,failure,unplanned stop
+2026-12-12 14:20:00,5990,alarm_high_temp,motor 102.2 C
+2026-12-12 14:30:00,5991,alarm_high_temp,motor 102.3 C
+2026-12-12 14:30:00,5991,failure,unplanned stop
+2026-12-12 14:40:00,5992,alarm_high_temp,motor 102.3 C
+2026-12-12 14:50:00,5993,alarm_high_temp,motor 102.2 C
+2026-12-12 15:00:00,5994,alarm_high_temp,motor 102.3 C
+2026-12-12 15:10:00,5995,alarm_high_temp,motor 102.7 C
+2026-12-12 15:20:00,5996,alarm_high_temp,motor 103.8 C
+2026-12-12 15:30:00,5997,alarm_high_temp,motor 103.5 C
+2026-12-12 15:30:00,5997,failure,unplanned stop
+2026-12-12 15:40:00,5998,alarm_high_temp,motor 104.2 C
+2026-12-12 15:50:00,5999,alarm_high_temp,motor 103.1 C
+2026-12-12 16:00:00,6000,alarm_high_temp,motor 101.9 C
+2026-12-12 16:00:00,6000,failure,unplanned stop
+2026-12-12 16:10:00,6001,alarm_high_temp,motor 100.6 C
+2026-12-12 16:20:00,6002,alarm_high_temp,motor 100.6 C
+2026-12-12 16:30:00,6003,alarm_high_temp,motor 98.7 C
+2026-12-12 16:40:00,6004,alarm_high_temp,motor 97.7 C
+2026-12-12 16:50:00,6005,alarm_high_temp,motor 95.7 C
+2026-12-12 17:00:00,6006,alarm_high_temp,motor 96.2 C
+2026-12-12 17:10:00,6007,alarm_high_temp,motor 96.1 C
+2026-12-12 17:20:00,6008,alarm_high_temp,motor 95.6 C
+2026-12-12 17:30:00,6009,alarm_high_temp,motor 94.5 C
+2026-12-12 17:40:00,6010,alarm_high_temp,motor 94.2 C
+2026-12-12 17:50:00,6011,alarm_high_temp,motor 94.9 C
+2026-12-12 18:00:00,6012,alarm_high_temp,motor 93.7 C
+2026-12-12 18:10:00,6013,alarm_high_temp,motor 92.7 C
+2026-12-12 18:20:00,6014,alarm_high_temp,motor 93.7 C
+2026-12-12 18:30:00,6015,alarm_high_temp,motor 92.9 C
+2026-12-12 18:40:00,6016,alarm_high_temp,motor 92.9 C
+2026-12-12 18:50:00,6017,alarm_high_temp,motor 93.3 C
+2026-12-12 19:00:00,6018,alarm_high_temp,motor 93.0 C
+2026-12-12 19:20:00,6020,alarm_high_temp,motor 92.5 C
+2026-12-12 19:50:00,6023,alarm_high_temp,motor 93.6 C
+2026-12-12 20:00:00,6024,alarm_high_temp,motor 94.5 C
+2026-12-12 20:10:00,6025,alarm_high_temp,motor 95.0 C
+2026-12-12 20:20:00,6026,alarm_high_temp,motor 96.0 C
+2026-12-12 20:30:00,6027,alarm_high_temp,motor 95.4 C
+2026-12-12 20:40:00,6028,alarm_high_temp,motor 93.9 C
+2026-12-12 20:50:00,6029,alarm_high_temp,motor 93.0 C
+2026-12-12 21:00:00,6030,alarm_high_temp,motor 93.7 C
+2026-12-12 21:00:00,6030,failure,unplanned stop
+2026-12-12 21:10:00,6031,alarm_high_temp,motor 93.4 C
+2026-12-12 21:20:00,6032,alarm_high_temp,motor 94.1 C
+2026-12-12 21:30:00,6033,alarm_high_temp,motor 92.1 C
+2026-12-12 22:00:00,6036,failure,unplanned stop
+2026-12-13 00:00:00,6048,maintenance,scheduled bearing replacement
+2026-12-13 07:30:00,6093,alarm_high_temp,motor 92.3 C
+2026-12-13 07:40:00,6094,alarm_high_temp,motor 92.5 C
+2026-12-13 07:50:00,6095,alarm_high_temp,motor 94.5 C
+2026-12-13 08:00:00,6096,alarm_high_temp,motor 93.5 C
+2026-12-13 08:10:00,6097,alarm_high_temp,motor 94.0 C
+2026-12-13 08:20:00,6098,alarm_high_temp,motor 93.8 C
+2026-12-13 08:30:00,6099,alarm_high_temp,motor 94.4 C
+2026-12-13 08:40:00,6100,alarm_high_temp,motor 96.4 C
+2026-12-13 08:50:00,6101,alarm_high_temp,motor 95.4 C
+2026-12-13 09:00:00,6102,alarm_high_temp,motor 95.6 C
+2026-12-13 09:10:00,6103,alarm_high_temp,motor 94.1 C
+2026-12-13 09:20:00,6104,alarm_high_temp,motor 94.5 C
+2026-12-13 09:30:00,6105,alarm_high_temp,motor 94.4 C
+2026-12-13 09:40:00,6106,alarm_high_temp,motor 95.0 C
+2026-12-13 09:50:00,6107,alarm_high_temp,motor 95.8 C
+2026-12-13 10:00:00,6108,alarm_high_temp,motor 96.9 C
+2026-12-13 10:10:00,6109,alarm_high_temp,motor 96.9 C
+2026-12-13 10:20:00,6110,alarm_high_temp,motor 95.9 C
+2026-12-13 10:30:00,6111,alarm_high_temp,motor 96.8 C
+2026-12-13 10:40:00,6112,alarm_high_temp,motor 97.9 C
+2026-12-13 10:50:00,6113,alarm_high_temp,motor 98.6 C
+2026-12-13 11:00:00,6114,alarm_high_temp,motor 99.3 C
+2026-12-13 11:10:00,6115,alarm_high_temp,motor 99.7 C
+2026-12-13 11:20:00,6116,alarm_high_temp,motor 99.5 C
+2026-12-13 11:20:00,6116,failure,unplanned stop
+2026-12-13 11:30:00,6117,alarm_high_temp,motor 100.9 C
+2026-12-13 11:40:00,6118,alarm_high_temp,motor 100.7 C
+2026-12-13 11:50:00,6119,alarm_high_temp,motor 100.6 C
+2026-12-13 11:50:00,6119,failure,unplanned stop
+2026-12-13 12:00:00,6120,alarm_high_temp,motor 100.9 C
+2026-12-13 12:00:00,6120,failure,unplanned stop
+2026-12-13 12:10:00,6121,alarm_high_temp,motor 102.1 C
+2026-12-13 12:20:00,6122,alarm_high_temp,motor 102.6 C
+2026-12-13 12:30:00,6123,alarm_high_temp,motor 102.3 C
+2026-12-13 12:40:00,6124,alarm_high_temp,motor 101.2 C
+2026-12-13 12:50:00,6125,alarm_high_temp,motor 99.2 C
+2026-12-13 13:00:00,6126,alarm_high_temp,motor 99.3 C
+2026-12-13 13:10:00,6127,alarm_high_temp,motor 101.0 C
+2026-12-13 13:20:00,6128,alarm_high_temp,motor 100.7 C
+2026-12-13 13:30:00,6129,alarm_high_temp,motor 99.2 C
+2026-12-13 13:40:00,6130,alarm_high_temp,motor 96.6 C
+2026-12-13 13:50:00,6131,alarm_high_temp,motor 97.6 C
+2026-12-13 14:00:00,6132,alarm_high_temp,motor 98.3 C
+2026-12-13 14:10:00,6133,alarm_high_temp,motor 97.3 C
+2026-12-13 14:20:00,6134,alarm_high_temp,motor 98.9 C
+2026-12-13 14:30:00,6135,alarm_high_temp,motor 99.8 C
+2026-12-13 14:40:00,6136,alarm_high_temp,motor 99.6 C
+2026-12-13 14:50:00,6137,alarm_high_temp,motor 98.6 C
+2026-12-13 15:00:00,6138,alarm_high_temp,motor 98.4 C
+2026-12-13 15:10:00,6139,alarm_high_temp,motor 97.4 C
+2026-12-13 15:20:00,6140,alarm_high_temp,motor 97.8 C
+2026-12-13 15:30:00,6141,alarm_high_temp,motor 98.2 C
+2026-12-13 15:40:00,6142,alarm_high_temp,motor 99.5 C
+2026-12-13 15:50:00,6143,alarm_high_temp,motor 101.5 C
+2026-12-13 16:00:00,6144,alarm_high_temp,motor 102.3 C
+2026-12-13 16:10:00,6145,alarm_high_temp,motor 102.0 C
+2026-12-13 16:20:00,6146,alarm_high_temp,motor 101.2 C
+2026-12-13 16:20:00,6146,failure,unplanned stop
+2026-12-13 16:30:00,6147,alarm_high_temp,motor 99.2 C
+2026-12-13 16:40:00,6148,alarm_high_temp,motor 98.5 C
+2026-12-13 16:50:00,6149,alarm_high_temp,motor 99.3 C
+2026-12-13 17:00:00,6150,alarm_high_temp,motor 96.2 C
+2026-12-13 17:10:00,6151,alarm_high_temp,motor 96.0 C
+2026-12-13 17:20:00,6152,alarm_high_temp,motor 95.7 C
+2026-12-13 17:30:00,6153,alarm_high_temp,motor 96.1 C
+2026-12-13 17:30:00,6153,failure,unplanned stop
+2026-12-13 17:40:00,6154,alarm_high_temp,motor 95.3 C
+2026-12-13 17:50:00,6155,alarm_high_temp,motor 94.2 C
+2026-12-13 18:00:00,6156,alarm_high_temp,motor 93.9 C
+2026-12-13 18:10:00,6157,alarm_high_temp,motor 95.1 C
+2026-12-13 18:20:00,6158,alarm_high_temp,motor 95.7 C
+2026-12-13 18:30:00,6159,alarm_high_temp,motor 94.7 C
+2026-12-13 18:40:00,6160,alarm_high_temp,motor 95.0 C
+2026-12-13 18:50:00,6161,alarm_high_temp,motor 93.9 C
+2026-12-13 19:00:00,6162,alarm_high_temp,motor 93.1 C
+2026-12-13 19:10:00,6163,alarm_high_temp,motor 92.3 C
+2026-12-13 19:20:00,6164,alarm_high_temp,motor 92.3 C
+2026-12-13 20:10:00,6169,alarm_high_temp,motor 92.2 C
+2026-12-13 20:20:00,6170,alarm_high_temp,motor 93.2 C
+2026-12-13 20:30:00,6171,alarm_high_temp,motor 92.2 C
+2026-12-14 07:30:00,6237,alarm_high_temp,motor 93.9 C
+2026-12-14 07:40:00,6238,alarm_high_temp,motor 93.5 C
+2026-12-14 07:50:00,6239,alarm_high_temp,motor 93.1 C
+2026-12-14 08:00:00,6240,alarm_high_temp,motor 92.7 C
+2026-12-14 08:10:00,6241,alarm_high_temp,motor 94.1 C
+2026-12-14 08:20:00,6242,alarm_high_temp,motor 95.2 C
+2026-12-14 08:30:00,6243,alarm_high_temp,motor 94.1 C
+2026-12-14 08:40:00,6244,alarm_high_temp,motor 93.1 C
+2026-12-14 08:50:00,6245,alarm_high_temp,motor 93.2 C
+2026-12-14 09:00:00,6246,alarm_high_temp,motor 93.4 C
+2026-12-14 09:10:00,6247,alarm_high_temp,motor 94.4 C
+2026-12-14 09:20:00,6248,alarm_high_temp,motor 94.4 C
+2026-12-14 09:30:00,6249,alarm_high_temp,motor 94.8 C
+2026-12-14 09:30:00,6249,failure,unplanned stop
+2026-12-14 09:40:00,6250,alarm_high_temp,motor 95.3 C
+2026-12-14 09:50:00,6251,alarm_high_temp,motor 93.9 C
+2026-12-14 10:00:00,6252,alarm_high_temp,motor 95.3 C
+2026-12-14 10:10:00,6253,alarm_high_temp,motor 95.2 C
+2026-12-14 10:20:00,6254,alarm_high_temp,motor 95.2 C
+2026-12-14 10:30:00,6255,alarm_high_temp,motor 94.4 C
+2026-12-14 10:40:00,6256,alarm_high_temp,motor 96.1 C
+2026-12-14 10:50:00,6257,alarm_high_temp,motor 95.2 C
+2026-12-14 11:00:00,6258,alarm_high_temp,motor 96.6 C
+2026-12-14 11:10:00,6259,alarm_high_temp,motor 96.3 C
+2026-12-14 11:20:00,6260,alarm_high_temp,motor 98.2 C
+2026-12-14 11:30:00,6261,alarm_high_temp,motor 98.2 C
+2026-12-14 11:40:00,6262,alarm_high_temp,motor 97.3 C
+2026-12-14 11:50:00,6263,alarm_high_temp,motor 97.3 C
+2026-12-14 12:00:00,6264,alarm_high_temp,motor 98.3 C
+2026-12-14 12:00:00,6264,failure,unplanned stop
+2026-12-14 12:10:00,6265,alarm_high_temp,motor 98.5 C
+2026-12-14 12:20:00,6266,alarm_high_temp,motor 97.0 C
+2026-12-14 12:30:00,6267,alarm_high_temp,motor 97.5 C
+2026-12-14 12:40:00,6268,alarm_high_temp,motor 97.9 C
+2026-12-14 12:50:00,6269,alarm_high_temp,motor 98.4 C
+2026-12-14 13:00:00,6270,alarm_high_temp,motor 98.2 C
+2026-12-14 13:10:00,6271,alarm_high_temp,motor 99.3 C
+2026-12-14 13:20:00,6272,alarm_high_temp,motor 100.2 C
+2026-12-14 13:30:00,6273,alarm_high_temp,motor 99.2 C
+2026-12-14 13:40:00,6274,alarm_high_temp,motor 99.7 C
+2026-12-14 13:50:00,6275,alarm_high_temp,motor 99.4 C
+2026-12-14 14:00:00,6276,alarm_high_temp,motor 100.8 C
+2026-12-14 14:10:00,6277,alarm_high_temp,motor 101.9 C
+2026-12-14 14:20:00,6278,alarm_high_temp,motor 100.9 C
+2026-12-14 14:30:00,6279,alarm_high_temp,motor 101.6 C
+2026-12-14 14:40:00,6280,alarm_high_temp,motor 101.9 C
+2026-12-14 14:40:00,6280,failure,unplanned stop
+2026-12-14 14:50:00,6281,alarm_high_temp,motor 100.8 C
+2026-12-14 14:50:00,6281,failure,unplanned stop
+2026-12-14 15:00:00,6282,alarm_high_temp,motor 100.7 C
+2026-12-14 15:10:00,6283,alarm_high_temp,motor 102.3 C
+2026-12-14 15:20:00,6284,alarm_high_temp,motor 101.8 C
+2026-12-14 15:20:00,6284,failure,unplanned stop
+2026-12-14 15:30:00,6285,alarm_high_temp,motor 101.6 C
+2026-12-14 15:40:00,6286,alarm_high_temp,motor 102.2 C
+2026-12-14 15:50:00,6287,alarm_high_temp,motor 102.8 C
+2026-12-14 16:00:00,6288,alarm_high_temp,motor 102.4 C
+2026-12-14 16:00:00,6288,failure,unplanned stop
+2026-12-14 16:10:00,6289,alarm_high_temp,motor 102.6 C
+2026-12-14 16:20:00,6290,alarm_high_temp,motor 101.0 C
+2026-12-14 16:30:00,6291,alarm_high_temp,motor 99.6 C
+2026-12-14 16:40:00,6292,alarm_high_temp,motor 98.3 C
+2026-12-14 16:50:00,6293,alarm_high_temp,motor 97.4 C
+2026-12-14 17:00:00,6294,alarm_high_temp,motor 97.4 C
+2026-12-14 17:10:00,6295,alarm_high_temp,motor 96.6 C
+2026-12-14 17:20:00,6296,alarm_high_temp,motor 96.1 C
+2026-12-14 17:30:00,6297,alarm_high_temp,motor 95.3 C
+2026-12-14 17:40:00,6298,alarm_high_temp,motor 94.1 C
+2026-12-14 17:50:00,6299,alarm_high_temp,motor 92.9 C
+2026-12-14 18:00:00,6300,alarm_high_temp,motor 92.7 C
+2026-12-14 18:10:00,6301,alarm_high_temp,motor 93.3 C
+2026-12-14 18:20:00,6302,alarm_high_temp,motor 93.2 C
+2026-12-14 18:30:00,6303,alarm_high_temp,motor 94.9 C
+2026-12-14 18:40:00,6304,alarm_high_temp,motor 94.2 C
+2026-12-14 18:50:00,6305,alarm_high_temp,motor 93.1 C
+2026-12-14 19:00:00,6306,alarm_high_temp,motor 92.3 C
+2026-12-14 19:20:00,6308,alarm_high_temp,motor 92.1 C
+2026-12-14 19:30:00,6309,alarm_high_temp,motor 93.1 C
+2026-12-14 19:40:00,6310,alarm_high_temp,motor 93.3 C
+2026-12-14 19:50:00,6311,alarm_high_temp,motor 92.6 C
+2026-12-14 19:50:00,6311,failure,unplanned stop
+2026-12-14 20:40:00,6316,alarm_high_temp,motor 92.6 C
+2026-12-15 07:30:00,6381,failure,unplanned stop
+2026-12-15 08:00:00,6384,alarm_high_temp,motor 92.7 C
+2026-12-15 08:10:00,6385,alarm_high_temp,motor 93.9 C
+2026-12-15 08:20:00,6386,alarm_high_temp,motor 94.9 C
+2026-12-15 08:30:00,6387,alarm_high_temp,motor 96.5 C
+2026-12-15 08:30:00,6387,failure,unplanned stop
+2026-12-15 08:40:00,6388,alarm_high_temp,motor 98.0 C
+2026-12-15 08:50:00,6389,alarm_high_temp,motor 97.9 C
+2026-12-15 09:00:00,6390,alarm_high_temp,motor 96.8 C
+2026-12-15 09:10:00,6391,alarm_high_temp,motor 96.7 C
+2026-12-15 09:20:00,6392,alarm_high_temp,motor 97.6 C
+2026-12-15 09:30:00,6393,alarm_high_temp,motor 98.1 C
+2026-12-15 09:40:00,6394,alarm_high_temp,motor 96.6 C
+2026-12-15 09:50:00,6395,alarm_high_temp,motor 97.1 C
+2026-12-15 10:00:00,6396,alarm_high_temp,motor 97.3 C
+2026-12-15 10:10:00,6397,alarm_high_temp,motor 96.5 C
+2026-12-15 10:20:00,6398,alarm_high_temp,motor 97.2 C
+2026-12-15 10:30:00,6399,alarm_high_temp,motor 97.8 C
+2026-12-15 10:40:00,6400,alarm_high_temp,motor 98.1 C
+2026-12-15 10:50:00,6401,alarm_high_temp,motor 98.1 C
+2026-12-15 11:00:00,6402,alarm_high_temp,motor 99.3 C
+2026-12-15 11:10:00,6403,alarm_high_temp,motor 98.6 C
+2026-12-15 11:10:00,6403,failure,unplanned stop
+2026-12-15 11:20:00,6404,alarm_high_temp,motor 99.1 C
+2026-12-15 11:30:00,6405,alarm_high_temp,motor 99.0 C
+2026-12-15 11:40:00,6406,alarm_high_temp,motor 99.3 C
+2026-12-15 11:50:00,6407,alarm_high_temp,motor 98.7 C
+2026-12-15 12:00:00,6408,alarm_high_temp,motor 98.4 C
+2026-12-15 12:10:00,6409,alarm_high_temp,motor 98.1 C
+2026-12-15 12:20:00,6410,alarm_high_temp,motor 99.6 C
+2026-12-15 12:20:00,6410,failure,unplanned stop
+2026-12-15 12:30:00,6411,alarm_high_temp,motor 101.4 C
+2026-12-15 12:40:00,6412,alarm_high_temp,motor 100.8 C
+2026-12-15 12:50:00,6413,alarm_high_temp,motor 101.5 C
+2026-12-15 13:00:00,6414,alarm_high_temp,motor 101.2 C
+2026-12-15 13:10:00,6415,alarm_high_temp,motor 100.8 C
+2026-12-15 13:20:00,6416,alarm_high_temp,motor 101.4 C
+2026-12-15 13:30:00,6417,alarm_high_temp,motor 101.4 C
+2026-12-15 13:40:00,6418,alarm_high_temp,motor 102.1 C
+2026-12-15 13:50:00,6419,alarm_high_temp,motor 101.5 C
+2026-12-15 13:50:00,6419,failure,unplanned stop
+2026-12-15 14:00:00,6420,alarm_high_temp,motor 98.9 C
+2026-12-15 14:10:00,6421,alarm_high_temp,motor 101.4 C
+2026-12-15 14:20:00,6422,alarm_high_temp,motor 102.4 C
+2026-12-15 14:30:00,6423,alarm_high_temp,motor 101.6 C
+2026-12-15 14:40:00,6424,alarm_high_temp,motor 100.7 C
+2026-12-15 14:50:00,6425,alarm_high_temp,motor 101.0 C
+2026-12-15 15:00:00,6426,alarm_high_temp,motor 101.6 C
+2026-12-15 15:00:00,6426,failure,unplanned stop
+2026-12-15 15:10:00,6427,alarm_high_temp,motor 101.8 C
+2026-12-15 15:20:00,6428,alarm_high_temp,motor 102.3 C
+2026-12-15 15:30:00,6429,alarm_high_temp,motor 102.4 C
+2026-12-15 15:40:00,6430,alarm_high_temp,motor 102.7 C
+2026-12-15 15:50:00,6431,alarm_high_temp,motor 101.2 C
+2026-12-15 16:00:00,6432,alarm_high_temp,motor 101.6 C
+2026-12-15 16:10:00,6433,alarm_high_temp,motor 100.7 C
+2026-12-15 16:20:00,6434,alarm_high_temp,motor 99.7 C
+2026-12-15 16:30:00,6435,alarm_high_temp,motor 98.3 C
+2026-12-15 16:40:00,6436,alarm_high_temp,motor 97.1 C
+2026-12-15 16:50:00,6437,alarm_high_temp,motor 96.9 C
+2026-12-15 17:00:00,6438,alarm_high_temp,motor 96.7 C
+2026-12-15 17:10:00,6439,alarm_high_temp,motor 96.1 C
+2026-12-15 17:20:00,6440,alarm_high_temp,motor 94.1 C
+2026-12-15 17:30:00,6441,alarm_high_temp,motor 94.2 C
+2026-12-15 17:40:00,6442,alarm_high_temp,motor 93.3 C
+2026-12-15 17:50:00,6443,alarm_high_temp,motor 92.1 C
+2026-12-15 18:00:00,6444,alarm_high_temp,motor 93.1 C
+2026-12-15 18:10:00,6445,alarm_high_temp,motor 93.6 C
+2026-12-15 18:20:00,6446,alarm_high_temp,motor 92.3 C
+2026-12-15 18:40:00,6448,alarm_high_temp,motor 92.4 C
+2026-12-15 18:50:00,6449,alarm_high_temp,motor 93.0 C
+2026-12-15 19:00:00,6450,alarm_high_temp,motor 93.5 C
+2026-12-15 19:10:00,6451,alarm_high_temp,motor 94.3 C
+2026-12-15 19:20:00,6452,alarm_high_temp,motor 92.7 C
+2026-12-15 19:30:00,6453,alarm_high_temp,motor 92.4 C
+2026-12-15 19:40:00,6454,alarm_high_temp,motor 92.2 C
+2026-12-15 21:50:00,6467,failure,unplanned stop
