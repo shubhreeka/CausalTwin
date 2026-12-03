@@ -24,22 +24,27 @@ import pandas as pd
 OUTCOME = "failure_risk"
 
 
-def prepare(df: pd.DataFrame, variables: list[str] | None = None) -> pd.DataFrame:
-    """Keep the numeric variables and put the failure risk on the log-odds scale.
+def is_probability(series: pd.Series) -> bool:
+    return bool(series.min() >= 0 and series.max() <= 1)
 
-    The risk is a logistic (S-shaped) function of its causes; on the log-odds scale it becomes a
+
+def prepare(df: pd.DataFrame, variables: list[str] | None = None, outcome: str = OUTCOME) -> pd.DataFrame:
+    """Keep the numeric variables; if the outcome is a probability, put it on the log-odds scale.
+
+    A risk is usually a logistic (S-shaped) function of its causes; on the log-odds scale it becomes a
     straight-line relation, which is what the partial-correlation test expects.
+    Works for any table of numeric time series (one row per time step).
     """
-    variables = variables or [c for c in df.columns if c != "timestamp"]
+    variables = variables or [c for c in df.columns if pd.api.types.is_numeric_dtype(df[c])]
     X = df[variables].astype(float).copy()
-    if OUTCOME in X:
-        r = X[OUTCOME].clip(1e-9, 1 - 1e-9)
-        X[OUTCOME] = np.log(r / (1 - r))
-    return X.iloc[1:].reset_index(drop=True)  # first row is the hand-set initial state
+    if outcome in X and is_probability(X[outcome]):
+        r = X[outcome].clip(1e-9, 1 - 1e-9)
+        X[outcome] = np.log(r / (1 - r))
+    return X.iloc[1:].reset_index(drop=True)  # first row is often a hand-set initial state
 
 
 def discover_pcmci(df: pd.DataFrame, tau_max: int = 2, alpha: float = 0.01,
-                   variables: list[str] | None = None) -> list[dict]:
+                   variables: list[str] | None = None, outcome: str = OUTCOME) -> list[dict]:
     """Run PCMCI+ and return the discovered links.
 
     Each link: {cause, effect, lag, directed, strength, p_value}
@@ -51,7 +56,7 @@ def discover_pcmci(df: pd.DataFrame, tau_max: int = 2, alpha: float = 0.01,
     from tigramite.independence_tests.parcorr import ParCorr
     from tigramite.pcmci import PCMCI
 
-    X = prepare(df, variables)
+    X = prepare(df, variables, outcome)
     names = list(X.columns)
     pcmci = PCMCI(dataframe=pp.DataFrame(X.values, var_names=names), cond_ind_test=ParCorr(), verbosity=0)
     res = pcmci.run_pcmciplus(tau_min=0, tau_max=tau_max, pc_alpha=alpha)
@@ -75,13 +80,13 @@ def discover_pcmci(df: pd.DataFrame, tau_max: int = 2, alpha: float = 0.01,
 
 
 def discover_correlation(df: pd.DataFrame, tau_max: int = 2, threshold: float = 0.3,
-                         variables: list[str] | None = None) -> list[dict]:
+                         variables: list[str] | None = None, outcome: str = OUTCOME) -> list[dict]:
     """Correlation baseline: link A -> B if corr(A[t - lag], B[t]) exceeds the threshold.
 
     Earlier-in-time variables are taken as the cause (lag >= 1). Same-step correlations have no
     direction (directed = False). For each pair only the strongest lag is kept.
     """
-    X = prepare(df, variables)
+    X = prepare(df, variables, outcome)
     names = list(X.columns)
     n = len(X)
     best: dict[tuple, dict] = {}

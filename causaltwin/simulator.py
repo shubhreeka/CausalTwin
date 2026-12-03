@@ -121,9 +121,20 @@ def simulate(n_steps: int = 4320, seed: int = 0, params: MachineParams | None = 
     pump_gain = p.pump_to_flow
     pump_target = 70.0
 
+    # For an intervened variable we also track its NATURAL path (what it would have been without the
+    # intervention), so that "pump x 1.1" means 10 % above its natural value at every step, instead of
+    # compounding (10 % on top of 10 % on top of ...).
+    natural = {k: X[k].copy() for k in do}
+
+    def own(name, t):
+        """A variable's own previous value, on its natural path if it is being intervened on."""
+        return natural[name][t - 1] if name in natural else X[name][t - 1]
+
     def intervene(name, t, value):
-        if name in do and t >= do_from:
-            return _apply(value, do[name])
+        if name in natural:
+            natural[name][t] = value
+            if t >= do_from:
+                return _apply(value, do[name])
         return value
 
     for t in range(1, n):
@@ -137,33 +148,33 @@ def simulate(n_steps: int = 4320, seed: int = 0, params: MachineParams | None = 
         weather = 2.5 * np.sin(2 * np.pi * day / 9.0)
         a_nat = 25 + 6 * np.sin(2 * np.pi * (hour - 9) / 24) + weather
         X["ambient_temp"][t] = intervene("ambient_temp", t,
-                                         0.8 * X["ambient_temp"][t - 1] + 0.2 * a_nat + rng.normal(0, 0.4))
+                                         0.8 * own("ambient_temp", t) + 0.2 * a_nat + rng.normal(0, 0.4))
         # 2. humidity: caused ONLY by ambient temperature (the decoy)
         h_nat = 40 + p.ambient_to_humidity * (X["ambient_temp"][t] - 25)
-        X["humidity"][t] = intervene("humidity", t, 0.6 * X["humidity"][t - 1] + 0.4 * h_nat + rng.normal(0, 1.0))
+        X["humidity"][t] = intervene("humidity", t, 0.6 * own("humidity", t) + 0.4 * h_nat + rng.normal(0, 1.0))
         # 3. load: shift schedule (night 55 %, day 85 %, evening 70 %) set by production planning
         shift = 55.0 if hour < 6 else (85.0 if hour < 16 else 70.0)
-        l_nat = 0.7 * X["load"][t - 1] + 0.3 * shift + rng.normal(0, 2.0)
+        l_nat = 0.7 * own("load", t) + 0.3 * shift + rng.normal(0, 2.0)
         X["load"][t] = np.clip(intervene("load", t, l_nat), 0, 100)
         # 4. pump speed: operators occasionally change the set-point
         if rng.random() < 0.02:
             pump_target = float(rng.uniform(55, 90))
-        p_nat = 0.8 * X["pump_speed"][t - 1] + 0.2 * pump_target + rng.normal(0, 1.5)
+        p_nat = 0.8 * own("pump_speed", t) + 0.2 * pump_target + rng.normal(0, 1.5)
         X["pump_speed"][t] = np.clip(intervene("pump_speed", t, p_nat), 0, 100)
         # 5. coolant flow follows pump speed with a 10-minute delay
-        f_nat = 0.5 * X["coolant_flow"][t - 1] + 0.5 * (pump_gain * X["pump_speed"][t - 1]) + rng.normal(0, 0.8)
+        f_nat = 0.5 * own("coolant_flow", t) + 0.5 * (pump_gain * X["pump_speed"][t - 1]) + rng.normal(0, 0.8)
         X["coolant_flow"][t] = intervene("coolant_flow", t, f_nat)
         # 6. pressure: harmless side effect of the pump
         X["pressure"][t] = intervene("pressure", t, 0.5 + p.pump_to_pressure * X["pump_speed"][t] + rng.normal(0, 0.08))
         # 7. motor temperature: heated by load and ambient, cooled by coolant flow
         m_eq = (48 + p.load_to_motor * X["load"][t - 1] + p.ambient_to_motor * (X["ambient_temp"][t] - 25)
                 + p.flow_to_motor * (X["coolant_flow"][t - 1] - 35))
-        X["motor_temp"][t] = intervene("motor_temp", t, 0.6 * X["motor_temp"][t - 1] + 0.4 * m_eq + rng.normal(0, 0.7))
+        X["motor_temp"][t] = intervene("motor_temp", t, 0.6 * own("motor_temp", t) + 0.4 * m_eq + rng.normal(0, 0.7))
         # 8. vibration: from load and bearing wear
         v_eq = 1.0 + p.load_to_vibration * X["load"][t - 1] + p.wear_to_vibration * X["bearing_wear"][t - 1]
-        X["vibration"][t] = intervene("vibration", t, 0.5 * X["vibration"][t - 1] + 0.5 * v_eq + rng.normal(0, 0.2))
+        X["vibration"][t] = intervene("vibration", t, 0.5 * own("vibration", t) + 0.5 * v_eq + rng.normal(0, 0.2))
         # 9. bearing wear accumulates with vibration; maintenance resets it
-        w = X["bearing_wear"][t - 1] + p.vibration_to_wear * X["vibration"][t - 1] + abs(rng.normal(0, 0.0005))
+        w = own("bearing_wear", t) + p.vibration_to_wear * X["vibration"][t - 1] + abs(rng.normal(0, 0.0005))
         if maint_every and t % maint_every == 0:
             w = 0.15
             events.append((t, "maintenance", "scheduled bearing replacement"))

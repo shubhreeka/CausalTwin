@@ -1,0 +1,79 @@
+{
+  "what_if": [
+    {
+      "intervention": "humidity −10 %",
+      "ground_truth": 0.0,
+      "causaltwin": 0.0,
+      "standard_ml": -1.5349645128392288e-12,
+      "correlation": -61.873092598732114
+    },
+    {
+      "intervention": "load −5 %",
+      "ground_truth": -38.062061135530094,
+      "causaltwin": -37.223668495468566,
+      "standard_ml": -6.518342451783026e-13,
+      "correlation": -45.7286172243269
+    },
+    {
+      "intervention": "load −10 %",
+      "ground_truth": -61.790344956966024,
+      "causaltwin": -60.66500923869104,
+      "standard_ml": -1.2826415792218214e-12,
+      "correlation": -70.5840885864341
+    },
+    {
+      "intervention": "pump +10 %",
+      "ground_truth": -30.14600157883546,
+      "causaltwin": -29.717609843753653,
+      "standard_ml": -1.892422002130556e-13,
+      "correlation": -28.09825522585045
+    },
+    {
+      "intervention": "pump +20 %",
+      "ground_truth": -50.63136777580179,
+      "causaltwin": -50.57341139379776,
+      "standard_ml": -4.205382226956791e-13,
+      "correlation": -48.21490613159838
+    }
+  ],
+  "mae_pct_points": {
+    "causaltwin": 0.4900152950844692,
+    "standard_ml": 36.125955089426476,
+    "correlation": 16.55952006283708
+  },
+  "recommendation": {
+    "rejected": {
+      "humidity": "no causal path to failure risk"
+    },
+    "options": [
+      {
+        "changes_pct": {
+          "load": -7.5
+        },
+        "cost": 7.5,
+        "risk_change_pct": -50.30208569334727,
+        "ground_truth_pct": -51.33474320938755,
+        "explanation": "Recommendation: lower load by 7.5 %. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.43 °C, vibration -0.19 mm/s. Failure risk falls from 0.77 % to 0.38 % per 10-minute step (-50 %)."
+      },
+      {
+        "changes_pct": {
+          "pump_speed": 2.0,
+          "load": -6.8
+        },
+        "cost": 8.8,
+        "risk_change_pct": -50.581349033375034,
+        "ground_truth_pct": -51.5841095277514,
+        "explanation": "Recommendation: raise pump speed by 2.0 % and lower load by 6.8 %. It works through pump_speed → coolant_flow → motor_temp → failure_risk. It works through load → vibration → failure_risk and load → motor_temp → failure_risk. Expected side effects: motor temp -2.59 °C, coolant flow +0.69 L/min, vibration -0.17 mm/s, pressure +0.06 bar. Failure risk falls from 0.77 % to 0.38 % per 10-minute step (-51 %)."
+      },
+      {
+        "changes_pct": {
+          "pump_speed": 19.7
+        },
+        "cost": 19.7,
+        "risk_change_pct": -50.05025566959284,
+        "ground_truth_pct": -50.136649205458006,
+        "explanation": "Recommendation: raise pump speed by 19.7 %. It works through pump_speed → coolant_flow → motor_temp → failure_risk. Expected side effects: coolant flow +6.78 L/min, motor temp -3.73 °C, pressure +0.54 bar. Failure risk falls from 0.77 % to 0.39 % per 10-minute step (-50 %)."
+      }
+    ]
+  }
+}

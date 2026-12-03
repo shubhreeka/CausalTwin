@@ -1,0 +1,66 @@
+{
+  "discovery": {
+    "pcmci": {
+      "n_found": 12,
+      "correct": 11,
+      "n_true": 11,
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "f1": 0.9565217391304348,
+      "false_links": [
+        "field_of_view - render_load"
+      ]
+    },
+    "correlation": {
+      "n_found": 38,
+      "correct": 11,
+      "n_true": 11,
+      "precision": 0.2894736842105263,
+      "recall": 1.0,
+      "f1": 0.4489795918367347
+    }
+  },
+  "what_if": [
+    {
+      "setting": "field_of_view −10 %",
+      "correlation_with_risk": 0.33657559830108624,
+      "ground_truth": -24.753979212640736,
+      "causaltwin": -25.085299878001162,
+      "standard_ml": -0.6026677773743779,
+      "correlation_estimate": -33.16050080798664
+    },
+    {
+      "setting": "locomotion_speed −10 %",
+      "correlation_with_risk": 0.45853651330111944,
+      "ground_truth": -20.17181752818265,
+      "causaltwin": -16.513998821961483,
+      "standard_ml": 0.3441116301625813,
+      "correlation_estimate": -17.646960512788194
+    },
+    {
+      "setting": "graphics_quality −10 %",
+      "correlation_with_risk": 0.15900250333368107,
+      "ground_truth": -10.419051161475542,
+      "causaltwin": -11.017015577080842,
+      "standard_ml": 0.21055720837567984,
+      "correlation_estimate": -8.467545954215108
+    },
+    {
+      "setting": "headset_temp −10 %",
+      "correlation_with_risk": 0.3736279466556075,
+      "ground_truth": 0.0,
+      "causaltwin": 0.0,
+      "standard_ml": 1.3470295451587107,
+      "correlation_estimate": -73.91251002930034
+    }
+  ],
+  "best_fix": {
+    "field_of_view": -17.8,
+    "predicted_pct": -40.305617825239544,
+    "ground_truth_pct": -39.872067453601225,
+    "explanation": "Recommendation: lower field of view by 17.8 %. It works through field_of_view → vection → discomfort → sickness_risk and field_of_view → render_load → frame_rate → latency → discomfort → sickness_risk. Expected side effects: vection -0.61 index, discomfort -0.55 score. Sickness risk falls from 1.66 % to 0.99 % per minute (-40 %)."
+  },
+  "rejected": {
+    "headset_temp": "no causal path to sickness risk"
+  }
+}
