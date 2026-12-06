@@ -169,6 +169,21 @@ yet it is the strongest lever.
 | "Narrow field of view by 10 %" | −33 % | **−25 %** (truth: −25 %) |
 | Smallest fix for −40 % sickness | – | **Narrow field of view by 17.8 %** (truth: −40 %); headset temperature rejected |
 
+## The answer first: one-screen diagnosis
+
+The dashboard opens on a diagnosis, before any chart. Pick a twin at the top of the page (VR headset comfort or
+factory motor, or upload your own CSV), and CausalTwin answers three questions straight from the learned causal map:
+
+| | VR headset comfort | Factory motor |
+|---|---|---|
+| **What really drives it** | sickness risk ← discomfort; the settings that reach it: field of view, locomotion speed, graphics quality | failure risk ← vibration, motor temp; the settings that reach it: pump speed, load |
+| **Red herring** | headset temperature: correlation +0.37 with sickness risk, but no causal path | cabinet humidity: correlation +0.55 with failure risk (3rd strongest of 9), but no causal path |
+| **Smallest fix for a 40 % cut** | field of view −17.6 % (1.67 % → 1.00 %) | load −5.6 % (0.77 % → 0.46 %) |
+
+The red herring is the variable most correlated with the outcome that has *no* directed path to it in the learned
+map: exactly what a correlation dashboard would blame, and exactly what would not help. The default results are
+computed once (`scripts/06_precompute.py`) so the hosted app opens instantly; any other setting is computed live.
+
 ## Data: where it comes from, and using your own
 
 | Dataset | File | Rows | Source |
@@ -192,7 +207,7 @@ scores are not available, which is why the demos use simulators.)
 - [x] **Day 2:** causal discovery (PCMCI+) vs correlation baseline, scored against the true graph
 - [x] **Day 3:** causal model, what-if simulator, minimal-intervention recommender, first dashboard
 - [x] **Day 4:** time-of-day context and two-stage discovery (F1 1.00), link confidence, dynamic graph under a coolant leak, change monitor in the dashboard
-- [ ] **Day 5:** interactive dashboard and live deployment
+- [x] **Day 5:** one-screen diagnosis (real causes, red herring, smallest fix), twin switch with VR first, saved default results for an instant first screen, pinned requirements for deployment
 - [ ] **Day 6:** documentation and demo video
 
 ## Project structure
@@ -205,12 +220,16 @@ causaltwin/model.py          causal model fitted on the learned graph, counterfa
 causaltwin/recommend.py      smallest-intervention search and plain-English explanations
 causaltwin/vr_simulator.py   second system: VR comfort twin (cybersickness)
 causaltwin/systems.py        registry of demo systems used by the dashboard
+causaltwin/diagnose.py       one-screen diagnosis: direct causes, red herring, smallest fix
+causaltwin/precomputed.py    saved default results so the hosted dashboard opens instantly
+precomputed/                 those saved results (regenerate with scripts/06_precompute.py)
 app.py                       Streamlit dashboard
 scripts/01_correlation_trap.py   Day-1 experiment (figure + JSON in docs/)
 scripts/02_discovery.py      Day-2 experiment (figure + JSON in docs/)
 scripts/03_what_if.py        Day-3 experiment (figure + JSON in docs/)
 scripts/04_vr_twin.py        VR comfort twin experiment (data, figure + JSON)
 scripts/05_confidence_and_change.py   Day-4 experiment: link confidence and the coolant-leak monitor
+scripts/06_precompute.py     saves the dashboard's default causal maps and diagnoses
 tests/                       automated checks (python -m pytest)
 data/                        generated sensor and event data
 ```
@@ -226,6 +245,7 @@ python scripts/02_discovery.py
 python scripts/03_what_if.py
 python scripts/04_vr_twin.py
 python scripts/05_confidence_and_change.py   # about 2 minutes
+python scripts/06_precompute.py
 python -m pytest
 streamlit run app.py              # opens the dashboard in the browser
 ```

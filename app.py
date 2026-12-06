@@ -4,6 +4,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from causaltwin import precomputed
+from causaltwin.diagnose import diagnose
 from causaltwin.discovery import discover_correlation, discover_pcmci, is_probability, link_stability, score
 from causaltwin.dynamic import detect_changes, rolling_effects
 from causaltwin.model import CausalModel, correlation_what_if, ml_what_if
@@ -12,6 +14,9 @@ from causaltwin.systems import SYSTEMS
 
 GREEN, RED, GREY = "#2d8a5f", "#d0453f", "#8a8f99"
 UPLOAD = "Upload your own data (CSV)"
+TWINS = {"🥽 VR headset comfort": "VR comfort (simulated)",     # shown as big buttons at the top, VR first
+         "🏭 Factory motor": "Factory motor (simulated)",
+         "📁 Your own data (CSV)": UPLOAD}
 N_RUNS = 12   # re-runs for link confidence (the README figure uses 30; fewer keeps the hosted app quick)
 
 st.set_page_config(page_title="CausalTwin", page_icon="🔗", layout="wide")
@@ -52,6 +57,11 @@ def fit_model(_df, key, _links, tau_max, outcome):
     return CausalModel(_df, _links, tau_max=tau_max, outcome=outcome)
 
 
+@st.cache_data(show_spinner=False)
+def diagnosis_live(_model, _df, key, variables: tuple, levers: tuple):
+    return diagnose(_model, _df, list(variables), list(levers))
+
+
 def pretty(v: str) -> str:
     return v.replace("_", " ").capitalize()
 
@@ -87,10 +97,13 @@ def graph_dot(links, labels, outcome, truth=None, confidence=None):
     return "\n".join(lines)
 
 
-# ---------------- sidebar: choose the system ----------------
+# ---------------- header: choose the twin ----------------
+st.markdown("### 🔗 CausalTwin · AI that finds *why* something goes wrong, and the smallest fix")
+pick = st.segmented_control("Choose a digital twin", list(TWINS), default=list(TWINS)[0], key="twin",
+                            label_visibility="collapsed")
+choice = TWINS[pick or list(TWINS)[0]]
 st.sidebar.title("🔗 CausalTwin")
-st.sidebar.caption("AI that finds *why* something goes wrong, and the smallest fix.")
-choice = st.sidebar.selectbox("System", list(SYSTEMS) + [UPLOAD])
+st.sidebar.caption("Settings for the twin chosen at the top of the page.")
 
 events = pd.DataFrame(columns=["timestamp", "step", "event", "detail"])
 if choice != UPLOAD:
@@ -119,8 +132,7 @@ else:
                        "Tip: download a demo dataset from the Data tab of a simulated system to try this.")
     file = st.sidebar.file_uploader("CSV file", type="csv")
     if file is None:
-        st.title("CausalTwin")
-        st.info("Upload a CSV in the sidebar to analyse your own system.")
+        st.info("Upload a CSV in the sidebar (open it with **»** at the top left) to analyse your own system.")
         st.stop()
     df = pd.read_csv(file)
     numeric = [c for c in df.columns if pd.api.types.is_numeric_dtype(df[c])]
@@ -141,14 +153,70 @@ with st.sidebar.expander("Discovery settings"):
     alpha = st.select_slider("Significance level α", [0.001, 0.005, 0.01, 0.05], 0.01)
     tau_max = st.slider("Longest delay considered (steps)", 1, 4, 2)
 
-with st.spinner("Learning the cause-and-effect map from the data (PCMCI+)…"):
-    links = learn_graph(df, alpha, tau_max, outcome)
+# default settings: load the saved result (see causaltwin/precomputed.py), so the first screen is instant
+saved = (precomputed.load(choice, amount, seed, alpha, tau_max)
+         if choice != UPLOAD and change_at is None else None)
+if saved:
+    links = saved["links"]
+else:
+    with st.spinner("Learning the cause-and-effect map from the data (PCMCI+)…"):
+        links = learn_graph(df, alpha, tau_max, outcome)
 model = fit_model(df, (data_key, alpha, tau_max), links, tau_max, outcome)
 prob = is_probability(df[outcome])
 fmt = (lambda x: f"{100 * x:.2f} %") if prob else (lambda x: f"{x:.3g}")
 xaxis = df["timestamp"] if "timestamp" in df else pd.Series(np.arange(len(df)))
+if truth:
+    s_p, s_c = score(links, truth), score(discover_correlation(df, tau_max=tau_max, outcome=outcome), truth)
 
-st.title(f"CausalTwin: why does {outcome_label.lower()} rise, and what is the smallest fix?")
+
+def name(v):
+    return labels.get(v, pretty(v))
+
+
+# ---------------- the diagnosis: the answer first ----------------
+st.markdown(f"## Why does {outcome_label.lower()} rise, and what is the smallest fix?")
+if saved:
+    diag = saved["diagnosis"]
+else:
+    with st.spinner("Diagnosing: searching for the smallest fix through the causal model…"):
+        diag = diagnosis_live(model, df, (data_key, alpha, tau_max), tuple(labels), tuple(lever_desc))
+goal = round(100 * diag["goal"])
+with st.container(border=True):
+    st.markdown(f"#### 🩺 Diagnosis{' (whole history, change included: see tab 5 for before vs after)' if change_at is not None else ''}")
+    c1, c2, c3 = st.columns(3)
+    with c1:
+        st.markdown("**🎯 What really drives it**")
+        direct = [d["variable"] for d in diag["direct_causes"]]
+        st.markdown(f"{outcome_label} is caused directly by **{', '.join(name(v) for v in direct) or 'nothing found'}**.")
+        if diag["controllable"]:
+            st.markdown("Settings that can change it: " + ", ".join(f"**{name(v)}**" for v in diag["controllable"]))
+    with c2:
+        st.markdown("**🚫 Red herring**")
+        d = diag["decoy"]
+        if d:
+            st.markdown(f"**{name(d['variable'])}** rises and falls with {outcome_label.lower()} "
+                        f"(correlation {d['r']:+.2f}, #{d['rank']} of {d['n']} variables) but has **no causal "
+                        f"path** to it. A correlation dashboard would blame it; changing it does nothing.")
+        else:
+            st.markdown("No strongly correlated variable without a causal path: no obvious decoy here.")
+    with c3:
+        st.markdown(f"**✅ Smallest fix to cut {outcome_label.lower()} by {goal} %**")
+        f = diag["fix"]
+        if f:
+            st.markdown(" + ".join(f"**{name(v)} {p:+.1f} %**" for v, p in f["changes_pct"].items())
+                        + f": {fmt(f['risk_before'])} → {fmt(f['risk_after'])} ({f['risk_change_pct']:+.0f} %)")
+            path = next(iter(f["paths"].values()), [])
+            if path:
+                st.caption("Works through " + " → ".join(name(v) for v in path[0].split(" → ")))
+        elif not lever_desc:
+            st.markdown("Choose the settings you can control in the sidebar.")
+        else:
+            st.markdown(f"No change within ±30 % reaches a {goal} % cut. Try *4 · Smallest fix* with a smaller goal.")
+    if truth:
+        st.caption(f"Checked against the simulator's hidden true causal graph: CausalTwin's map scores "
+                   f"**F1 {s_p['f1']:.2f}**, a correlation map scores {s_c['f1']:.2f}. "
+                   "Explore the evidence in the tabs below.")
+
 tab_data, tab_graph, tab_whatif, tab_rec, tab_change = st.tabs(
     ["1 · Data", "2 · Causal map", "3 · What-if simulator", "4 · Smallest fix", "5 · Change monitor"])
 
@@ -213,7 +281,6 @@ with tab_graph:
     with right:
         if truth:
             st.subheader("How good is it?")
-            s_p, s_c = score(links, truth), score(discover_correlation(df, tau_max=tau_max, outcome=outcome), truth)
             st.dataframe(pd.DataFrame({
                 "Correlation map": [s_c["n_found"], s_c["n_found"] - s_c["correct"],
                                     f"{s_c['correct']}/{s_c['n_true']}", f"{s_c['f1']:.2f}"],

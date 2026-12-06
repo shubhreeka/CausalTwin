@@ -1,0 +1,219 @@
+{
+ "links": [
+  {
+   "cause": "scene_motion",
+   "effect": "scene_motion",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.6569665633798324,
+   "p_value": 0.0
+  },
+  {
+   "cause": "scene_motion",
+   "effect": "render_load",
+   "lag": 0,
+   "directed": true,
+   "strength": 0.45052706128172987,
+   "p_value": 1.0113546291391164e-196
+  },
+  {
+   "cause": "scene_motion",
+   "effect": "vection",
+   "lag": 0,
+   "directed": true,
+   "strength": 0.34922914787646064,
+   "p_value": 1.383488140053613e-113
+  },
+  {
+   "cause": "graphics_quality",
+   "effect": "graphics_quality",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.72838376402798,
+   "p_value": 0.0
+  },
+  {
+   "cause": "graphics_quality",
+   "effect": "render_load",
+   "lag": 0,
+   "directed": true,
+   "strength": 0.22958265728157817,
+   "p_value": 2.0323527209260236e-48
+  },
+  {
+   "cause": "render_load",
+   "effect": "render_load",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.4000300781770807,
+   "p_value": 1.1008519822715508e-151
+  },
+  {
+   "cause": "render_load",
+   "effect": "frame_rate",
+   "lag": 1,
+   "directed": true,
+   "strength": -0.4423749764710164,
+   "p_value": 5.7203044174099575e-189
+  },
+  {
+   "cause": "render_load",
+   "effect": "headset_temp",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.26490401337192315,
+   "p_value": 1.9415072594831493e-64
+  },
+  {
+   "cause": "frame_rate",
+   "effect": "frame_rate",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.3765782801841866,
+   "p_value": 2.4348500199869597e-133
+  },
+  {
+   "cause": "frame_rate",
+   "effect": "latency",
+   "lag": 0,
+   "directed": true,
+   "strength": -0.3708043553521811,
+   "p_value": 4.593245622900862e-129
+  },
+  {
+   "cause": "latency",
+   "effect": "latency",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.35126966372441093,
+   "p_value": 4.537447511868304e-115
+  },
+  {
+   "cause": "latency",
+   "effect": "discomfort",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.13476129114617236,
+   "p_value": 1.8040984130506455e-17
+  },
+  {
+   "cause": "headset_temp",
+   "effect": "headset_temp",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.626457833495216,
+   "p_value": 0.0
+  },
+  {
+   "cause": "locomotion_speed",
+   "effect": "locomotion_speed",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.7064202159891645,
+   "p_value": 0.0
+  },
+  {
+   "cause": "locomotion_speed",
+   "effect": "vection",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.2711152454211684,
+   "p_value": 1.6551779772474978e-67
+  },
+  {
+   "cause": "field_of_view",
+   "effect": "render_load",
+   "lag": 0,
+   "directed": true,
+   "strength": 0.04327711442426584,
+   "p_value": 0.006528320392135392
+  },
+  {
+   "cause": "field_of_view",
+   "effect": "field_of_view",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.7253502823548299,
+   "p_value": 0.0
+  },
+  {
+   "cause": "field_of_view",
+   "effect": "vection",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.10818223542988391,
+   "p_value": 9.351455086166548e-12
+  },
+  {
+   "cause": "vection",
+   "effect": "vection",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.40838141547011086,
+   "p_value": 1.5685733736797725e-158
+  },
+  {
+   "cause": "vection",
+   "effect": "discomfort",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.25644686303396935,
+   "p_value": 2.530726477729566e-60
+  },
+  {
+   "cause": "discomfort",
+   "effect": "discomfort",
+   "lag": 1,
+   "directed": true,
+   "strength": 0.6250185033876186,
+   "p_value": 0.0
+  },
+  {
+   "cause": "discomfort",
+   "effect": "sickness_risk",
+   "lag": 0,
+   "directed": true,
+   "strength": 0.32184378675101366,
+   "p_value": 6.696286915456131e-96
+  }
+ ],
+ "diagnosis": {
+  "goal": 0.4,
+  "direct_causes": [
+   {
+    "variable": "discomfort",
+    "strength": 0.32184378675101366,
+    "lag": 0
+   }
+  ],
+  "controllable": [
+   "field_of_view",
+   "locomotion_speed",
+   "graphics_quality"
+  ],
+  "decoy": {
+   "variable": "headset_temp",
+   "r": 0.3717766048026787,
+   "rank": 6,
+   "n": 10,
+   "is_lever": true
+  },
+  "fix": {
+   "changes_pct": {
+    "field_of_view": -17.6
+   },
+   "risk_before": 0.01666857205687666,
+   "risk_after": 0.00999208257755505,
+   "risk_change_pct": -40.05435772506504,
+   "paths": {
+    "field_of_view": [
+     "field_of_view → vection → discomfort → sickness_risk",
+     "field_of_view → render_load → frame_rate → latency → discomfort → sickness_risk"
+    ]
+   }
+  },
+  "rejected": {
+   "headset_temp": "no causal path to sickness risk"
+  }
+ }
+}
