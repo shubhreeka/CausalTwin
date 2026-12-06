@@ -41,6 +41,6 @@ def test_leak_is_detected_on_the_pump_link_only():
     df, _ = simulate(36 * D, seed=0, scenario=Scenario(leak_at=30 * D))
     reference = discover_pcmci(df.iloc[:29 * D])
     table = rolling_effects(df, reference, window=3 * D, step=D)
-    changes = detect_changes(table, min_change=0.3, relative=True)
+    changes = detect_changes(table, min_change=0.3, relative=True, min_snr=4)
     assert [c["link"] for c in changes] == ["pump_speed → coolant_flow"]
     assert changes[0]["relative_change"] < -0.5

@@ -91,7 +91,7 @@ print(f"One map for all {DAYS} days (healthy + leak mixed): F1 {mixed['f1']:.2f}
 what_ifs = {"pump +20 %": {"pump_speed": ("scale", 1.2)}, "load −10 %": {"load": ("scale", 0.9)}}
 R = rolling_effects(leak_df, reference, window=WINDOW * D, step=D // 2, what_if=what_ifs)
 R.to_csv(os.path.join(ROOT, "docs", "day4_rolling_effects.csv"))
-changes = detect_changes(R.drop(columns=list(what_ifs)), min_change=0.3, relative=True)
+changes = detect_changes(R.drop(columns=list(what_ifs)), min_change=0.3, relative=True, min_snr=4)
 print("\nLinks whose strength shifted by 30 % or more:")
 for c in changes:
     end_day = (c["change_window"] + WINDOW * D) / D

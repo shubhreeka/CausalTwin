@@ -391,7 +391,7 @@ with tab_change:
             reference, table = monitor(df, ref_units * unit_rows, win_units * unit_rows, max(unit_rows // 2, 1),
                                        alpha, tau_max, outcome, tuple(lever_desc))
         lever_cols = [f"{v} {sign}10 %" for v in lever_desc for sign in "+-"]
-        changes = detect_changes(table.drop(columns=lever_cols), min_change=0.3, relative=True)
+        changes = detect_changes(table.drop(columns=lever_cols), min_change=0.3, relative=True, min_snr=4)
         in_ref = table["window_end"] <= ref_units * unit_rows
         # show each lever moved 10 % in the direction that helped during the reference period
         helpful = {v: (f"{v} +10 %" if table.loc[in_ref, f"{v} +10 %"].mean() < table.loc[in_ref, f"{v} -10 %"].mean()

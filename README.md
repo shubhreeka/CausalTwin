@@ -115,6 +115,12 @@ The change is flagged in the first window that ends after the leak (day 30.5), a
 link is flagged. A single map learned on all 45 days mixes the two machines and misses the pump → coolant link
 completely (F1 0.86), which is why the monitor keeps a healthy reference map and tracks effect sizes over time.
 
+**No false alarms.** A link is flagged only if its strength moves by at least 30 % *and* the jump is at least
+4 times the link's normal window-to-window wobble. Weak links wobble a lot: on the healthy twins, without this
+check, noise alone produced "changes" of +93 % (factory) and −51 % (VR) with a signal-to-noise of only 1 to 3.2.
+The leak scores about 6. With the check, both healthy twins raise no alarm and the leak is still caught on day
+30.5 (tested in `tests/test_day5.py`).
+
 ## What-if simulator and smallest fix
 
 The learned graph becomes a **causal model**: one equation per variable, fitted using only the causes PCMCI+

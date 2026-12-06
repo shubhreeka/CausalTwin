@@ -91,13 +91,17 @@ def rolling_effects(df: pd.DataFrame, links: list[dict], window: int, step: int,
 
 
 def detect_changes(table: pd.DataFrame, min_change: float = 0.15, settle: int = 3,
-                   relative: bool = False) -> list[dict]:
+                   relative: bool = False, min_snr: float = 0.0) -> list[dict]:
     """Links whose strength shifted and stayed shifted.
 
     For every possible change point we compare the average strength in the windows before and after it
     (`settle` windows on each side at least) and keep the split with the largest jump. A link is reported
     if that jump is at least `min_change`: in the table's own units, or, with relative=True, as a fraction
     of the strength before (0.4 = the link lost or gained 40 % of its strength).
+
+    min_snr guards against false alarms from weak, noisy links: the jump must also be at least `min_snr` times
+    the link's normal window-to-window wobble (the standard deviation within the before and after periods).
+    On the healthy factory twin, noise-only "changes" score about 1 to 3.2 (healthy factory and VR twins); the coolant leak about 6.
     """
     out = []
     n = len(table)
@@ -115,10 +119,13 @@ def detect_changes(table: pd.DataFrame, min_change: float = 0.15, settle: int = 
         k, jump = best
         before = x[:k].mean()
         size = abs(jump) / abs(before) if relative and before else abs(jump)
-        if size >= min_change:
+        noise = float(np.sqrt((x[:k].var() + x[k:].var()) / 2))
+        snr = abs(jump) / noise if noise > 0 else float("inf")
+        if size >= min_change and snr >= min_snr:
             out.append({"link": link, "change_window": int(table.index[k]),
                         "before": float(before), "after": float(x[k:].mean()), "jump": float(jump),
-                        "relative_change": float(jump / before) if before else float("nan")})
+                        "relative_change": float(jump / before) if before else float("nan"),
+                        "signal_to_noise": snr})
     return sorted(out, key=lambda d: -abs(d["relative_change"] if relative else d["jump"]))
 
 
