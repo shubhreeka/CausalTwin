@@ -7,3 +7,5 @@ venv/
 .pytest_cache/
 desktop.ini
 Thumbs.db
+
+submission/

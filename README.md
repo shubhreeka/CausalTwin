@@ -1,11 +1,23 @@
 # CausalTwin: AI That Discovers *Why* a Machine Is Failing
 
-> SpectoV National Hackathon (SNH'26), AI track, challenge **SNH-AI-01**. Work in progress (build phase 1–6 Dec 2026).
+> SpectoV National Hackathon (SNH'26), AI track, challenge **SNH-AI-01**.
+>
+> **▶ Live demo: [causal-twin-ai.streamlit.app](https://causal-twin-ai.streamlit.app)** (if it shows "this app is
+> asleep", click the button to wake it; that takes about a minute)
 
 Most predictive-maintenance AI answers *"will this machine fail?"*. CausalTwin answers the harder and more useful
 question: ***"what should we change to stop it from failing?"*** It separates sensors that merely move together with
 failures from the variables that actually cause them, simulates "what-if" interventions, and recommends the
 **smallest change** that brings failure risk below a safe level.
+
+## Architecture
+
+![CausalTwin architecture](docs/architecture.png)
+
+Five stages, one engine for every system: **data** (two simulated digital twins with a hidden true causal graph, or
+your own CSV) → **prepare** (time-of-day context) → **discover causes** (PCMCI+ in two stages) → **reason**
+(link confidence, a counterfactual what-if model, smallest-fix search, change monitor) → **explain** (one-screen
+diagnosis and a five-tab dashboard). The hidden truth is used only to score the AI, never as an input.
 
 ## The problem
 
@@ -214,7 +226,8 @@ scores are not available, which is why the demos use simulators.)
 - [x] **Day 3:** causal model, what-if simulator, minimal-intervention recommender, first dashboard
 - [x] **Day 4:** time-of-day context and two-stage discovery (F1 1.00), link confidence, dynamic graph under a coolant leak, change monitor in the dashboard
 - [x] **Day 5:** one-screen diagnosis (real causes, red herring, smallest fix), twin switch with VR first, saved default results for an instant first screen, pinned requirements for deployment
-- [ ] **Day 6:** documentation and demo video
+- [x] **Day 6:** live deployment, false-alarm guard for the change monitor, architecture diagram
+- [ ] Demo video
 
 ## Project structure
 
@@ -236,6 +249,7 @@ scripts/03_what_if.py        Day-3 experiment (figure + JSON in docs/)
 scripts/04_vr_twin.py        VR comfort twin experiment (data, figure + JSON)
 scripts/05_confidence_and_change.py   Day-4 experiment: link confidence and the coolant-leak monitor
 scripts/06_precompute.py     saves the dashboard's default causal maps and diagnoses
+scripts/07_architecture.py   draws docs/architecture.png
 tests/                       automated checks (python -m pytest)
 data/                        generated sensor and event data
 ```
